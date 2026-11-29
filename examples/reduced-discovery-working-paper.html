@@ -61,9 +61,13 @@
     .theme-toggle-symbol { display:inline-flex; align-items:center; justify-content:center; width:1.18em; height:1.18em; line-height:1; } .theme-toggle-symbol svg { display:block; width:100%; height:100%; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; } .theme-toggle-symbol circle { fill:currentColor; stroke:none; }
     @media (max-width:760px) { h1 { font-size:36px; } .grid, .grid3 { grid-template-columns:1fr; } .row { grid-template-columns:1fr; } }
   </style>
+  <link rel="stylesheet" href="../assets/demo-theme.css">
 </head>
-<body>
-  <button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">☾</button>
+<body class="airum-demo">
+  <div class="demo-masthead">
+    <a class="demo-brand" href="../"><span aria-hidden="true">ai/</span><strong>AIRUM</strong><small>Interactive demo</small></a>
+    <button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">☾</button>
+  </div>
   <header>
     <div class="wrap">
       <nav class="demo-nav" aria-label="AIRUM demo pages"><a href="../">AIRUM overview</a><a href="../explore/">Explore and select</a><a aria-current="page" href="./reduced-discovery-working-paper.html">Example export</a></nav>

@@ -1,0 +1,35 @@
+{
+  "approval": "Direct owner: commit and publish tested demo redesign.",
+  "baseline": "9c79af2189dd8f4e138727c8fc7e20cb76b37d63",
+  "binding": {
+    "build_type": "legacy",
+    "source": {
+      "branch": "main",
+      "path": "/"
+    },
+    "cname": "demo.airum.ai"
+  },
+  "reviewed_resources_sha256": {
+    "index.html": "fed2c917fbc4a357e1f139889704e824ce8255935d87561a9d5f2e42fc2c94d5",
+    "explore/index.html": "63cfc13353b93f54783fb26de2c55121fcfa37310997573bea6fb32bf74b9ab3",
+    "explore/control-info.html": "1f0ffdd37baec5d6221f3626c4727719f1f97d6418f9edc04a870d401a0d132d",
+    "examples/reduced-discovery-working-paper.html": "f2e0d0d6d613295bc9161a223720d6e46ab6fa72ee641f34541a5c7fb38b37da",
+    "assets/demo-theme.css": "3d686989cf0841da1d5c5844cc4b0614bbba1a332cd072d4a1fcf7dc58b1806d"
+  },
+  "unaffected_routes": [
+    {
+      "url": "https://busera.github.io/",
+      "sha256": "320e6e265cf1b08ad5ee9e669a0cf889b325a4601879e404381bb2697445404b"
+    },
+    {
+      "url": "https://busera.github.io/airum/",
+      "sha256": "832b83a88816d7a5aab691e7a58d8943aef707ab38624f65c2da264f7bef9382"
+    },
+    {
+      "url": "https://busera.github.io/aeos/",
+      "sha256": "839537110e0f10faf136f670a110c6019e86ac14fafa9fc2aadc253c2d44406d"
+    }
+  ],
+  "scope": "Exact tested four HTML views and local CSS, owning README/DESIGN/tests/before-images/evidence. No app/data/theme-script/licence/CNAME/dependency changes.",
+  "route": "Direct PA publication/bookkeeping; no new coding or delegated builder."
+}

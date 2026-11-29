@@ -1,0 +1,115 @@
+{
+  "baseline": "9c79af2189dd8f4e138727c8fc7e20cb76b37d63",
+  "branch": "draft/airum-demo-design",
+  "publication": "not attempted; four live entry points still equal exact baseline bytes",
+  "live_unchanged": [
+    {
+      "path": "index.html",
+      "url": "https://demo.airum.ai/",
+      "status": 200,
+      "sha256": "f35a97507a90497307a195b108bf24dd28664a0f713664a538d4154ea1df1120"
+    },
+    {
+      "path": "explore/index.html",
+      "url": "https://demo.airum.ai/explore/",
+      "status": 200,
+      "sha256": "9c99e957fee63ff212773f56abe2827bda5c09d37e62461870355f32b63215e3"
+    },
+    {
+      "path": "explore/control-info.html",
+      "url": "https://demo.airum.ai/explore/control-info.html",
+      "status": 200,
+      "sha256": "53119da818caea011a307a7a849a45f935d05980f7301b4b2a1e8520914b9c01"
+    },
+    {
+      "path": "examples/reduced-discovery-working-paper.html",
+      "url": "https://demo.airum.ai/examples/reduced-discovery-working-paper.html",
+      "status": 200,
+      "sha256": "7073219b6f8108d6183e5dd5dfd2afee319f7f092ffe982c75d02f0497380fa9"
+    }
+  ],
+  "route": "Direct PA for CSS/native markup, preservation tests and changed documentation. No external builder, dependency or API.",
+  "scope": "Four existing demo pages add only a local stylesheet and shared masthead. Existing risk data, logic, theme storage contract, all existing copy/URLs/controls and publication boundaries retained.",
+  "recovery": "_backups/demo-design-2026-11-29/README.md (repository-relative); exact source snapshots and baseline hashes; original CSS remains untouched. Recovery not performed.",
+  "prior_mode_change": "Owner explicitly approved reverting executable flags only. All 25 tracked file contents matched baseline before/after; clean state verified before styling.",
+  "contracts": {
+    "existing_boundary_tests": 21,
+    "new_preservation_tests": 3,
+    "initial_result": "Initial and final document-inclusive runs passed: 21 existing boundary tests and 3 new preservation contracts.",
+    "check_output": "docs/evidence/demo-design-2026-11-29/checks.txt"
+  },
+  "browser": {
+    "states": 40,
+    "views": 4,
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "widths": [
+      1440,
+      1024,
+      768,
+      390,
+      320
+    ],
+    "result": "Correct canvas, Avenir font, one H1 per page; no page overflow, broken visible images, failed display resources, foreign resource loads, captured runtime errors or undersized checked controls.",
+    "journey": "Honeycomb Enter, title search, family filter, deterministic context re-ranking, expanded risk/source disclosure, native keyboard theme toggle, control detail with procedure/ToD/ToE, actual risk-return deep link, example export, reload and overview return pass.",
+    "fallbacks": "Reduced motion, print-light from dark and static no-JS overview pass. Interactive explorer still requires JavaScript as before.",
+    "cleanup": {
+      "task_tabs_closed": 1,
+      "absence_verified": true,
+      "unrelated_pages": "untouched"
+    }
+  },
+  "visual_review": {
+    "captures": 11,
+    "result": "All eleven specific captures inspected. Overview/explorer/control/example, dark mobile and desktop, honeycomb, expanded record and procedure text show no concrete clipping, overlap or unreadability. Ordinary viewport cropping excluded."
+  },
+  "preservation": {
+    "unchanged_baseline_files": 19,
+    "theme_donor": "Public AIRUM/AEOS token values and typography, reproduced locally without cross-site runtime coupling. busera.github.io repository untouched.",
+    "allowed_tracked_deltas": [
+      "index.html",
+      "explore/index.html",
+      "explore/control-info.html",
+      "examples/reduced-discovery-working-paper.html",
+      "README.md",
+      "DESIGN.md"
+    ]
+  },
+  "probe_corrections": [
+    "Top-level const f redeclaration in verifier: changed verifier to IIFEs, product unchanged.",
+    "Verifier wrongly expected eight results for changed context. Actual source MAX_RESULTS=9, positive-score filter permits fewer; current native selection correctly has nine. No product change or repeated width sweep.",
+    "Two-frame capture wait timed out at a tool boundary, consistent with background-tab throttling; visibility at timeout was not captured. Bringing the task page to front restored progress. Resumed existing expanded state; no toggle replay or product edit."
+  ],
+  "limits": [
+    "Local browser evidence, not physical-device or full accessibility acceptance",
+    "No new inference, model, data source, rules or dataset",
+    "No push/deploy/CNAME/Pages setting or licence change",
+    "No product acceptance or readiness claim"
+  ],
+  "evidence_sha256": {
+    "docs/evidence/demo-design-2026-11-29/control-dark-320.png": "82b809180b24cd3c179dd3c24720678f41a790fc05f348e81a24f64fb701d8e2",
+    "docs/evidence/demo-design-2026-11-29/control-light-1440.png": "6104ed48ebc80136d728033bd7199735dd211bb4827e29e6a236b5e3116b90c8",
+    "docs/evidence/demo-design-2026-11-29/example-dark-320.png": "c6774077ec1e49ee3e4667a23d3a917e6123dd25a02c1a038e8dbe089588de69",
+    "docs/evidence/demo-design-2026-11-29/example-light-1440.png": "ee30a02c60fb076c9b81aac1e22fa1f2e5411d0a659fe1d9b3807a7d378040bc",
+    "docs/evidence/demo-design-2026-11-29/expanded-risk-light-390.png": "93bc527e0e6e02760adaf0408fabf879f565a519aded6e8facc2b9a55d25126a",
+    "docs/evidence/demo-design-2026-11-29/explore-dark-390.png": "d46864040007f32d19798b77429ce6763e60ca1c20c51174593d6deff67c3f5e",
+    "docs/evidence/demo-design-2026-11-29/explore-light-1440.png": "a64194b09f5cdf47d43583430777cc4ab1614908a4616f216a4caf89e1565828",
+    "docs/evidence/demo-design-2026-11-29/fallbacks.json": "3c413a813413bfb0d358369c1a41553e7e22eb7d038bb4e8f976a75135b3a747",
+    "docs/evidence/demo-design-2026-11-29/honeycomb-light-1440.png": "2df16e7edb4c5970eacda64ca5f0407cc49629dfb95ee3ce0e6bab90f12beafb",
+    "docs/evidence/demo-design-2026-11-29/journey.json": "47ec45f53488f8b19025a8c537ff163683c7a5eb62f0bfa6be9b120075aacd26",
+    "docs/evidence/demo-design-2026-11-29/overview-light-1440.png": "5dcbd3bc1eb4b88d2dbebb562fc7f1589ef0548e5aa36728922c4ba16d38884d",
+    "docs/evidence/demo-design-2026-11-29/overview-light-390.png": "0d6207116da9d8d3d7cb185f226c0ff3feec0c5d04da0f62d356a90811928f31",
+    "docs/evidence/demo-design-2026-11-29/procedure-dark-390.png": "6db9ba22d6825ff127028fb33c95820b38ae06b102e3e2d2ded4e54e614ff5e3",
+    "docs/evidence/demo-design-2026-11-29/widths.json": "d1241ab775f93261f836208892406b7dd149c50edbd9cb2c6169d08be3643c71",
+    "docs/evidence/demo-design-2026-11-29/checks.txt": "86b3269b14ec8b9ab5575bc0f6b29ac86058ef10ff3b5ba522874ed103466795"
+  },
+  "source_sha256": {
+    "index.html": "fed2c917fbc4a357e1f139889704e824ce8255935d87561a9d5f2e42fc2c94d5",
+    "explore/index.html": "63cfc13353b93f54783fb26de2c55121fcfa37310997573bea6fb32bf74b9ab3",
+    "explore/control-info.html": "1f0ffdd37baec5d6221f3626c4727719f1f97d6418f9edc04a870d401a0d132d",
+    "examples/reduced-discovery-working-paper.html": "f2e0d0d6d613295bc9161a223720d6e46ab6fa72ee641f34541a5c7fb38b37da",
+    "assets/demo-theme.css": "3d686989cf0841da1d5c5844cc4b0614bbba1a332cd072d4a1fcf7dc58b1806d"
+  }
+}

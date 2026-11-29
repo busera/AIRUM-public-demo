@@ -1,0 +1,16 @@
+{
+  "status": "tested draft; publication approval not received",
+  "branch": "draft/airum-demo-design",
+  "baseline": "9c79af2189dd8f4e138727c8fc7e20cb76b37d63",
+  "commit_push_deploy": "not attempted",
+  "approval_request": "Q&A timed out; unanswered is not approval",
+  "preview": {
+    "url": "http://127.0.0.1:8873/",
+    "binding": "127.0.0.1 only",
+    "process_session": "proc_c1077dc9ff91",
+    "pid": 99079,
+    "status": "running, verified for owner review; temporary, not promoted service"
+  },
+  "next_action": "Owner reviews preview and approves publication; then commit/deploy exact draft through existing Pages route and verify live result. Stop only the recorded task-owned preview after review/publication.",
+  "note": "Server records implicit favicon.ico 404, an existing missing asset outside the CSS-only delta; no asset repair made. Width probes concern authored display resources. Browser test tabs closed and overrides restored."
+}

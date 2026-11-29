@@ -1,5 +1,17 @@
 # AIRUM: AI Risk Universe Matrix
 
+## Design refresh publication
+
+Owner approved **commit and publish** for the tested design below. The publication target is **https://demo.airum.ai/** using the existing legacy Pages `main:/` binding and unchanged CNAME. [Candidate identity](docs/evidence/demo-design-publication-2026-11-29/candidate.json) pins the exact reviewed HTML/CSS. Deployment and live readback are pending. This wave does not change risk data, application/theme logic, existing content/links, licence or hosting settings.
+
+## Historical design refresh draft
+
+Owner requested that the demo match the new [AIRUM introduction](https://busera.github.io/airum/). The tested implementation is on `draft/airum-demo-design`, based on `9c79af2`, not published. One local [presentation adapter](assets/demo-theme.css) brings the overview, explorer, control-detail page and example export into the same white/blue typography, masthead and dark palette. Existing copy, risk-family colours, data, scripts, controls, links and public boundaries remain unchanged. The adapter has no cross-site dependency, package, external font or new JavaScript.
+
+[Verification and review entry points](docs/evidence/demo-design-2026-11-29/verification.json) record source-preservation checks, browser journeys and inspected desktop/phone captures. [Before-images and recovery identity](_backups/demo-design-2026-11-29/README.md) preserve the prior four HTML files and baseline fingerprints. Pre-existing executable-bit drift was restored to committed permissions with the owner's explicit approval, without changing file contents.
+
+Recommended review: overview typography and navigation, then the explorer's honeycomb and expanded control card, then a control-detail page and the example export in both themes. No additional owner code review recommended: this is a presentation-only adapter, with unchanged application/data bytes. Next decision: approve commit/publication of this tested draft. No push, Pages-setting change or live deployment performed. Project follow-up only: there is no root AGENTS.md mapping the cross-project standard; this design change does not create one or migrate governance.
+
 AIRUM stands for **AI Risk Universe Matrix**. It is a practitioner-built Internal Audit concept for preparing AI risk discovery before an audit starts.
 
 This public repository is a reduced public introduction to the idea. It explains the method, shows the main visuals, and describes how AIRUM can be used in audit, teaching, and research. It does **not** publish the full working implementation, internal rules, scoring logic, data mappings, private audit material, or the complete methodology package.

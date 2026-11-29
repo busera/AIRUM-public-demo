@@ -1,0 +1,33 @@
+{
+  "source_commit": "9c79af2189dd8f4e138727c8fc7e20cb76b37d63",
+  "class": "Local source copy, not served capture.",
+  "sha256": {
+    ".gitignore": "82b87c503c89b7adc69939e7b0e591083731dc587462349fc64b8199b9e57d63",
+    "CNAME": "7ba099e1e8ccc79246708256abebcc72cafe9836356b2c4ba856f3ce464d12c4",
+    "DESIGN.md": "cf01ea2159710cd2e2a20dc8d9e47adbf61b7464fe22f8715a7c6bc5f2271448",
+    "LICENSE": "b72686493e8f38a68b846a38c92db4461d6318a53728d0c0bafbbfc7f9f1cb8c",
+    "PRODUCT.md": "374ce171d5abd458e86934b8efaffadffa8865b80939490e6d0dc3afe8d6abed",
+    "PUBLICATION_BOUNDARY.md": "17f345a3ce60701d615e1d1ea76286d3164209cb7b058d814063ad06696ae405",
+    "README.md": "8deb233d762eb424027c2dd6dd2239d76709670479e61551ce3a49513d526f0f",
+    "assets/airum_risk_universe_to_discovery_preparation.png": "9d3af2d38ee119c20744a866b5d1e6b3882d8b5f3d781b9b5766708946d7e05b",
+    "assets/airum_selected_risk_audit_use_postures.png": "4535289efbc2638b2d4f6111ccf0506e5707521a448fcfd6a65eedef3df1b56d",
+    "docs/airum-qh5-public-demo-sync-2026-05-26.md": "a4d4e28803c305540dbeabd1569f70aa9822579835e3d614c4e2ad6b9e2338f0",
+    "docs/public-demo-boundary-hardening-2026-05-26.md": "dd01478267acd336f6736623f3c0f3611b2fce3ea231ecb6f7cec0a2c59a664a",
+    "examples/reduced-discovery-working-paper.html": "7073219b6f8108d6183e5dd5dfd2afee319f7f092ffe982c75d02f0497380fa9",
+    "explore/assets/full-implementation-reference.svg": "7c89fa1ad97fac38a80bec9f7cf0b6e931f7a140d46c3191deb012b000ea6ac3",
+    "explore/assets/original-airum-honeycomb-reference.png": "5a9e292212069f1d29e05550d5b95ee20b856eee9a909818deb5c0dc98af5c2a",
+    "explore/assets/original-honeycomb-reference.svg": "d2ce4487a37e3822c1f3ca79422542e9f2d0c3cff928a5de11393b6edd1b10de",
+    "explore/control-info.html": "53119da818caea011a307a7a849a45f935d05980f7301b4b2a1e8520914b9c01",
+    "explore/css/styles.css": "be8283c465d372061609dc83e285bb805cb6191e6aadc0ae833c65570701c0b3",
+    "explore/data/demo-risk-universe.json": "fe5182228134a45be23bedaed0345e2e128fb914a7df5d493e49a579cc097437",
+    "explore/index.html": "9c99e957fee63ff212773f56abe2827bda5c09d37e62461870355f32b63215e3",
+    "explore/js/app.js": "1b68f7d5b9a2fe516d3782a5156eaf0d8f76181aed037684c916230156acbe73",
+    "explore/js/controlInfo.js": "468a35e26131c66444d20eda74383c80f4c1f9c930f97aba7eb427d04553560c",
+    "explore/js/theme.js": "3d9e848543043b49fd975382ae68daf4765f2d4cd19d4de44d07b43b13e53126",
+    "index.html": "f35a97507a90497307a195b108bf24dd28664a0f713664a538d4154ea1df1120",
+    "package.json": "57f09d61f8efcfd2ef16219ba0f9e30d2e1277965dd814d7dfbc37965dd2025e",
+    "tests/public-demo-boundary-check.mjs": "9ac1ebff49eba5192bff49ebad501b83bf474b94c1bee4e38b2e899823b4f175"
+  },
+  "scope": "Four HTML snapshots; legacy CSS, app/theme scripts, data and images remain untouched at their original paths.",
+  "mode_reconciliation": "Owner approved restoring only 25 executable flags to committed 0644. Content identical before and after."
+}

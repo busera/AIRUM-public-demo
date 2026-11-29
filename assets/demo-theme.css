@@ -1,0 +1,231 @@
+/* Presentation adapter for the existing reduced demo. No data or application changes.
+   Tokens and typography match the AIRUM introduction; assets remain local to this repo. */
+:root {
+  color-scheme: light;
+  --canvas: #ffffff;
+  --ink: #202a32;
+  --body: #42515e;
+  --muted: #566775;
+  --blue: #21658c;
+  --blue-dark: #174d6c;
+  --pale: #edf4f8;
+  --soft: #f4f7f9;
+  --line: #d3dce3;
+  --sans: 'Avenir Next', Avenir, 'Segoe UI', sans-serif;
+  --mono: 'SFMono-Regular', Consolas, monospace;
+  --accent-fill: #21658c;
+  --on-accent: #ffffff;
+  /* Compatibility aliases for existing demo components. */
+  --text: var(--body);
+  --bg: var(--canvas);
+  --white: var(--canvas);
+  --paper: var(--canvas);
+  --blue-900: var(--ink);
+  --blue-700: var(--blue);
+  --blue-100: var(--pale);
+  --blue-050: var(--soft);
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --canvas: #111a23;
+  --ink: #eef4f8;
+  --body: #c5d1dc;
+  --muted: #a3b4c4;
+  --blue: #87c8ed;
+  --blue-dark: #b5def5;
+  --pale: #1d3545;
+  --soft: #182633;
+  --line: #405367;
+  --accent-fill: #24668a;
+}
+:root body.airum-demo {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--body);
+  font: 16px/1.65 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+:root body.airum-demo h1,
+:root body.airum-demo h2,
+:root body.airum-demo h3,
+:root body.airum-demo h4 {
+  color: var(--ink);
+  text-wrap: balance;
+  font-weight: 500;
+  letter-spacing: -.03em;
+}
+:root body.airum-demo h1 {
+  max-width: 1000px;
+  margin: 24px 0;
+  font: 500 clamp(36px, 4.2vw, 64px)/1.1 var(--sans);
+  letter-spacing: -.055em;
+}
+:root body.airum-demo h2 { font-size: clamp(23px, 2.2vw, 30px); line-height: 1.25; }
+:root body.airum-demo h3 { font-size: 20px; line-height: 1.35; }
+:root body.airum-demo p { color: var(--body); }
+:root body.airum-demo a { color: var(--blue); text-underline-offset: 5px; }
+:root body.airum-demo a:focus-visible,
+:root body.airum-demo button:focus-visible,
+:root body.airum-demo summary:focus-visible,
+:root body.airum-demo input:focus-visible,
+:root body.airum-demo select:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
+:root body.airum-demo .wrap,
+:root body.airum-demo .hero-inner,
+:root body.airum-demo main,
+:root body.airum-demo .detail-shell,
+:root body.airum-demo footer > * {
+  width: min(1240px, calc(100% - 96px));
+  max-width: none;
+  margin-left: auto;
+  margin-right: auto;
+}
+:root body.airum-demo main { padding: 24px 0 64px; }
+:root body.airum-demo :is(header, .hero) {
+  background: var(--canvas);
+  color: var(--ink);
+  padding: 28px 0 36px;
+  border-bottom: 1px solid var(--line);
+}
+:root body.airum-demo .demo-masthead {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 78px;
+  padding: 12px max(32px, calc((100% - 1360px) / 2));
+  background: var(--canvas);
+  border-bottom: 1px solid var(--line);
+}
+:root body.airum-demo .demo-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  color: var(--ink);
+  text-decoration: none;
+}
+:root body.airum-demo .demo-brand > span { color: var(--blue); font-size: 31px; letter-spacing: -3px; }
+:root body.airum-demo .demo-brand strong { font-size: 15px; letter-spacing: .04em; }
+:root body.airum-demo .demo-brand small { padding-left: 12px; border-left: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+:root body.airum-demo .theme-toggle {
+  position: static;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  padding: 0;
+  background: transparent;
+  color: var(--blue);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+:root body.airum-demo .theme-toggle:hover { background: var(--pale); }
+:root body.airum-demo .demo-nav { gap: 8px 24px; margin-bottom: 28px; }
+:root body.airum-demo .demo-nav a {
+  min-height: 44px;
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+}
+:root body.airum-demo .demo-nav a[aria-current='page'],
+:root body.airum-demo .demo-nav a:hover { color: var(--blue); background: transparent; border-color: var(--blue); }
+:root body.airum-demo :is(.kicker, .eyebrow, .section-kicker, .label) {
+  color: var(--blue);
+  font: 11px/1.6 var(--mono);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+:root body.airum-demo :is(.lead, .lede) { max-width: 780px; color: var(--body); font-size: 18px; line-height: 1.7; }
+:root body.airum-demo :is(.card, .panel, .risk-card, .metric, .method-step, .figure, .scope-item, .control-summary-box, .audit-procedure-preview, .universe-card, .honeycomb, .honeycomb-detail, .summary-card, .mini-stat, .visible-count, .candidate-grid > div, .candidate-facts, .applicable-control-card, .sampling-guidance, .procedure-box, .detail-meta-grid > div, .reference-link, .legend, .stat-card) {
+  min-width: 0;
+  background: var(--canvas);
+  color: var(--body);
+  border-color: var(--line);
+  border-radius: 6px;
+  box-shadow: none;
+}
+:root body.airum-demo :is(.panel, section.card, .risk-card) { padding: clamp(20px, 2.6vw, 34px); margin-top: 24px; margin-bottom: 24px; }
+:root body.airum-demo :is(.boundary-note, .boundary, .banner, .public-boundary-panel) {
+  background: var(--pale);
+  color: var(--body);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--blue);
+}
+:root body.airum-demo :is(.boundary-note, .boundary, .banner) :is(h2, p, li) { color: inherit; }
+:root body.airum-demo :is(.status-badge, .tag, .detail-pill, .rank-badge, .match-pill) {
+  color: var(--blue);
+  background: var(--pale);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  font-weight: 500;
+}
+:root body.airum-demo .status-badge { font: 10px/1.6 var(--mono); letter-spacing: .07em; }
+:root body.airum-demo :is(button:not(.theme-toggle), .button.primary, .demo-pack-link, .detail-pill.full, .card .posture) {
+  color: var(--on-accent);
+  background: var(--accent-fill);
+  border-color: var(--accent-fill);
+  border-radius: 4px;
+}
+:root body.airum-demo .button { border-color: var(--line); color: var(--blue); background: var(--canvas); border-radius: 4px; }
+:root body.airum-demo :is(input, select) { min-width: 0; color: var(--ink); background: var(--canvas); border-color: var(--line); border-radius: 4px; }
+:root body.airum-demo :is(label, summary, .field-block strong, .candidate-facts dt, .source-backed-fields dt) { color: var(--ink); font-weight: 600; }
+:root body.airum-demo :is(.metric strong, .stat-card strong, .summary-card strong) { color: var(--blue); font-weight: 500; }
+:root body.airum-demo .metric strong { font-size: clamp(23px, 2.5vw, 34px); overflow-wrap: anywhere; }
+:root body.airum-demo :is(.caption, .muted, .family-label, .footer-note) { color: var(--muted); }
+:root body.airum-demo .detail-shell { padding-top: 24px; }
+:root body.airum-demo .detail-hero h1 { font-size: clamp(32px, 3.5vw, 48px); }
+:root body.airum-demo .detail-nav { margin-bottom: 24px; }
+:root body.airum-demo .detail-grid > .panel { margin-top: 0; margin-bottom: 0; }
+:root body.airum-demo .detail-stack { gap: 0; }
+:root body.airum-demo .hexagon polygon { filter: none; }
+:root body.airum-demo .hex-label { fill: #ffffff; }
+:root body.airum-demo .honeycomb { min-height: 0; }
+:root body.airum-demo .risk-card.strong,
+:root body.airum-demo .candidate-card,
+:root body.airum-demo .universe-card.full-detail { border-top: 2px solid var(--blue); }
+:root body.airum-demo :is(.source-backed-fields dd, .candidate-facts dd, .row > div, .detail-meta-grid strong) { min-width: 0; overflow-wrap: anywhere; }
+:root body.airum-demo .detail-link,
+:root body.airum-demo .control-details-link,
+:root body.airum-demo .compact-control-list a,
+:root body.airum-demo .reference-link a { display: inline-flex; align-items: center; min-height: 44px; }
+:root body.airum-demo footer { padding: 28px 0 36px; border-color: var(--line); font-size: 13px; }
+:root body.airum-demo .figure { padding: 16px; }
+:root body.airum-demo .figure img { border-radius: 2px; }
+@media (max-width: 900px) {
+  :root body.airum-demo :is(.grid, .grid3, .grid4, .method-strip, .two-column, .controls, .section-header, .honeycomb-layout, .results-summary, .candidate-cards, .detail-grid) { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  :root body.airum-demo .wrap,
+  :root body.airum-demo .hero-inner,
+  :root body.airum-demo main,
+  :root body.airum-demo .detail-shell,
+  :root body.airum-demo footer > * { width: calc(100% - 32px); }
+  :root body.airum-demo .demo-masthead { min-height: 68px; padding: 10px 16px; }
+  :root body.airum-demo .demo-brand small { display: none; }
+  :root body.airum-demo .demo-nav { gap: 4px 18px; }
+  :root body.airum-demo .demo-nav a { font-size: 12px; }
+  :root body.airum-demo h1 { font-size: 36px; }
+  :root body.airum-demo .source-backed-fields,
+  :root body.airum-demo .candidate-facts,
+  :root body.airum-demo .row { grid-template-columns: minmax(0, 1fr); }
+  :root body.airum-demo .source-backed-fields dd { margin-bottom: 12px; }
+  :root body.airum-demo .legend { min-width: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root body.airum-demo *, :root body.airum-demo *::before, :root body.airum-demo *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+@media print {
+  :root body.airum-demo { --canvas: #ffffff; --ink: #202a32; --body: #42515e; --muted: #566775; --line: #d3dce3; --blue: #21658c; --pale: #edf4f8; color-scheme: light; }
+  :root body.airum-demo .demo-masthead { display: none; }
+  :root body.airum-demo :is(.wrap, .hero-inner, main, .detail-shell) { width: 100%; }
+}

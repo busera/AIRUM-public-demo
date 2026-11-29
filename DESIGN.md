@@ -4,6 +4,12 @@
 
 The visual system should feel like audit preparation: structured, calm, evidence-led, and reviewable. Avoid startup gloss, AI hype, and dense enterprise-dashboard sameness.
 
+## AIRUM introduction alignment
+
+The owner-requested presentation adapter is `assets/demo-theme.css`, linked last by all four HTML entry points. It reuses the introduction's native Avenir Next/Avenir/Segoe UI typography, white canvas, charcoal text, restrained blue accents, thin borders and compact corners. Light tokens are canvas `#ffffff`, ink `#202a32`, body `#42515e`, blue `#21658c`, pale `#edf4f8` and line `#d3dce3`. Dark tokens are canvas `#111a23`, ink `#eef4f8`, body `#c5d1dc`, blue `#87c8ed` and line `#405367`.
+
+The masthead contains the AIRUM mark and the existing theme control. Existing local-storage theme behavior, risk-family colours, honeycomb layout and application controls retain their semantics. Legacy styles remain unchanged beneath the scoped adapter; no remote stylesheet/font or dependency on another site's deployment is introduced. Reduced-motion presentation disables transitions, and print uses a light canvas. Source preservation is a static contract; browser evidence separately verifies rendering and journeys. Current draft/publication state belongs in README and its verification record, not here.
+
 ## Principles
 
 1. Boundary first

@@ -1,0 +1,25 @@
+{
+  "reduced_motion": {
+    "transition": "0s",
+    "scroll": "auto"
+  },
+  "print_from_dark": {
+    "canvas": "rgb(255, 255, 255)",
+    "masthead": "none"
+  },
+  "script_free_static_overview": {
+    "canvas": "rgb(255, 255, 255)",
+    "h1": "AIRUM prepares AI risk discovery before the audit starts.",
+    "overflow": false
+  },
+  "restored": {
+    "theme": "dark",
+    "masthead": "flex",
+    "reduced": false
+  },
+  "cleanup": {
+    "task_tabs_closed": 1,
+    "absence_verified": true,
+    "unrelated_pages": "untouched"
+  }
+}

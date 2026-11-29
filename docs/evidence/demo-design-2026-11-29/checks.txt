@@ -1,0 +1,73 @@
+> airum-public-demo@0.1.0 test
+> node --test tests/public-demo-boundary-check.mjs
+
+✔ public files disclose only the approved v3.2 public count, not internal file paths or unpublished row artifacts (5.002791ms)
+✔ overview exposes the reduced-demo public boundary above the first explanatory card (0.148666ms)
+✔ reduced risk data includes structured audit procedure planning fields and applicable controls (1.472583ms)
+✔ interactive navigation and disclosure controls meet minimum touch target sizing (0.250584ms)
+✔ every page exposes a symbol-only dark-mode toggle (1.1545ms)
+✔ explore header remains readable in dark mode (0.339625ms)
+✔ browse risk examples renders one risk per row (0.27025ms)
+✔ explorer AI risk details omit risk-level audit procedure, ToD, and ToE sections (0.083375ms)
+✔ applicable control details keep audit procedure, ToD, and ToE sections (0.080458ms)
+✔ main explorer avoids duplicate Scoping Sector and Scoping AU controls (0.233583ms)
+✔ reduced working paper includes applicable control summary and audit procedure previews (0.123625ms)
+✔ explore page links applicable control details and omits the retired sample-size reference page (0.229917ms)
+✔ browse risk examples keeps source basis but omits source links (0.10125ms)
+✔ public demo has npm test entry point (0.055458ms)
+✔ direct detail pages repeat the reduced public boundary (0.051666ms)
+✔ public disclaimer surfaces block overclaim interpretations at point of use (1.757208ms)
+✔ publication boundary defines private versus public provenance decisions (0.484041ms)
+✔ interpret output menu and standalone guide are removed (0.168792ms)
+✔ retired sample-size reference page and links stay removed (0.479417ms)
+✔ back-to-explore hash links are consumed by the explorer (0.10625ms)
+✔ AIRUM design context files exist for future design passes (0.032125ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 132.295708
+✔ All four demo pages add only the shared stylesheet and masthead, retaining exact original content and wiring (1.881416ms)
+✔ Risk data, application/theme code, legacy CSS, images and publication settings retain baseline bytes (1.466291ms)
+✔ The local presentation layer uses AIRUM tokens, responsive geometry and no external asset or script dependency (0.25125ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 115.441917
+## draft/airum-demo-design
+ M DESIGN.md
+ M README.md
+ M examples/reduced-discovery-working-paper.html
+ M explore/control-info.html
+ M explore/index.html
+ M index.html
+?? _backups/demo-design-2026-11-29/README.md
+?? _backups/demo-design-2026-11-29/examples/reduced-discovery-working-paper.html
+?? _backups/demo-design-2026-11-29/explore/control-info.html
+?? _backups/demo-design-2026-11-29/explore/index.html
+?? _backups/demo-design-2026-11-29/index.html
+?? _backups/demo-design-2026-11-29/manifest.json
+?? assets/demo-theme.css
+?? docs/evidence/demo-design-2026-11-29/control-dark-320.png
+?? docs/evidence/demo-design-2026-11-29/control-light-1440.png
+?? docs/evidence/demo-design-2026-11-29/example-dark-320.png
+?? docs/evidence/demo-design-2026-11-29/example-light-1440.png
+?? docs/evidence/demo-design-2026-11-29/expanded-risk-light-390.png
+?? docs/evidence/demo-design-2026-11-29/explore-dark-390.png
+?? docs/evidence/demo-design-2026-11-29/explore-light-1440.png
+?? docs/evidence/demo-design-2026-11-29/fallbacks.json
+?? docs/evidence/demo-design-2026-11-29/honeycomb-light-1440.png
+?? docs/evidence/demo-design-2026-11-29/journey.json
+?? docs/evidence/demo-design-2026-11-29/overview-light-1440.png
+?? docs/evidence/demo-design-2026-11-29/overview-light-390.png
+?? docs/evidence/demo-design-2026-11-29/procedure-dark-390.png
+?? docs/evidence/demo-design-2026-11-29/verification.json
+?? docs/evidence/demo-design-2026-11-29/widths.json
+?? tests/demo-design-check.mjs

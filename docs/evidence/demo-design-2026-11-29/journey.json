@@ -1,0 +1,61 @@
+{
+  "passed_before_resume": [
+    "Keyboard honeycomb selection matches focused risk; ten hexagons",
+    "Search Ambition returns one matching risk",
+    "Family filter returns only selected family",
+    "Security/operate context changes candidate ordering"
+  ],
+  "probe_corrections": [
+    "Top-level const f redeclaration in verifier: changed verifier to IIFEs, product unchanged.",
+    "Verifier wrongly expected eight results for changed context. Actual source MAX_RESULTS=9, positive-score filter permits fewer; current native selection correctly has nine. No product change or repeated width sweep.",
+    "Two-frame capture wait timed out at a tool boundary, consistent with background-tab throttling; visibility at timeout was not captured. Bringing the task page to front restored progress. Resumed existing expanded state; no toggle replay or product edit."
+  ],
+  "context_scoping": {
+    "names": [
+      "Prompt Injection & Input Manipulation",
+      "Sensitive Data Disclosure & Inference",
+      "Metadata & Lineage Management Failure",
+      "Hallucinations (Confabulation)",
+      "Missing AI Inventory",
+      "Inadequate or Missing AI Governance Framework",
+      "AI Supply Chain & Third-Party Risk",
+      "AI Ambition-Feasibility Mismatch",
+      "Lack of Clear Accountability"
+    ],
+    "summary": "9\ncandidate topics\nDemo context\nDedicated AI audit / Security / Operate or monitor\nTopic mix\n3 specialist overlay, 3 direct candidate, 3 baseline governance",
+    "visible": "10"
+  },
+  "expanded_risk_phone": {
+    "expanded": true,
+    "sources": true,
+    "overflow": false,
+    "linkHeight": 52.78125
+  },
+  "screenshots": [
+    "docs/evidence/demo-design-2026-11-29/honeycomb-light-1440.png",
+    "docs/evidence/demo-design-2026-11-29/expanded-risk-light-390.png",
+    "docs/evidence/demo-design-2026-11-29/procedure-dark-390.png"
+  ],
+  "control_details": {
+    "path": "/explore/control-info.html",
+    "theme": "dark",
+    "heading": "AI strategy feasibility and readiness review",
+    "sections": [
+      "Audit Procedure",
+      "Test of Design (ToD)",
+      "Test of Effectiveness (ToE)"
+    ],
+    "overflow": false
+  },
+  "risk_return": {
+    "hash": "#demo-risk-01",
+    "theme": "dark",
+    "open": true
+  },
+  "example_navigation": {
+    "path": "/examples/reduced-discovery-working-paper.html",
+    "theme": "dark",
+    "risks": 10
+  },
+  "reload_and_overview_return": "pass"
+}
