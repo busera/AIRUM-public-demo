@@ -57,9 +57,17 @@ test('The overview adds no runtime, remote styling, private mechanism or broken 
   assert.match(page, /controlId=ctl-ai-strategy-feasibility-readiness-review&amp;riskId=demo-risk-01/);
 });
 
-test('All published pages, app/theme scripts, data, images and hosting settings stay byte-identical', () => {
+test('Application pages, app/theme scripts, data, images and hosting settings stay byte-identical outside the declared overview/docs contract', () => {
   for (const [path, sha] of Object.entries(baseline.tracked_sha256)) {
-    if (path === 'README.md') continue;
+    if (['README.md', 'index.html', 'tests/demo-design-check.mjs', 'tests/public-demo-boundary-check.mjs'].includes(path)) continue;
     assert.equal(digest(path), sha, path);
   }
+});
+
+test('The canonical overview is the exact reviewed preview with resource relocation and identical local CSS', () => {
+  const expected = page.replaceAll('../../', '').replace('href="visuals.css"', 'href="assets/overview-visuals.css"').replace('href="overview.css"', 'href="assets/overview.css"');
+  assert.equal(read('index.html'), expected);
+  assert.equal(read('assets/overview.css'), read(`${folder}overview.css`));
+  assert.equal(read('assets/overview-visuals.css'), read(`${folder}visuals.css`));
+  assert.equal(digest('_backups/demo-before-overview-2026-11-29/index.html'), baseline.tracked_sha256['index.html']);
 });

@@ -1,0 +1,147 @@
+✔ Retained app pages and the frozen prior overview preserve the original design-adapter delta (3.39175ms)
+✔ Risk data, application/theme code, legacy CSS, images and publication settings retain baseline bytes (9.689292ms)
+✔ The local presentation layer uses AIRUM tokens, responsive geometry and no external asset or script dependency (0.3325ms)
+✔ The new overview preserves the full detailed narrative and assurance boundary (1.158125ms)
+✔ Three accepted native figures, an outside auditor gate and the existing four-stage method remain explicit (0.705084ms)
+✔ The overview adds no runtime, remote styling, private mechanism or broken local reference (2.800541ms)
+✔ Application pages, app/theme scripts, data, images and hosting settings stay byte-identical outside the declared overview/docs contract (9.203333ms)
+✔ The canonical overview is the exact reviewed preview with resource relocation and identical local CSS (0.329833ms)
+✔ public files disclose only the approved v3.2 public count, not internal file paths or unpublished row artifacts (6.643667ms)
+✔ overview exposes the reduced-demo public boundary above the first explanatory card (0.230459ms)
+✔ reduced risk data includes structured audit procedure planning fields and applicable controls (1.583167ms)
+✖ interactive navigation and disclosure controls meet minimum touch target sizing (1.239667ms)
+✔ every page exposes a symbol-only dark-mode toggle (1.295375ms)
+✔ explore header remains readable in dark mode (0.376709ms)
+✔ browse risk examples renders one risk per row (0.287333ms)
+✔ explorer AI risk details omit risk-level audit procedure, ToD, and ToE sections (0.088416ms)
+✔ applicable control details keep audit procedure, ToD, and ToE sections (0.085ms)
+✔ main explorer avoids duplicate Scoping Sector and Scoping AU controls (0.281458ms)
+✔ reduced working paper includes applicable control summary and audit procedure previews (0.138667ms)
+✔ explore page links applicable control details and omits the retired sample-size reference page (0.265083ms)
+✔ browse risk examples keeps source basis but omits source links (0.11675ms)
+✔ public demo has npm test entry point (0.063625ms)
+✔ direct detail pages repeat the reduced public boundary (0.058459ms)
+✔ public disclaimer surfaces block overclaim interpretations at point of use (2.843542ms)
+✔ publication boundary defines private versus public provenance decisions (0.628167ms)
+✔ interpret output menu and standalone guide are removed (0.247958ms)
+✔ retired sample-size reference page and links stay removed (0.566125ms)
+✔ back-to-explore hash links are consumed by the explorer (0.143625ms)
+✔ AIRUM design context files exist for future design passes (0.037209ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 28
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 160.919875
+
+✖ failing tests:
+
+test at tests/public-demo-boundary-check.mjs:131:1
+✖ interactive navigation and disclosure controls meet minimum touch target sizing (1.239667ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /\.button\s*\{[^}]*min-height\s*:\s*44px/is. Input:
+
+  '<!doctype html>\n' +
+    '<html lang="en">\n' +
+    '<head>\n' +
+    '  <meta charset="utf-8">\n' +
+    '  <meta name="viewport" content="width=device-width, initial-scale=1">\n' +
+    '  <meta name="description" content="Explore the AIRUM demo for AI audit planning: selected risks, expected controls, audit procedure guidance and an example preparation pack.">\n' +
+    '  <title>AIRUM | Explore AI audit planning</title>\n' +
+    '  <link rel="stylesheet" href="assets/demo-theme.css">\n' +
+    '  <link rel="stylesheet" href="assets/overview-visuals.css">\n' +
+    '  <link rel="stylesheet" href="assets/overview.css">\n' +
+    '</head>\n' +
+    '<body class="airum-demo airum-page overview-page">\n' +
+    '  <a class="skip" href="#main">Skip to content</a>\n' +
+    '  <div class="demo-masthead">\n' +
+    '    <a class="demo-brand" href="#main"><span aria-hidden="true">ai/</span><strong>AIRUM</strong><small>Interactive demo</small></a>\n' +
+    '    <nav class="overview-nav" aria-label="AIRUM overview navigation"><a href="#principles">Principles</a><a href="#method">Method</a><a href="explore/">Try the demo</a><a href="https://busera.github.io/airum/">Product overview</a></nav>\n' +
+    '    <button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">☾</button>\n' +
+    '  </div>\n' +
+    '  <header class="overview-hero">\n' +
+    '    <div class="wrap hero-grid">\n' +
+    '      <div>\n' +
+    '        <p class="eyebrow">AIRUM / AI Risk Universe Matrix</p>\n' +
+    '        <h1>Prepare your next<br><span>AI audit planning.</span></h1>\n' +
+    '        <p class="lead">Explore AI risks. Inspect expected controls. Bring candidate topics and better questions into your next audit conversation.</p>\n' +
+    '        <div class="actions"><a class="button primary" href="explore/">Explore the demo <span aria-hidden="true">↗</span></a><a class="button" href="examples/reduced-discovery-working-paper.html">See an example pack <span aria-hidden="true">↗</span></a></div>\n' +
+    '        <p class="hero-note">A reduced public demonstration. Your evidence and judgment shape the audit.</p>\n' +
+    '      </div>\n' +
+    '      <aside class="overview-launch" aria-labelledby="launch-title">\n' +
+    '        <p class="eyebrow">Start here</p><h2 id="launch-title" class="launch-title">Follow the planning trail.</h2>\n' +
+    '        <ol class="launch-list">\n' +
+    '          <li><a href="explore/"><span class="number">01</span><span><strong>Explore the risk examples</strong><small>Browse the universe, filter by family and inspect candidate risks.</small></span><span aria-hidden="true">↗</span></a></li>\n' +
+    '          <li><a href="explore/control-info.html?controlId=ctl-ai-strategy-feasibility-readiness-review&amp;riskId=demo-risk-01"><span class="number">02</span><span><strong>Inspect an applicable control</strong><small>Read its purpose, Audit Procedure, Test of Design and Test of Effectiveness.</small></span><span aria-hidden="true">↗</span></a></li>\n' +
+    '          <li><a href="examples/reduced-discovery-working-paper.html"><span class="number">03</span><span><strong>See the preparation pack</strong><small>Review a fictional selection, evidence requests and scope decisions.</small></span><span aria-hidden="true">↗</span></a></li>\n' +
+    '        </ol>\n' +
+    '      </aside>\n' +
+    '    </div>\n' +
+    '  </header>\n' +
+    '  <main id="main" class="wrap">\n' +
+    '    <aside class="overview-boundary" aria-labelledby="assurance-boundary-title">\n' +
+    '      <p class="eyebrow">Reduced AIRUM Public Demo: v3.2.1</p>\n' +
+    '      <p>Selected risks and representative controls. Final scope, evidence judgments and conclusions remain with the auditor.</p>\n' +
+    '      <details><summary id="assurance-boundary-title">Assurance boundary</summary><p>Reduced AIRUM Public Demo: v3.2.1 is a public introduction to AIRUM. No private audit material. It shows selected risks, representative controls, and summarized source references only. It does not include the full AIRUM data core, methodology, evidence base, scoring logic, or private audit material. AIRUM is a pre-discovery preparation aid. It does not provide legal advice, does not provide audit assurance, source-perfect validation, or final workpapers.</p></details>\n' +
+    '    </aside>\n' +
+    '    <section id="principles" class="overview-section">\n' +
+    '      <div class="section-intro"><p class="eyebrow">01 / Principles</p><h2>A broad starting point.<br>A plan you can question.</h2><p>Connect risk knowledge to the actual audit context, with a rationale you can inspect and assumptions you can challenge.</p></div>\n' +
+    '      <ul class="principle-list">\n' +
+    '        <li><span class="eyebrow">Coverage</span><h3>Start with the risk universe</h3><p>Look across AI risk families before deciding what belongs in the engagement.</p></li>\n' +
+    '        <li><span class="eyebrow">Traceability</span><h3>Use deterministic preparation</h3><p>Review why a candidate topic appears and which context makes it relevant.</p></li>\n' +
+    '        <li><span class="eyebrow">Evidence</span><h3>Make assumptions visible</h3><p>Take expected controls and discovery questions into the auditee conversation.</p></li>\n' +
+    '        <li><span class="eyebrow">Judgment</span><h3>Keep the auditor in control</h3><p>Retain, amend, escalate, defer or remove a topic as the facts become clearer.</p></li>\n' +
+    '      </ul>\n' +
+    '    </section>\n' +
+    '    <section id="method" class="overview-section" aria-labelledby="method-map-title"><figure class="airum-visual" data-airum-visual="method">\n' +
+    '        <figcaption><p class="eyebrow">How the risk universe takes shape</p><h2 id="method-map-title">Two ways in.<br>One structured risk universe.</h2><p>Start with what can go wrong, and work backwards from what good control should prevent.</p></figcaption>\n' +
+    '        <div class="method-map" aria-label="Two complementary source paths inform the same AI risk universe">\n' +
+    '          <ul class="method-inputs">\n' +
+    '            <li class="visual-node" data-visual-node="failure-modes"><span class="visual-label">Risk-first path</span><h3>Known failure modes</h3><p>Threats, incidents and documented AI risks.</p></li>\n' +
+    '            <li class="visual-node" data-visual-node="control-expectations"><span class="visual-label">Control-first path</span><h3>Governance and control expectations</h3><p>What negative outcome is each requirement meant to prevent?</p></li>\n' +
+    '          </ul>\n' +
+    '          <div class="visual-node visual-merge" data-visual-node="risk-universe"><span class="visual-label">Bring the two paths together</span><h3>Source-backed AI risk universe</h3><p>Connect risks, expected controls and audit-relevant process areas.</p></div>\n' +
+    '        </div>\n' +
+    '        <p class="visual-note">Complementary inputs, not successive stages. This map explains the method; it does not expose the private mappings or scoring rules.</p>\n' +
+    '      </figure></section>\n' +
+    '    <section id="workflow" class="overview-section">\n' +
+    '      <div class="section-intro"><p class="eyebrow">02 / From context to challenge</p><h2>Turn the universe into<br>a useful first conversation.</h2><p>Use the audit context to prepare candidate topics, then test the assumptions behind them.</p></div>\n' +
+    '      <ol class="overview-steps"><li><h3>1. Start with context</h3><p>Define the process, AI use, lifecycle stage, data dependency, vendor role, governance maturity, and specialist overlays.</p></li>\n' +
+    '<li><h3>2. Map likely risks</h3><p>Connect context to the AI Risk Universe, expected controls, discovery questions, and dependencies.</p></li>\n' +
+    '<li><h3>3. Group by audit use</h3><p>Separate baseline governance topics, direct candidates, specialist dependencies, lifecycle items, and watch items.</p></li>\n' +
+    '<li><h3>4. Challenge the output</h3><p>Keep, amend, escalate, defer, or remove risks based on discovery evidence, legal/compliance review where relevant, and auditor judgment.</p></li></ol>\n' +
+    '    </section>\n' +
+    '    <section class="overview-section" aria-labelledby="audit-use-map-title"><figure class="airum-visual use-visual" data-airum-visual="audit-use">\n' +
+    '          <figcaption><p class="eyebrow">Different uses, different conversations</p><h2 id="audit-use-map-title">A candidate topic is not<br>automatically an audit test.</h2><p>Separate the role a topic plays before deciding how the team should address it.</p></figcaption>\n' +
+    '          <div class="use-origin visual-node" data-visual-node="candidate-topics"><span class="visual-label">A shared starting pool</span><h3>Candidate topics</h3></div>\n' +
+    '          <ul class="use-branches" aria-label="Five parallel audit uses, not five sequential steps">\n' +
+    `            <li class="visual-node" data-visual-node="baseline"><h3>Baseline governance</h3><p>Consider across the engagement's AI governance context.</p></li>\n` +
+    '            <li class="visual-node" data-visual-node="direct"><h3>Direct process risks</h3><p>Examine in the process under discussion.</p></li>\n' +
+    `            <li class="visual-node" data-visual-node="specialist"><h3>Specialist dependencies</h3><p>Bring in expertise outside the core team's remit.</p></li>\n` +
+    '            <li class="visual-node" data-visual-node="lifecycle"><h3>Lifecycle considerations</h3><p>Check relevance to the current or planned stage.</p></li>\n' +
+    '            <li class="visual-node" data-visual-node="watch"><h3>Contextual watch items</h3><p>Revisit when the conversation establishes more facts.</p></li>\n' +
+    '          </ul>\n' +
+    '          <p class="visual-note">Parallel audit-use distinctions. They do not represent a ranking, five mandatory steps or a final scope decision.</p>\n' +
+    '        </figure></section>\n' +
+    '    <section class="overview-section" aria-labelledby="review-map-title"><figure class="airum-visual" data-airum-visual="review">\n' +
+    '        <figcaption><p class="eyebrow">Evidence changes the preparation</p><h2 id="review-map-title">Make the first plan<br>easy to challenge.</h2><p>Bring assumptions into the discussion, then revise them as the actual process becomes clearer.</p></figcaption>\n' +
+    '        <div class="review-loop">\n' +
+    '          <ol class="review-cycle" aria-label="Preparation, discussion and evidence feed an iterative review">\n' +
+    '            <li class="visual-node" data-visual-node="preparation"><span class="visual-label">Prepare</span><h3>Candidate risks and assumptions</h3><p>Bring expected controls, questions and evidence requests.</p></li>\n' +
+    '            <li class="visual-node" data-visual-node="conversation"><span cl'... 89773 more characters
+
+      at TestContext.<anonymous> (file://<repo>/tests/public-demo-boundary-check.mjs:134:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: `<!doctype html>\n<html lang="en">\n<head>\n  <meta charset="utf-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1">\n  <meta name="description" content="Explore the AIRUM demo for AI audit planning: selected risks, expected controls, audit procedure guidance and an example preparation pack.">\n  <title>AIRUM | Explore AI audit planning</title>\n  <link rel="stylesheet" href="assets/demo-theme.css">\n  <link rel="stylesheet" href="assets/overview-visuals.css">\n  <link rel="stylesheet" href="assets/overview.css">\n</head>\n<body class="airum-demo airum-page overview-page">\n  <a class="skip" href="#main">Skip to content</a>\n  <div class="demo-masthead">\n    <a class="demo-brand" href="#main"><span aria-hidden="true">ai/</span><strong>AIRUM</strong><small>Interactive demo</small></a>\n    <nav class="overview-nav" aria-label="AIRUM overview navigation"><a href="#principles">Principles</a><a href="#method">Method</a><a href="explore/">Try the demo</a><a href="https://busera.github.io/airum/">Product overview</a></nav>\n    <button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">☾</button>\n  </div>\n  <header class="overview-hero">\n    <div class="wrap hero-grid">\n      <div>\n        <p class="eyebrow">AIRUM / AI Risk Universe Matrix</p>\n        <h1>Prepare your next<br><span>AI audit planning.</span></h1>\n        <p class="lead">Explore AI risks. Inspect expected controls. Bring candidate topics and better questions into your next audit conversation.</p>\n        <div class="actions"><a class="button primary" href="explore/">Explore the demo <span aria-hidden="true">↗</span></a><a class="button" href="examples/reduced-discovery-working-paper.html">See an example pack <span aria-hidden="true">↗</span></a></div>\n        <p class="hero-note">A reduced public demonstration. Your evidence and judgment shape the audit.</p>\n      </div>\n      <aside class="overview-launch" aria-labelledby="launch-title">\n        <p class="eyebrow">Start here</p><h2 id="launch-title" class="launch-title">Follow the planning trail.</h2>\n        <ol class="launch-list">\n          <li><a href="explore/"><span class="number">01</span><span><strong>Explore the risk examples</strong><small>Browse the universe, filter by family and inspect candidate risks.</small></span><span aria-hidden="true">↗</span></a></li>\n          <li><a href="explore/control-info.html?controlId=ctl-ai-strategy-feasibility-readiness-review&amp;riskId=demo-risk-01"><span class="number">02</span><span><strong>Inspect an applicable control</strong><small>Read its purpose, Audit Procedure, Test of Design and Test of Effectiveness.</small></span><span aria-hidden="true">↗</span></a></li>\n          <li><a href="examples/reduced-discovery-working-paper.html"><span class="number">03</span><span><strong>See the preparation pack</strong><small>Review a fictional selection, evidence requests and scope decisions.</small></span><span aria-hidden="true">↗</span></a></li>\n        </ol>\n      </aside>\n    </div>\n  </header>\n  <main id="main" class="wrap">\n    <aside class="overview-boundary" aria-labelledby="assurance-boundary-title">\n      <p class="eyebrow">Reduced AIRUM Public Demo: v3.2.1</p>\n      <p>Selected risks and representative controls. Final scope, evidence judgments and conclusions remain with the auditor.</p>\n      <details><summary id="assurance-boundary-title">Assurance boundary</summary><p>Reduced AIRUM Public Demo: v3.2.1 is a public introduction to AIRUM. No private audit material. It shows selected risks, representative controls, and summarized source references only. It does not include the full AIRUM data core, methodology, evidence base, scoring logic, or private audit material. AIRUM is a pre-discovery preparation aid. It does not provide legal advice, does not provide audit assurance, source-perfect validation, or final workpapers.</p></details>\n    </aside>\n    <section id="principles" class="overview-section">\n      <div class="section-intro"><p class="eyebrow">01 / Principles</p><h2>A broad starting point.<br>A plan you can question.</h2><p>Connect risk knowledge to the actual audit context, with a rationale you can inspect and assumptions you can challenge.</p></div>\n      <ul class="principle-list">\n        <li><span class="eyebrow">Coverage</span><h3>Start with the risk universe</h3><p>Look across AI risk families before deciding what belongs in the engagement.</p></li>\n        <li><span class="eyebrow">Traceability</span><h3>Use deterministic preparation</h3><p>Review why a candidate topic appears and which context makes it relevant.</p></li>\n        <li><span class="eyebrow">Evidence</span><h3>Make assumptions visible</h3><p>Take expected controls and discovery questions into the auditee conversation.</p></li>\n        <li><span class="eyebrow">Judgment</span><h3>Keep the auditor in control</h3><p>Retain, amend, escalate, defer or remove a topic as the facts become clearer.</p></li>\n      </ul>\n    </section>\n    <section id="method" class="overview-section" aria-labelledby="method-map-title"><figure class="airum-visual" data-airum-visual="method">\n        <figcaption><p class="eyebrow">How the risk universe takes shape</p><h2 id="method-map-title">Two ways in.<br>One structured risk universe.</h2><p>Start with what can go wrong, and work backwards from what good control should prevent.</p></figcaption>\n        <div class="method-map" aria-label="Two complementary source paths inform the same AI risk universe">\n          <ul class="method-inputs">\n            <li class="visual-node" data-visual-node="failure-modes"><span class="visual-label">Risk-first path</span><h3>Known failure modes</h3><p>Threats, incidents and documented AI risks.</p></li>\n            <li class="visual-node" data-visual-node="control-expectations"><span class="visual-label">Control-first path</span><h3>Governance and control expectations</h3><p>What negative outcome is each requirement meant to prevent?</p></li>\n          </ul>\n          <div class="visual-node visual-merge" data-visual-node="risk-universe"><span class="visual-label">Bring the two paths together</span><h3>Source-backed AI risk universe</h3><p>Connect risks, expected controls and audit-relevant process areas.</p></div>\n        </div>\n        <p class="visual-note">Complementary inputs, not successive stages. This map explains the method; it does not expose the private mappings or scoring rules.</p>\n      </figure></section>\n    <section id="workflow" class="overview-section">\n      <div class="section-intro"><p class="eyebrow">02 / From context to challenge</p><h2>Turn the universe into<br>a useful first conversation.</h2><p>Use the audit context to prepare candidate topics, then test the assumptions behind them.</p></div>\n      <ol class="overview-steps"><li><h3>1. Start with context</h3><p>Define the process, AI use, lifecycle stage, data dependency, vendor role, governance maturity, and specialist overlays.</p></li>\n<li><h3>2. Map likely risks</h3><p>Connect context to the AI Risk Universe, expected controls, discovery questions, and dependencies.</p></li>\n<li><h3>3. Group by audit use</h3><p>Separate baseline governance topics, direct candidates, specialist dependencies, lifecycle items, and watch items.</p></li>\n<li><h3>4. Challenge the output</h3><p>Keep, amend, escalate, defer, or remove risks based on discovery evidence, legal/compliance review where relevant, and auditor judgment.</p></li></ol>\n    </section>\n    <section class="overview-section" aria-labelledby="audit-use-map-title"><figure class="airum-visual use-visual" data-airum-visual="audit-use">\n          <figcaption><p class="eyebrow">Different uses, different conversations</p><h2 id="audit-use-map-title">A candidate topic is not<br>automatically an audit test.</h2><p>Separate the role a topic plays before deciding how the team should address it.</p></figcaption>\n          <div class="use-origin visual-node" data-visual-node="candidate-topics"><span class="visual-label">A shared starting pool</span><h3>Candidate topics</h3></div>\n          <ul class="use-branches" aria-label="Five parallel audit uses, not five sequential steps">\n            <li class="visual-node" data-visual-node="baseline"><h3>Baseline governance</h3><p>Consider across the engagement's AI governance context.</p></li>\n            <li class="visual-node" data-visual-node="direct"><h3>Direct process risks</h3><p>Examine in the process under discussion.</p></li>\n            <li class="visual-node" data-visual-node="specialist"><h3>Specialist dependencies</h3><p>Bring in expertise outside the core team's remit.</p></li>\n            <li class="visual-node" data-visual-node="lifecycle"><h3>Lifecycle considerations</h3><p>Check relevance to the current or planned stage.</p></li>\n            <li class="visual-node" data-visual-node="watch"><h3>Contextual watch items</h3><p>Revisit when the conversation establishes more facts.</p></li>\n          </ul>\n          <p class="visual-note">Parallel audit-use distinctions. They do not represent a ranking, five mandatory steps or a final scope decision.</p>\n        </figure></section>\n    <section class="overview-section" aria-labelledby="review-map-title"><figure class="airum-visual" data-airum-visual="review">\n        <figcaption><p class="eyebrow">Evidence changes the preparation</p><h2 id="review-map-title">Make the first plan<br>easy to challenge.</h2><p>Bring assumptions into the discussion, then revise them as the actual process becomes clearer.</p></figcaption>\n        <div class="review-loop">\n          <ol class="review-cycle" aria-label="Preparation, discussion and evidence feed an iterative review">\n            <li class="visual-node" data-visual-node="preparation"><span class="visual-label">Prepare</span><h3>Candidate risks and assumptions</h3><p>Bring expected controls, questions and evidence requests.</p></li>\n            <li class="visual-node" data-visual-node="conversation"><span cl`... 89773 more characters,
+    expected: /\.button\s*\{[^}]*min-height\s*:\s*44px/is,
+    operator: 'match',
+    diff: 'simple'
+  }

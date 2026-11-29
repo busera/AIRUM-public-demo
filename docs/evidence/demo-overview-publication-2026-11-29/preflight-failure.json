@@ -1,0 +1,11 @@
+{
+  "source": "Observed pre-publication runner output, not product acceptance.",
+  "normalization": "Project absolute path replaced with <repo>; two runner-only whitespace padding lines trimmed for Git hygiene. No failure text removed or rerun substituted.",
+  "sha256_before_padding_trim": "caf5b3b20033d89537ee74f831e3a09c40fc3300ea829ee79706215633aa17b4",
+  "tests": 29,
+  "pass": 28,
+  "fail": 1,
+  "test": "interactive navigation and disclosure controls meet minimum touch target sizing",
+  "cause": "Static fixture searches old inline CSS for an exact 44px .button rule; new overview uses external overview.css with a 48px minimum. Browser already verified controls >=44px in ten states.",
+  "repair_scope": "Read actual overview CSS in fixture and assert a lower bound of 44px, not exact equality. Product HTML/CSS unchanged."
+}

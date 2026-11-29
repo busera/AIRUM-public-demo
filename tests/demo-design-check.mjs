@@ -12,9 +12,9 @@ const stylesheet = read('assets/demo-theme.css');
 const digest = path => createHash('sha256').update(readFileSync(new URL(path, root))).digest('hex');
 
 // Source-preservation contracts, not browser-rendering or accessibility qualification.
-test('All four demo pages add only the shared stylesheet and masthead, retaining exact original content and wiring', () => {
+test('Retained app pages and the frozen prior overview preserve the original design-adapter delta', () => {
   for (const path of pages) {
-    const text = read(path);
+    const text = read(path === 'index.html' ? 'docs/evidence/demo-overview-2026-11-29/source-overview.html' : path);
     assert.equal((text.match(/class="demo-masthead"/g) || []).length, 1, path);
     const original = text
       .replace(/  <link rel="stylesheet" href="(?:\.\.\/)?assets\/demo-theme\.css">\n/, '')
@@ -29,7 +29,7 @@ test('All four demo pages add only the shared stylesheet and masthead, retaining
 
 test('Risk data, application/theme code, legacy CSS, images and publication settings retain baseline bytes', () => {
   for (const [path, expected] of Object.entries(manifest.sha256)) {
-    if (pages.includes(path) || ['README.md', 'DESIGN.md'].includes(path)) continue;
+    if (pages.includes(path) || ['README.md', 'DESIGN.md', 'tests/public-demo-boundary-check.mjs'].includes(path)) continue;
     assert.equal(digest(path), expected, path);
   }
 });

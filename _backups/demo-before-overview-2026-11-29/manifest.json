@@ -1,0 +1,8 @@
+{
+  "baseline": "edd312341d6833fc2b816c657bf98ea88be312c2",
+  "reviewed_checkpoint": "433aeacadebb4a5017e1cae15dc4c998e701838b",
+  "sha256": {
+    "index.html": "fed2c917fbc4a357e1f139889704e824ce8255935d87561a9d5f2e42fc2c94d5"
+  },
+  "source_class": "Exact prior local HTML, not served capture. Existing shared adapter/app assets remain unchanged."
+}

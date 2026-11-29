@@ -38,6 +38,7 @@ const approvedOverclaimCaveatPattern = /not source-perfect|not legally validated
 
 const cssText = [
   read('index.html'),
+  read('assets/overview.css'),
   read('explore/index.html'),
   read('explore/control-info.html'),
   read('explore/css/styles.css'),
@@ -131,7 +132,8 @@ test('reduced risk data includes structured audit procedure planning fields and 
 test('interactive navigation and disclosure controls meet minimum touch target sizing', () => {
   assert.match(cssText, /\.demo-nav\s+a\s*\{[^}]*min-height\s*:\s*44px/is);
   assert.match(cssText, /summary\s*\{[^}]*min-height\s*:\s*44px/is);
-  assert.match(cssText, /\.button\s*\{[^}]*min-height\s*:\s*44px/is);
+  const buttonMinimums = [...cssText.matchAll(/\.button\s*\{[^}]*min-height\s*:\s*(\d+)px/gis)].map(match => Number(match[1]));
+  assert.ok(buttonMinimums.length > 0 && buttonMinimums.every(height => height >= 44), 'button minimums must be at least 44px');
 });
 
 test('every page exposes a symbol-only dark-mode toggle', () => {

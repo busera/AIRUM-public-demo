@@ -1,0 +1,93 @@
+/* Overview-only composition. Shared demo tokens, theme storage and app stay unchanged. */
+.overview-page, .overview-page * { box-sizing: border-box; }
+.overview-page { margin: 0; }
+.overview-page p { margin: 0 0 16px; }
+.overview-page h2, .overview-page h3 { margin: 0 0 16px; }
+.overview-page a { text-underline-offset: 5px; }
+.overview-page .skip { position: absolute; left: 20px; top: -70px; z-index: 40; padding: 12px; background: var(--canvas); }
+.overview-page .skip:focus { top: 8px; }
+:root body.overview-page .demo-masthead { flex-wrap: wrap; gap: 8px 28px; }
+.overview-page .overview-nav { display: flex; align-items: center; gap: 24px; margin-left: auto; }
+.overview-page .overview-nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); font-size: 13px; text-decoration: none; }
+.overview-page .overview-nav a:hover { color: var(--blue); }
+:root body.overview-page .overview-hero { padding-top: 65px; padding-bottom: 65px; }
+.overview-page .hero-grid { display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; gap: 60px; }
+:root body.overview-page h1 { margin: 20px 0 28px; font-size: clamp(40px, 4.8vw, 72px); line-height: 1.08; }
+.overview-page h1 span { color: var(--blue); }
+.overview-page .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.overview-page .button { display: inline-flex; align-items: center; justify-content: center; gap: 16px; min-height: 48px; padding: 11px 18px; border: 1px solid var(--line); font-size: 14px; font-weight: 500; text-decoration: none; }
+.overview-page .hero-note { margin-top: 20px; font-size: 13px; color: var(--muted); }
+.overview-page .overview-launch { padding: 28px; background: var(--soft); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 16px 45px -18px rgb(32 42 50 / .2); }
+.overview-page .launch-title { margin-bottom: 16px; font-size: 22px; color: var(--ink); }
+.overview-page .launch-list { list-style: none; margin: 0; padding: 0; }
+.overview-page .launch-list li + li { border-top: 1px solid var(--line); }
+.overview-page .launch-list a { display: grid; grid-template-columns: 30px 1fr 16px; gap: 12px; align-items: start; min-height: 44px; padding: 18px 0; text-decoration: none; }
+.overview-page .launch-list .number { font: 12px/1.8 var(--mono); color: var(--blue); }
+.overview-page .launch-list strong { display: block; color: var(--ink); font-size: 16px; font-weight: 500; }
+.overview-page .launch-list small { display: block; margin-top: 5px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+:root body.overview-page main { padding-top: 0; }
+.overview-page .overview-boundary { margin: 34px 0 0; padding: 22px 26px; border: 1px solid var(--line); border-left: 3px solid var(--blue); background: var(--pale); }
+.overview-page .overview-boundary > p:not(.eyebrow) { margin-bottom: 8px; font-size: 14px; }
+.overview-page .overview-boundary details { margin-top: 6px; border-top: 1px solid var(--line); }
+.overview-page summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 48px; cursor: pointer; list-style: none; font-size: 15px; }
+.overview-page summary::after { content: '+'; color: var(--blue); font-size: 22px; font-weight: 400; }
+.overview-page details[open] > summary::after { content: '−'; }
+.overview-page summary::-webkit-details-marker { display: none; }
+.overview-page .overview-boundary details > p { margin-top: 12px; font-size: 13px; }
+.overview-page .overview-section { padding: 75px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 160px; }
+.overview-page .section-intro { max-width: 720px; margin-bottom: 36px; }
+:root body.overview-page .section-intro h2 { margin: 16px 0; font-size: clamp(30px, 3.3vw, 44px); line-height: 1.2; }
+.overview-page .principle-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; list-style: none; margin: 0; padding: 0; }
+.overview-page .principle-list li { padding: 22px 0; border-top: 2px solid var(--blue); }
+.overview-page .principle-list h3 { font-size: 18px; margin: 12px 0; }
+.overview-page .principle-list p { font-size: 14px; }
+.overview-page .overview-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px; margin: 0; padding: 0; list-style: none; }
+.overview-page .overview-steps > li { position: relative; min-width: 0; padding: 22px; border: 1px solid var(--line); border-radius: 6px; }
+.overview-page .overview-steps > li:not(:last-child)::after { content: '→'; position: absolute; left: 100%; top: calc(50% - 15px); width: 30px; line-height: 30px; text-align: center; color: var(--blue); }
+.overview-page .overview-steps h3 { font-size: 18px; }
+.overview-page .overview-steps p { margin: 0; font-size: 14px; }
+:root body.overview-page .airum-visual figcaption h2 { font-size: clamp(30px, 3.3vw, 44px); line-height: 1.2; }
+.overview-page .airum-visual .eyebrow { margin-bottom: 14px; }
+.overview-page .use-visual { margin-bottom: 0; }
+.overview-page .reference-depth { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
+.overview-page .reference-depth > details { align-self: start; min-width: 0; padding: 12px 0; border-top: 1px solid var(--line); }
+.overview-page .reference-depth > details > div { padding: 12px 0; font-size: 14px; }
+.overview-page .reference-depth h2 { font-size: 20px; }
+.overview-page .reference-depth .grid { display: grid; gap: 20px; }
+.overview-page .reference-depth ul { padding-left: 20px; }
+.overview-page .reference-depth .method-strip { display: grid; gap: 16px; }
+.overview-page .reference-depth .method-step h3 { font-size: 17px; }
+.overview-page .overview-closing { padding: 65px 0 20px; }
+.overview-page .overview-closing h2 { font-size: clamp(30px, 3.6vw, 48px); }
+.overview-page .overview-closing p { max-width: 720px; }
+.overview-page .closing-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
+.overview-page .closing-links > a:not(.button) { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; }
+.overview-page footer a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 1000px) {
+  .overview-page .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+  .overview-page .overview-nav { order: 3; width: 100%; margin: 0; justify-content: space-between; gap: 8px; }
+  .overview-page .demo-brand { margin-right: auto; }
+  .overview-page .principle-list { grid-template-columns: 1fr 1fr; }
+  .overview-page .overview-steps { grid-template-columns: 1fr; gap: 28px; }
+  .overview-page .overview-steps > li:not(:last-child)::after { content: '↓'; left: calc(50% - 15px); top: 100%; height: 28px; line-height: 28px; }
+}
+@media (max-width: 600px) {
+  :root body.overview-page .overview-hero { padding-top: 36px; padding-bottom: 40px; }
+  .overview-page .overview-nav a { font-size: 11px; }
+  .overview-page .overview-launch { padding: 20px; }
+  .overview-page .overview-boundary { padding: 18px; }
+  .overview-page .overview-section { padding: 48px 0; }
+  .overview-page .principle-list, .overview-page .reference-depth { grid-template-columns: 1fr; }
+  .overview-page .principle-list { gap: 0; }
+  .overview-page .section-intro { margin-bottom: 28px; }
+  .overview-page .overview-closing { padding-top: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .overview-page * { scroll-behavior: auto; animation: none; transition: none; }
+}
+@media print {
+  .overview-page .overview-nav, .overview-page .skip { display: none; }
+  .overview-page .hero-grid { display: block; }
+  .overview-page .overview-section { padding: 28px 0; }
+  .overview-page .overview-launch { box-shadow: none; }
+}

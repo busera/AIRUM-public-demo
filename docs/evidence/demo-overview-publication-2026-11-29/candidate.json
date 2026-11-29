@@ -1,0 +1,56 @@
+{
+  "baseline": "edd312341d6833fc2b816c657bf98ea88be312c2",
+  "reviewed_checkpoint": "433aeacadebb4a5017e1cae15dc4c998e701838b",
+  "approval": "Direct owner selected Publish the tested overview.",
+  "route": "Direct PA deterministic promotion and affected fixture/parity updates only.",
+  "binding": {
+    "build_type": "legacy",
+    "branch": "main",
+    "path": "/",
+    "cname": "demo.airum.ai"
+  },
+  "sha256": {
+    "index.html": "62dd7ca15f92bbfb40cb28cecf501295aa9ca094479e2ed3a90e512dd605d996",
+    "assets/demo-theme.css": "3d686989cf0841da1d5c5844cc4b0614bbba1a332cd072d4a1fcf7dc58b1806d",
+    "assets/overview.css": "6c5fdb8999e80b087f8b60380a7805814ac885f6df8c9823d7a6c2b669a181d5",
+    "assets/overview-visuals.css": "5d5ad0ba1fcd5526fdb6b38f0185634bd632ccd3a7c082f02089b00bf1043755",
+    "explore/index.html": "63cfc13353b93f54783fb26de2c55121fcfa37310997573bea6fb32bf74b9ab3",
+    "explore/control-info.html": "1f0ffdd37baec5d6221f3626c4727719f1f97d6418f9edc04a870d401a0d132d",
+    "examples/reduced-discovery-working-paper.html": "f2e0d0d6d613295bc9161a223720d6e46ab6fa72ee641f34541a5c7fb38b37da",
+    "explore/js/theme.js": "3d9e848543043b49fd975382ae68daf4765f2d4cd19d4de44d07b43b13e53126",
+    "explore/js/app.js": "1b68f7d5b9a2fe516d3782a5156eaf0d8f76181aed037684c916230156acbe73",
+    "explore/js/controlInfo.js": "468a35e26131c66444d20eda74383c80f4c1f9c930f97aba7eb427d04553560c",
+    "explore/data/demo-risk-universe.json": "fe5182228134a45be23bedaed0345e2e128fb914a7df5d493e49a579cc097437",
+    "explore/css/styles.css": "be8283c465d372061609dc83e285bb805cb6191e6aadc0ae833c65570701c0b3",
+    "CNAME": "7ba099e1e8ccc79246708256abebcc72cafe9836356b2c4ba856f3ce464d12c4"
+  },
+  "unaffected_routes": [
+    {
+      "url": "https://demo.airum.ai/explore/",
+      "sha256": "63cfc13353b93f54783fb26de2c55121fcfa37310997573bea6fb32bf74b9ab3"
+    },
+    {
+      "url": "https://demo.airum.ai/explore/control-info.html",
+      "sha256": "1f0ffdd37baec5d6221f3626c4727719f1f97d6418f9edc04a870d401a0d132d"
+    },
+    {
+      "url": "https://demo.airum.ai/examples/reduced-discovery-working-paper.html",
+      "sha256": "f2e0d0d6d613295bc9161a223720d6e46ab6fa72ee641f34541a5c7fb38b37da"
+    },
+    {
+      "url": "https://busera.github.io/airum/",
+      "sha256": "7e5604e93c449736878b05c3c62bdb40ba508646848aa969989031f63e4ab380"
+    },
+    {
+      "url": "https://busera.github.io/aeos/v2/",
+      "sha256": "2e1a4d40622cf097276d3ae1464f963b1cebf53fabbab4887744c314a152897f"
+    }
+  ],
+  "tests": {
+    "tests": 29,
+    "pass": 29,
+    "fail": 0
+  },
+  "fixture_correction": "Retained preflight-failure files explain the external-CSS/exact-44px assumption; corrected reader and >=44px contract, no product change.",
+  "reuse": "Exact preview HTML with resource relocation; both CSS files byte-identical. Ten-state/seven-image full review retained by identity."
+}

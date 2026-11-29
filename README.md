@@ -1,6 +1,10 @@
 # AIRUM: AI Risk Universe Matrix
 
-## Current visual overview draft
+## Visual overview publication candidate
+
+Owner selected **Publish the tested overview** for `https://demo.airum.ai/`, preserving the explorer, control pages, data and theme behavior. Reviewed checkpoint `433aeacadebb4a5017e1cae15dc4c998e701838b` is promoted by deterministic resource relocation only, with identical local CSS. Direct PA updates the affected parity/preservation contracts; no new runtime or dependency. [Prior canonical source](_backups/demo-before-overview-2026-11-29/README.md) remains recoverable. Source-bound deployment and live verification are pending.
+
+## Historical visual overview draft
 
 The new [overview preview](previews/demo-overview/index.html) brings the demo into the product page's planning-led, visual approach: a clear entry into the explorer, direct control and example-pack links, four source-grounded guiding themes, three native method diagrams and eleven detailed sections behind native disclosures. The existing assurance paragraph remains intact near the top. These diagrams explain the method; they are not views of a running inference engine.
 
