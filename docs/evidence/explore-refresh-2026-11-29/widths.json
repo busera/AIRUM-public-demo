@@ -1,0 +1,205 @@
+{
+  "states": [
+    {
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "risks": 10,
+      "candidates": 8,
+      "counts": [
+        "10",
+        "reduced",
+        "10"
+      ],
+      "small": [],
+      "badText": [],
+      "brokenFragments": [],
+      "foreign": [],
+      "failed": [],
+      "errors": [],
+      "mapScroll": false
+    },
+    {
+      "theme": "light",
+      "width": 1024,
+      "overflow": false,
+      "h1": 1,
+      "risks": 10,
+      "candidates": 8,
+      "counts": [
+        "10",
+        "reduced",
+        "10"
+      ],
+      "small": [],
+      "badText": [],
+      "brokenFragments": [],
+      "foreign": [],
+      "failed": [],
+      "errors": [],
+      "mapScroll": false
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "overflow": false,
+      "h1": 1,
+      "risks": 10,
+      "candidates": 8,
+      "counts": [
+        "10",
+        "reduced",
+        "10"
+      ],
+      "small": [],
+      "badText": [],
+      "brokenFragments": [],
+      "foreign": [],
+      "failed": [],
+      "errors": [],
+      "mapScroll": true
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "risks": 10,
+      "candidates": 8,
+      "counts": [
+        "10",
+        "reduced",
+        "10"
+      ],
+      "small": [],
+      "badText": [],
+      "brokenFragments": [],
+      "foreign": [],
+      "failed": [],
+      "errors": [],
+      "mapScroll": true
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "overflow": false,
+      "h1": 1,
+      "risks": 10,
+      "candidates": 8,
+      "counts": [
+        "10",
+        "reduced",
+        "10"
+      ],
+      "small": [],
+      "badText": [],
+      "brokenFragments": [],
+      "foreign": [],
+      "failed": [],
+      "errors": [],
+      "mapScroll": true
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "h1": 1,
+      "risks": 10,
+      "candidates": 8,
+      "counts": [
+        "10",
+        "reduced",
+        "10"
+      ],
+      "small": [],
+      "badText": [],
+      "brokenFragments": [],
+      "foreign": [],
+      "failed": [],
+      "errors": [],
+      "mapScroll": false
+    },
+    {
+      "theme": "dark",
+      "width": 1024,
+      "overflow": false,
+      "h1": 1,
+      "risks": 10,
+      "candidates": 8,
+      "counts": [
+        "10",
+        "reduced",
+        "10"
+      ],
+      "small": [],
+      "badText": [],
+      "brokenFragments": [],
+      "foreign": [],
+      "failed": [],
+      "errors": [],
+      "mapScroll": false
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "overflow": false,
+      "h1": 1,
+      "risks": 10,
+      "candidates": 8,
+      "counts": [
+        "10",
+        "reduced",
+        "10"
+      ],
+      "small": [],
+      "badText": [],
+      "brokenFragments": [],
+      "foreign": [],
+      "failed": [],
+      "errors": [],
+      "mapScroll": true
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "overflow": false,
+      "h1": 1,
+      "risks": 10,
+      "candidates": 8,
+      "counts": [
+        "10",
+        "reduced",
+        "10"
+      ],
+      "small": [],
+      "badText": [],
+      "brokenFragments": [],
+      "foreign": [],
+      "failed": [],
+      "errors": [],
+      "mapScroll": true
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "overflow": false,
+      "h1": 1,
+      "risks": 10,
+      "candidates": 8,
+      "counts": [
+        "10",
+        "reduced",
+        "10"
+      ],
+      "small": [],
+      "badText": [],
+      "brokenFragments": [],
+      "foreign": [],
+      "failed": [],
+      "errors": [],
+      "mapScroll": true
+    }
+  ],
+  "scope": "Visible controls and text ranges; intentional horizontal map scrolling is contained, not page overflow."
+}

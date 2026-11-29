@@ -1,0 +1,49 @@
+{
+  "publication": "Not attempted; live explorer equals frozen baseline.",
+  "branch": "draft/explorer-planning",
+  "baseline": "2f1c550c71ab73f8100252e2363542aac47aa18d",
+  "scope": "Explorer-only presentation; canonical pages, original application modules, reduced data, shared tokens/theme storage and hosting unchanged.",
+  "artifact_sha256": {
+    "previews/explore-refresh/README.md": "95a2d80f9b0140b903fa3ddd7e5495da8926c11727c874c5f11a087cb433f28d",
+    "previews/explore-refresh/control-info.html": "e2a7eb007b1637b921b20c42ba2537cccb9312f9e1d9f4fe8710d7d63e032e8a",
+    "previews/explore-refresh/data/demo-risk-universe.json": "fe5182228134a45be23bedaed0345e2e128fb914a7df5d493e49a579cc097437",
+    "previews/explore-refresh/explorer.css": "6de32d4a9c9b9867b31150fd6c5041c04b4a24d36fcec8b75d81bf0a66d9fecd",
+    "previews/explore-refresh/index.html": "68d05272d824b365a951e302a640d2bd0eda6acc9db8f8b26729702a79ce289d"
+  },
+  "tests": {
+    "tests": 33,
+    "pass": 33,
+    "fail": 0
+  },
+  "browser_states": 10,
+  "form_refinement_states": 10,
+  "journey": "journey.json",
+  "expanded_record_checks": 19,
+  "static_disclosures": 5,
+  "visual_review": {
+    "hero-light-1440.png": "Readable opening, counters and entry links; no clipping/overlap.",
+    "hero-dark-320.png": "Readable narrow navigation, controls and counters; normal bottom cropping.",
+    "path-dark-390.png": "Readable numbered navigation, no overlap; assurance area not fully in this crop, separately checked.",
+    "map-light-1440.png": "Labels remain in hexagons; selected-risk panel readable; geometry/family colors preserved.",
+    "records-dark-390.png": "Expanded source and control fields stack without horizontal spill.",
+    "context-light-1440.png": "Initial desktop native label truncated; retained as prior observation.",
+    "context-light-1440-wide.png": "Refined wider field shows complete selected label; controls clear, no overlap.",
+    "candidates-light-1440.png": "Readable hierarchy and controls; lower rows normally cropped."
+  },
+  "preserved_baseline_files": 94,
+  "live_sha256": "63cfc13353b93f54783fb26de2c55121fcfa37310997573bea6fb32bf74b9ab3",
+  "probe_records": [
+    "first-probe.json",
+    "probe-correction.json",
+    "journey-probe-correction.json",
+    "refinement.json"
+  ],
+  "limits": [
+    "No reading-load percentage claimed; first baseline metric was invalid.",
+    "Long native option labels can truncate on narrow phones; full original options/values retained.",
+    "Intentional internal horizontal scrolling remains for the honeycomb, with searchable-list alternative.",
+    "Desktop emulation is not physical-device or comprehensive accessibility acceptance.",
+    "A pre-existing undeclared favicon request is outside authored display resources."
+  ],
+  "next_action": "Owner publication decision; task-owned preview remains running for that decision."
+}

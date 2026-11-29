@@ -1,0 +1,9 @@
+{
+  "session_id": "proc_7562e5cb5ef4",
+  "pid": 23167,
+  "bind": "127.0.0.1",
+  "port": 8874,
+  "preview": "http://127.0.0.1:8874/previews/explore-refresh/",
+  "status": "running for bounded owner review/publication decision",
+  "cleanup": "Stop only this task-owned process after publication or if the owner declines continued preview."
+}

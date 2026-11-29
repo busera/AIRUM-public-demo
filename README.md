@@ -1,6 +1,12 @@
 # AIRUM: AI Risk Universe Matrix
 
-## Published visual overview
+## Explorer planning refresh, unpublished
+
+The [tested explorer preview](previews/explore-refresh/README.md) brings the interactive section into the accepted overview's visual language: planning-led entry links, a linked four-entry path, compact real counters, larger map labels, clearer records and context/output hierarchy. The original assurance text and detailed narrative remain available through native disclosures. Application modules, reduced risk/control data, shared theme/storage, all canonical pages and hosting settings remain unchanged.
+
+Local preview: **http://127.0.0.1:8874/previews/explore-refresh/**. Branch `draft/explorer-planning`, baseline `2f1c550c71ab73f8100252e2363542aac47aa18d`. Direct PA handled the bounded HTML/CSS composition and focused checks without a new dependency or external builder. [Source map](docs/evidence/explore-refresh-2026-11-29/sources.json), [verification](docs/evidence/explore-refresh-2026-11-29/verification.json) and [temporary preview process](docs/evidence/explore-refresh-2026-11-29/preview-process.json) own evidence and limits. Review the opening/path, then risk/control navigation, then context and candidates. No additional owner code review recommended; optional visual review is useful. This wave is uncommitted and unpublished. Next decision: publish the tested explorer or keep the preview for review.
+
+## Published overview baseline
 
 Published at **https://demo.airum.ai/** after the owner's explicit publication choice. Product commit `acfefd73e0b5c12bb00ea07a3b7b752d414a0197` promotes reviewed checkpoint `433aeacadebb4a5017e1cae15dc4c998e701838b` by resource relocation only, with identical local CSS. The overview now has planning-led entry links, source-grounded principles, native method/flow diagrams and expandable detail. Explorer/control/export behavior, risk data, shared theme storage and the existing Pages/CNAME binding remain unchanged. Direct PA updated only the affected contracts; no new runtime or dependency. [Prior source](_backups/demo-before-overview-2026-11-29/README.md) remains recoverable.
 

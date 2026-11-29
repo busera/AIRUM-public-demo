@@ -1,0 +1,17 @@
+{
+  "failure": "SyntaxError: Identifier n has already been declared.",
+  "cause": "Two probe calls reused a top-level const in one document.",
+  "scope": "Probe only; no product defect or product change.",
+  "completed_before_failure": [
+    "Ten form states and updated desktop capture saved.",
+    "Strategy search, empty result and family-filter assertions passed."
+  ],
+  "current_dom": {
+    "search": "",
+    "family": "AI Security and Malicious Use",
+    "names": [
+      "Prompt Injection & Input Manipulation"
+    ]
+  },
+  "fix": "Use block-scoped IIFEs and JSON-quoted selectors; resume from filter reset, not from the beginning."
+}

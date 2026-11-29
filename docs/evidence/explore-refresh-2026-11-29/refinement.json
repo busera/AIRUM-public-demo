@@ -1,0 +1,8 @@
+{
+  "route": "Direct PA for follow-on explorer-only CSS and no-JS presentation refinements; deterministic checks, no external builder/API/dependency.",
+  "visual_observation": "Initial context screenshot showed the long selected Audit context label truncated on desktop.",
+  "change": "Wider first field in a three-column form, with example-pack link on its own row; two-column/stacked breakpoints preserve narrow controls. Options/values unchanged.",
+  "no_js": "Explicit existing-interaction requirement stated in noscript; nonfunctional controls and unpopulated counters hidden, static example remains available.",
+  "limits": "Native long option labels may truncate on narrow screens; full source text and value are retained. No custom selector or logic change.",
+  "recheck": "Form-only geometry across the existing width/theme set plus updated desktop capture; other reviewed geometry reused."
+}

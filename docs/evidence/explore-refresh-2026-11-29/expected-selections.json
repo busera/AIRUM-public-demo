@@ -1,0 +1,58 @@
+{
+  "source": "Actual existing reduced-demo selectCandidateRisks export executed under Node, no private implementation.",
+  "cases": [
+    {
+      "answers": {
+        "auditContext": "business-audit",
+        "mainConcern": "governance",
+        "lifecycleStage": "plan"
+      },
+      "names": [
+        "Missing AI Inventory",
+        "Inadequate or Missing AI Governance Framework",
+        "AI Ambition-Feasibility Mismatch",
+        "Lack of Clear Accountability",
+        "AI Supply Chain & Third-Party Risk",
+        "Hallucinations (Confabulation)",
+        "Sensitive Data Disclosure & Inference",
+        "Metadata & Lineage Management Failure"
+      ]
+    },
+    {
+      "answers": {
+        "auditContext": "dedicated-ai",
+        "mainConcern": "security",
+        "lifecycleStage": "use"
+      },
+      "names": [
+        "Sensitive Data Disclosure & Inference",
+        "Prompt Injection & Input Manipulation",
+        "Metadata & Lineage Management Failure",
+        "Missing AI Inventory",
+        "Inadequate or Missing AI Governance Framework",
+        "AI Supply Chain & Third-Party Risk",
+        "AI Ambition-Feasibility Mismatch",
+        "Lack of Clear Accountability",
+        "Inadequate Verification & Validation"
+      ]
+    },
+    {
+      "answers": {
+        "auditContext": "business-audit",
+        "mainConcern": "data",
+        "lifecycleStage": "operate"
+      },
+      "names": [
+        "Sensitive Data Disclosure & Inference",
+        "Metadata & Lineage Management Failure",
+        "Hallucinations (Confabulation)",
+        "Missing AI Inventory",
+        "Inadequate or Missing AI Governance Framework",
+        "AI Supply Chain & Third-Party Risk",
+        "AI Ambition-Feasibility Mismatch",
+        "Lack of Clear Accountability",
+        "Prompt Injection & Input Manipulation"
+      ]
+    }
+  ]
+}

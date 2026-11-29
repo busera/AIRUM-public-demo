@@ -1,0 +1,272 @@
+[
+  {
+    "theme": "light",
+    "width": 1440,
+    "overflow": false,
+    "controls": [
+      {
+        "left": 159,
+        "right": 649.5,
+        "height": 48
+      },
+      {
+        "left": 665.5,
+        "right": 992.5,
+        "height": 48
+      },
+      {
+        "left": 1008.5,
+        "right": 1281,
+        "height": 48
+      },
+      {
+        "left": 159,
+        "right": 326.484375,
+        "height": 48
+      }
+    ]
+  },
+  {
+    "theme": "light",
+    "width": 1024,
+    "overflow": false,
+    "controls": [
+      {
+        "left": 99.609375,
+        "right": 924.390625,
+        "height": 48
+      },
+      {
+        "left": 99.609375,
+        "right": 504,
+        "height": 48
+      },
+      {
+        "left": 520,
+        "right": 924.390625,
+        "height": 48
+      },
+      {
+        "left": 99.609375,
+        "right": 267.09375,
+        "height": 48
+      }
+    ]
+  },
+  {
+    "theme": "light",
+    "width": 768,
+    "overflow": false,
+    "controls": [
+      {
+        "left": 93,
+        "right": 675,
+        "height": 48
+      },
+      {
+        "left": 93,
+        "right": 376,
+        "height": 48
+      },
+      {
+        "left": 392,
+        "right": 675,
+        "height": 48
+      },
+      {
+        "left": 93,
+        "right": 260.484375,
+        "height": 48
+      }
+    ]
+  },
+  {
+    "theme": "light",
+    "width": 390,
+    "overflow": false,
+    "controls": [
+      {
+        "left": 55,
+        "right": 335,
+        "height": 48
+      },
+      {
+        "left": 55,
+        "right": 335,
+        "height": 48
+      },
+      {
+        "left": 55,
+        "right": 335,
+        "height": 48
+      },
+      {
+        "left": 55,
+        "right": 222.484375,
+        "height": 48
+      }
+    ]
+  },
+  {
+    "theme": "light",
+    "width": 320,
+    "overflow": false,
+    "controls": [
+      {
+        "left": 55,
+        "right": 265,
+        "height": 48
+      },
+      {
+        "left": 55,
+        "right": 265,
+        "height": 48
+      },
+      {
+        "left": 55,
+        "right": 265,
+        "height": 48
+      },
+      {
+        "left": 55,
+        "right": 222.484375,
+        "height": 48
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "width": 1440,
+    "overflow": false,
+    "controls": [
+      {
+        "left": 159,
+        "right": 649.5,
+        "height": 48
+      },
+      {
+        "left": 665.5,
+        "right": 992.5,
+        "height": 48
+      },
+      {
+        "left": 1008.5,
+        "right": 1281,
+        "height": 48
+      },
+      {
+        "left": 159,
+        "right": 326.484375,
+        "height": 48
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "width": 1024,
+    "overflow": false,
+    "controls": [
+      {
+        "left": 99.609375,
+        "right": 924.390625,
+        "height": 48
+      },
+      {
+        "left": 99.609375,
+        "right": 504,
+        "height": 48
+      },
+      {
+        "left": 520,
+        "right": 924.390625,
+        "height": 48
+      },
+      {
+        "left": 99.609375,
+        "right": 267.09375,
+        "height": 48
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "width": 768,
+    "overflow": false,
+    "controls": [
+      {
+        "left": 93,
+        "right": 675,
+        "height": 48
+      },
+      {
+        "left": 93,
+        "right": 376,
+        "height": 48
+      },
+      {
+        "left": 392,
+        "right": 675,
+        "height": 48
+      },
+      {
+        "left": 93,
+        "right": 260.484375,
+        "height": 48
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "width": 390,
+    "overflow": false,
+    "controls": [
+      {
+        "left": 55,
+        "right": 335,
+        "height": 48
+      },
+      {
+        "left": 55,
+        "right": 335,
+        "height": 48
+      },
+      {
+        "left": 55,
+        "right": 335,
+        "height": 48
+      },
+      {
+        "left": 55,
+        "right": 222.484375,
+        "height": 48
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "width": 320,
+    "overflow": false,
+    "controls": [
+      {
+        "left": 55,
+        "right": 265,
+        "height": 48
+      },
+      {
+        "left": 55,
+        "right": 265,
+        "height": 48
+      },
+      {
+        "left": 55,
+        "right": 265,
+        "height": 48
+      },
+      {
+        "left": 55,
+        "right": 222.484375,
+        "height": 48
+      }
+    ]
+  }
+]

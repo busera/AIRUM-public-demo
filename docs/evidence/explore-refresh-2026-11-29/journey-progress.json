@@ -1,0 +1,94 @@
+{
+  "search": "Strategy search returned only AI Ambition-Feasibility Mismatch and one visible map node; assertion passed before probe error.",
+  "empty_search": "Zero records; assertion passed before probe error.",
+  "family_filter": {
+    "search": "",
+    "family": "AI Security and Malicious Use",
+    "names": [
+      "Prompt Injection & Input Manipulation"
+    ]
+  },
+  "map_keyboard": "Exact selected risk and control panel updated",
+  "theme_keyboard": {
+    "theme": "dark",
+    "stored": "dark",
+    "pressed": "true"
+  },
+  "context_changes": [
+    {
+      "answers": {
+        "auditContext": "business-audit",
+        "mainConcern": "governance",
+        "lifecycleStage": "plan"
+      },
+      "count": 8,
+      "names": [
+        "Missing AI Inventory",
+        "Inadequate or Missing AI Governance Framework",
+        "AI Ambition-Feasibility Mismatch",
+        "Lack of Clear Accountability",
+        "AI Supply Chain & Third-Party Risk",
+        "Hallucinations (Confabulation)",
+        "Sensitive Data Disclosure & Inference",
+        "Metadata & Lineage Management Failure"
+      ]
+    },
+    {
+      "answers": {
+        "auditContext": "dedicated-ai",
+        "mainConcern": "security",
+        "lifecycleStage": "use"
+      },
+      "count": 9,
+      "names": [
+        "Sensitive Data Disclosure & Inference",
+        "Prompt Injection & Input Manipulation",
+        "Metadata & Lineage Management Failure",
+        "Missing AI Inventory",
+        "Inadequate or Missing AI Governance Framework",
+        "AI Supply Chain & Third-Party Risk",
+        "AI Ambition-Feasibility Mismatch",
+        "Lack of Clear Accountability",
+        "Inadequate Verification & Validation"
+      ]
+    },
+    {
+      "answers": {
+        "auditContext": "business-audit",
+        "mainConcern": "data",
+        "lifecycleStage": "operate"
+      },
+      "count": 9,
+      "names": [
+        "Sensitive Data Disclosure & Inference",
+        "Metadata & Lineage Management Failure",
+        "Hallucinations (Confabulation)",
+        "Missing AI Inventory",
+        "Inadequate or Missing AI Governance Framework",
+        "AI Supply Chain & Third-Party Risk",
+        "AI Ambition-Feasibility Mismatch",
+        "Lack of Clear Accountability",
+        "Prompt Injection & Input Manipulation"
+      ]
+    }
+  ],
+  "anchors": [
+    "#honeycomb-title",
+    "#honeycomb-title",
+    "#context-title",
+    "#honeycomb-title",
+    "#explorer-title",
+    "#context-title",
+    "#results-title"
+  ],
+  "expanded_record_checks": 19,
+  "static_disclosures": 5,
+  "control_return": {
+    "path": "/previews/explore-refresh/",
+    "hash": "#demo-risk-01",
+    "theme": "dark",
+    "open": true
+  },
+  "example": "Actual example link reached existing static export",
+  "reload": "Theme persisted; app loaded ten reduced risks"
+}

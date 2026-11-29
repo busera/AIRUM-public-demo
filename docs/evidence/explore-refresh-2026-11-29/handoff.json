@@ -1,0 +1,12 @@
+{
+  "publication_decision": "Confirmation form timed out; no answer and no publication approval.",
+  "state": "Tested local draft, uncommitted and unpublished. Canonical explorer still equals baseline.",
+  "preview": "http://127.0.0.1:8874/previews/explore-refresh/",
+  "process": {
+    "session_id": "proc_7562e5cb5ef4",
+    "pid": 23167,
+    "status": "running, verified by process-manager readback for owner review"
+  },
+  "browser_cleanup": "Exact-URL close probe found no matching target and asserted. A separate read-only target-list reconciliation confirmed the task tab was already absent. No unrelated tab closed, no browser restart.",
+  "next_action": "Owner approval to publish the tested explorer; otherwise retain the local preview for review."
+}

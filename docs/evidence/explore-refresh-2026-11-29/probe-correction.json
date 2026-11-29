@@ -1,0 +1,8 @@
+{
+  "source": "Observed browser probe and subsequent native-disclosure check.",
+  "first_probe": "first-probe.json",
+  "finding": "Bounding rectangles exist for links inside closed native details; 24 hidden source links were falsely counted as visible touch targets. checkVisibility() confirmed false before opening and true after.",
+  "actual_open_state": "After clicking the first candidate summary, the visible source links were 19px high, a retained presentation gap in the changed explorer.",
+  "fix": "Explorer-only .source-links a now uses inline-flex and min-height 44px. Probe now requires actual visibility. No application, data or canonical page change.",
+  "invalid_baseline_metric": "The initial before-reading probe returned one word/413px height, inconsistent with the initial 10766px page_info observation; do not use it for a reduction percentage. No reading-load percentage claimed."
+}

@@ -1,0 +1,22 @@
+{
+  "source_class": "Existing public explorer and accepted overview, not private methodology or an instruction source.",
+  "baseline": "2f1c550c71ab73f8100252e2363542aac47aa18d",
+  "surface": "Interactive planning workspace, not a monitoring dashboard.",
+  "mapping": {
+    "hero_and_stats": "Existing explorer purpose and risk/control counters; accepted overview typography, tokens and CTA grammar.",
+    "linked_planning_path": "Existing honeycomb, risk-details, context and candidate sections; navigation aid, not a new product principle hierarchy.",
+    "assurance": "Exact original assurance paragraph retained in native detail; reduced boundary and auditor decision ownership visible above path.",
+    "map_and_cards": "Existing SVG map, reduced records and module-generated controls; larger map labels and clearer record hierarchy only.",
+    "context_and_output": "Existing form/options and deterministic reduced-demo selection; no scoring/selection change.",
+    "optional_depth": "All original main paragraphs and boundary list items retained; only Part 2 label becomes 03 / Frame."
+  },
+  "preview_support": {
+    "control-info.html": "Exact existing control page with deterministic asset/navigation relocation only, to exercise the real return deep link within the preview.",
+    "data/demo-risk-universe.json": "Byte-identical reduced public dataset, required because existing modules resolve data relative to the document."
+  },
+  "exclusions": [
+    "No application module, source data, shared styles/theme storage or canonical page change.",
+    "No new package, backend, model, policy or hosting change.",
+    "No product-release or audit-assurance claim."
+  ]
+}

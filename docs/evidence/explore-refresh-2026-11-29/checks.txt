@@ -1,0 +1,41 @@
+✔ Retained app pages and the frozen prior overview preserve the original design-adapter delta (3.409791ms)
+✔ Risk data, application/theme code, legacy CSS, images and publication settings retain baseline bytes (4.768709ms)
+✔ The local presentation layer uses AIRUM tokens, responsive geometry and no external asset or script dependency (0.374667ms)
+✔ The new overview preserves the full detailed narrative and assurance boundary (1.013417ms)
+✔ Three accepted native figures, an outside auditor gate and the existing four-stage method remain explicit (0.640875ms)
+✔ The overview adds no runtime, remote styling, private mechanism or broken local reference (1.430125ms)
+✔ Application pages, app/theme scripts, data, images and hosting settings stay byte-identical outside the declared overview/docs contract (6.709042ms)
+✔ The canonical overview is the exact reviewed preview with resource relocation and identical local CSS (0.342917ms)
+✔ The preview retains every application hook, input option, module and original deep-link ID (2.699166ms)
+✔ Every original main paragraph and boundary list item remains, with only the declared section label changed (0.366958ms)
+✔ Four linked planning entries and every local resource resolve without a new runtime (1.345917ms)
+✔ The accepted site, application, shared theme, data and hosting remain untouched (10.161625ms)
+✔ public files disclose only the approved v3.2 public count, not internal file paths or unpublished row artifacts (11.114917ms)
+✔ overview exposes the reduced-demo public boundary above the first explanatory card (0.243583ms)
+✔ reduced risk data includes structured audit procedure planning fields and applicable controls (1.601959ms)
+✔ interactive navigation and disclosure controls meet minimum touch target sizing (0.379625ms)
+✔ every page exposes a symbol-only dark-mode toggle (1.388333ms)
+✔ explore header remains readable in dark mode (0.3985ms)
+✔ browse risk examples renders one risk per row (0.325417ms)
+✔ explorer AI risk details omit risk-level audit procedure, ToD, and ToE sections (0.094875ms)
+✔ applicable control details keep audit procedure, ToD, and ToE sections (0.086084ms)
+✔ main explorer avoids duplicate Scoping Sector and Scoping AU controls (0.274708ms)
+✔ reduced working paper includes applicable control summary and audit procedure previews (0.145ms)
+✔ explore page links applicable control details and omits the retired sample-size reference page (0.240917ms)
+✔ browse risk examples keeps source basis but omits source links (0.122334ms)
+✔ public demo has npm test entry point (0.072292ms)
+✔ direct detail pages repeat the reduced public boundary (0.058291ms)
+✔ public disclaimer surfaces block overclaim interpretations at point of use (3.287791ms)
+✔ publication boundary defines private versus public provenance decisions (0.700292ms)
+✔ interpret output menu and standalone guide are removed (0.320167ms)
+✔ retired sample-size reference page and links stay removed (0.950875ms)
+✔ back-to-explore hash links are consumed by the explorer (0.147541ms)
+✔ AIRUM design context files exist for future design passes (0.041792ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 33
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 159.770916
