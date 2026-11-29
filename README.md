@@ -1,8 +1,10 @@
 # AIRUM: AI Risk Universe Matrix
 
-## Visual overview publication candidate
+## Published visual overview
 
-Owner selected **Publish the tested overview** for `https://demo.airum.ai/`, preserving the explorer, control pages, data and theme behavior. Reviewed checkpoint `433aeacadebb4a5017e1cae15dc4c998e701838b` is promoted by deterministic resource relocation only, with identical local CSS. Direct PA updates the affected parity/preservation contracts; no new runtime or dependency. [Prior canonical source](_backups/demo-before-overview-2026-11-29/README.md) remains recoverable. Source-bound deployment and live verification are pending.
+Published at **https://demo.airum.ai/** after the owner's explicit publication choice. Product commit `acfefd73e0b5c12bb00ea07a3b7b752d414a0197` promotes reviewed checkpoint `433aeacadebb4a5017e1cae15dc4c998e701838b` by resource relocation only, with identical local CSS. The overview now has planning-led entry links, source-grounded principles, native method/flow diagrams and expandable detail. Explorer/control/export behavior, risk data, shared theme storage and the existing Pages/CNAME binding remain unchanged. Direct PA updated only the affected contracts; no new runtime or dependency. [Prior source](_backups/demo-before-overview-2026-11-29/README.md) remains recoverable.
+
+[Publication verification](docs/evidence/demo-overview-publication-2026-11-29/verification.json) owns the exact-source deployment, live resources, actual demo/control-return/example and cross-site introduction links, keyboard theme continuity and fallback checks. It reuses the full draft review by artifact identity and records the external-CSS fixture correction separately from product behavior. The temporary preview server is stopped and its port is clear; use the live site. This closure changes documentation/evidence only. No additional owner code review recommended; optional visual review can start with the live hero, method maps and expanded detail. Website publication is not integrated AIRUM product-release acceptance.
 
 ## Historical visual overview draft
 

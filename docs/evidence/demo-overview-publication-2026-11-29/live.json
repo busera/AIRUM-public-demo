@@ -1,0 +1,76 @@
+{
+  "product_commit": "acfefd73e0b5c12bb00ea07a3b7b752d414a0197",
+  "resources": [
+    {
+      "path": "index.html",
+      "sha256": "62dd7ca15f92bbfb40cb28cecf501295aa9ca094479e2ed3a90e512dd605d996"
+    },
+    {
+      "path": "assets/demo-theme.css",
+      "sha256": "3d686989cf0841da1d5c5844cc4b0614bbba1a332cd072d4a1fcf7dc58b1806d"
+    },
+    {
+      "path": "assets/overview.css",
+      "sha256": "6c5fdb8999e80b087f8b60380a7805814ac885f6df8c9823d7a6c2b669a181d5"
+    },
+    {
+      "path": "assets/overview-visuals.css",
+      "sha256": "5d5ad0ba1fcd5526fdb6b38f0185634bd632ccd3a7c082f02089b00bf1043755"
+    },
+    {
+      "path": "explore/index.html",
+      "sha256": "63cfc13353b93f54783fb26de2c55121fcfa37310997573bea6fb32bf74b9ab3"
+    },
+    {
+      "path": "explore/control-info.html",
+      "sha256": "1f0ffdd37baec5d6221f3626c4727719f1f97d6418f9edc04a870d401a0d132d"
+    },
+    {
+      "path": "examples/reduced-discovery-working-paper.html",
+      "sha256": "f2e0d0d6d613295bc9161a223720d6e46ab6fa72ee641f34541a5c7fb38b37da"
+    },
+    {
+      "path": "explore/js/theme.js",
+      "sha256": "3d9e848543043b49fd975382ae68daf4765f2d4cd19d4de44d07b43b13e53126"
+    },
+    {
+      "path": "explore/js/app.js",
+      "sha256": "1b68f7d5b9a2fe516d3782a5156eaf0d8f76181aed037684c916230156acbe73"
+    },
+    {
+      "path": "explore/js/controlInfo.js",
+      "sha256": "468a35e26131c66444d20eda74383c80f4c1f9c930f97aba7eb427d04553560c"
+    },
+    {
+      "path": "explore/data/demo-risk-universe.json",
+      "sha256": "fe5182228134a45be23bedaed0345e2e128fb914a7df5d493e49a579cc097437"
+    },
+    {
+      "path": "explore/css/styles.css",
+      "sha256": "be8283c465d372061609dc83e285bb805cb6191e6aadc0ae833c65570701c0b3"
+    }
+  ],
+  "unchanged_routes": [
+    {
+      "url": "https://demo.airum.ai/explore/",
+      "sha256": "63cfc13353b93f54783fb26de2c55121fcfa37310997573bea6fb32bf74b9ab3"
+    },
+    {
+      "url": "https://demo.airum.ai/explore/control-info.html",
+      "sha256": "1f0ffdd37baec5d6221f3626c4727719f1f97d6418f9edc04a870d401a0d132d"
+    },
+    {
+      "url": "https://demo.airum.ai/examples/reduced-discovery-working-paper.html",
+      "sha256": "f2e0d0d6d613295bc9161a223720d6e46ab6fa72ee641f34541a5c7fb38b37da"
+    },
+    {
+      "url": "https://busera.github.io/airum/",
+      "sha256": "7e5604e93c449736878b05c3c62bdb40ba508646848aa969989031f63e4ab380"
+    },
+    {
+      "url": "https://busera.github.io/aeos/v2/",
+      "sha256": "2e1a4d40622cf097276d3ae1464f963b1cebf53fabbab4887744c314a152897f"
+    }
+  ],
+  "binding": "Existing main:/ and demo.airum.ai CNAME unchanged, verified by Pages API and source identity."
+}

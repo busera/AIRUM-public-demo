@@ -1,0 +1,103 @@
+{
+  "publication": "Published https://demo.airum.ai/",
+  "baseline": "edd312341d6833fc2b816c657bf98ea88be312c2",
+  "reviewed_checkpoint": "433aeacadebb4a5017e1cae15dc4c998e701838b",
+  "product_commit": "acfefd73e0b5c12bb00ea07a3b7b752d414a0197",
+  "deployment": {
+    "conclusion": "success",
+    "headSha": "acfefd73e0b5c12bb00ea07a3b7b752d414a0197",
+    "status": "completed",
+    "url": "https://github.com/busera/AIRUM-public-demo/actions/runs/46305617699"
+  },
+  "pages_build": {
+    "commit": "acfefd73e0b5c12bb00ea07a3b7b752d414a0197",
+    "status": "built"
+  },
+  "tests": {
+    "tests": 29,
+    "pass": 29,
+    "fail": 0
+  },
+  "promotion": {
+    "html": "Exact preview with deterministic resource relocation only.",
+    "css": "Both stylesheets byte-identical to reviewed preview.",
+    "app_data_theme_hosting": "Unchanged against frozen baseline and candidate."
+  },
+  "live": {
+    "record": "live.json",
+    "exact_resources": 12,
+    "unchanged_routes": 5,
+    "browser_record": "live-browser.json",
+    "states": [
+      {
+        "url": "https://demo.airum.ai/",
+        "theme": "light",
+        "canvas": "rgb(255, 255, 255)",
+        "width": 1440,
+        "overflow": false,
+        "visuals": 3,
+        "details": 11,
+        "h1": "Prepare your next\nAI audit planning.",
+        "foreign": []
+      },
+      {
+        "url": "https://demo.airum.ai/",
+        "theme": "dark",
+        "canvas": "rgb(17, 26, 35)",
+        "width": 320,
+        "overflow": false,
+        "visuals": 3,
+        "details": 11,
+        "h1": "Prepare your next\nAI audit planning.",
+        "foreign": []
+      }
+    ],
+    "journeys": [
+      "Actual overview to explorer, ten reduced risk cards",
+      "Control-detail page to exact-risk expanded return",
+      "Example-pack entry to existing static export",
+      "Product introduction round trip follows existing redirect to canonical demo URL"
+    ],
+    "interaction": [
+      "Keyboard theme change and localStorage state",
+      "Linked navigation and cache-bypassing reload retain theme",
+      "All twelve native disclosures toggle and restore",
+      "No-JS three diagrams, thirteen nodes and assurance canary",
+      "Reduced motion auto scroll and zero transition; overrides restored"
+    ]
+  },
+  "reuse": {
+    "record": "../demo-overview-2026-11-29/verification.json",
+    "artifact_sha256": {
+      "previews/demo-overview/overview.css": "6c5fdb8999e80b087f8b60380a7805814ac885f6df8c9823d7a6c2b669a181d5",
+      "previews/demo-overview/index.html": "b71c473807d584732bc596b00e4fbe8aea53883b68f86c92d2ffe94d57364da3",
+      "previews/demo-overview/visuals.css": "5d5ad0ba1fcd5526fdb6b38f0185634bd632ccd3a7c082f02089b00bf1043755",
+      "previews/demo-overview/README.md": "dd9eb23b5866ffa5a85be069c2baa8731960ff2051c8af5b8b7b85ca8f21480e"
+    },
+    "scope": "Full ten-state and seven-capture draft geometry/visual review retained by exact artifact identity, not rerun."
+  },
+  "visual_review": {
+    "live-hero-light-1440.png": "Inspected: readable text and entry links; no apparent clipping or overlap.",
+    "live-hero-dark-320.png": "Inspected: navigation and text fit; no overlap or clipping; normal viewport cropping below card."
+  },
+  "fixture_correction": {
+    "records": [
+      "preflight-failure.txt",
+      "preflight-failure.json"
+    ],
+    "finding": "External CSS omitted by old fixture; exact 44px assumption rejected valid 48px button minimum. Reader/at-least-44px assertion corrected, no product byte changed.",
+    "git_hygiene": "Two runner-only whitespace padding lines trimmed, explicitly recorded; failed result retained."
+  },
+  "cleanup": {
+    "preview_process": "proc_b7a27e7a3a31",
+    "result": "Killed via process manager, then no listener on port 8873.",
+    "browser": "Task-owned live tab closed by exact ID and absence confirmed separately; unrelated browser pages untouched."
+  },
+  "limits": [
+    "Desktop browser emulation is not physical-device or comprehensive accessibility acceptance.",
+    "Website publication does not establish integrated AIRUM product release acceptance.",
+    "Pre-existing undeclared favicon request returns 404 on loopback; authored resources verified separately.",
+    "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+  ],
+  "closure": "Documentation/evidence only. Final closure run, live candidate hashes and clean synchronized Git are checked after this record commit, not self-pinned here."
+}

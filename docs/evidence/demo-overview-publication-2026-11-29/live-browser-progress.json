@@ -1,0 +1,49 @@
+{
+  "states": [
+    {
+      "url": "https://demo.airum.ai/",
+      "theme": "light",
+      "canvas": "rgb(255, 255, 255)",
+      "width": 1440,
+      "overflow": false,
+      "visuals": 3,
+      "details": 11,
+      "h1": "Prepare your next\nAI audit planning.",
+      "foreign": []
+    },
+    {
+      "url": "https://demo.airum.ai/",
+      "theme": "dark",
+      "canvas": "rgb(17, 26, 35)",
+      "width": 320,
+      "overflow": false,
+      "visuals": 3,
+      "details": 11,
+      "h1": "Prepare your next\nAI audit planning.",
+      "foreign": []
+    }
+  ],
+  "keyboard_theme": "dark to light; storage verified",
+  "native_disclosures": 12,
+  "explorer": {
+    "path": "/explore/",
+    "theme": "light",
+    "cards": 10
+  },
+  "control": {
+    "title": "AI strategy feasibility and readiness review",
+    "theme": "light"
+  },
+  "control_backlink": {
+    "hash": "#demo-risk-01",
+    "risk": "demo-risk-01",
+    "open": true
+  },
+  "example": "actual example-pack link reached static export",
+  "reload": "root path and light theme retained",
+  "product_introduction_roundtrip": {
+    "url": "https://demo.airum.ai/",
+    "overview": true,
+    "theme": "light"
+  }
+}
