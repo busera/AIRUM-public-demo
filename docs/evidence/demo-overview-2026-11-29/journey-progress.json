@@ -1,0 +1,103 @@
+{
+  "keyboard_theme": {
+    "theme": "light",
+    "stored": "light"
+  },
+  "section_anchors": [
+    "principles",
+    "method"
+  ],
+  "disclosures": [
+    {
+      "i": 0,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 1,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 2,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 3,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 4,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 5,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 6,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 7,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 8,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 9,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 10,
+      "changed": true,
+      "restored": true
+    },
+    {
+      "i": 11,
+      "changed": true,
+      "restored": true
+    }
+  ],
+  "primary_explorer_link": {
+    "path": "/explore/",
+    "title": "\ud83d\udc34 AIRUM - exploration and selection demo",
+    "theme": "light",
+    "cards": 10
+  },
+  "direct_control_link": {
+    "path": "/explore/control-info.html",
+    "query": "?controlId=ctl-ai-strategy-feasibility-readiness-review&riskId=demo-risk-01",
+    "title": "AI strategy feasibility and readiness review",
+    "theme": "light",
+    "sections": [
+      "Assurance Boundary",
+      "Control Summary",
+      "Control Sources",
+      "Audit Procedure",
+      "Test of Design (ToD)",
+      "Test of Effectiveness (ToE)",
+      "Related AI Risk"
+    ],
+    "backlinks": [
+      {
+        "text": "Back to explore",
+        "href": "http://127.0.0.1:8873/explore/#demo-risk-01"
+      },
+      {
+        "text": "Return to this risk in the explorer",
+        "href": "http://127.0.0.1:8873/explore/#demo-risk-01"
+      }
+    ]
+  }
+}

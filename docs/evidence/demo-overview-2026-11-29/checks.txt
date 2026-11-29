@@ -1,0 +1,36 @@
+✔ All four demo pages add only the shared stylesheet and masthead, retaining exact original content and wiring (3.394416ms)
+✔ Risk data, application/theme code, legacy CSS, images and publication settings retain baseline bytes (3.267333ms)
+✔ The local presentation layer uses AIRUM tokens, responsive geometry and no external asset or script dependency (0.292834ms)
+✔ The new overview preserves the full detailed narrative and assurance boundary (1.110708ms)
+✔ Three accepted native figures, an outside auditor gate and the existing four-stage method remain explicit (0.6975ms)
+✔ The overview adds no runtime, remote styling, private mechanism or broken local reference (1.453791ms)
+✔ All published pages, app/theme scripts, data, images and hosting settings stay byte-identical (6.493875ms)
+✔ public files disclose only the approved v3.2 public count, not internal file paths or unpublished row artifacts (6.3345ms)
+✔ overview exposes the reduced-demo public boundary above the first explanatory card (0.151792ms)
+✔ reduced risk data includes structured audit procedure planning fields and applicable controls (1.43125ms)
+✔ interactive navigation and disclosure controls meet minimum touch target sizing (0.229167ms)
+✔ every page exposes a symbol-only dark-mode toggle (1.020416ms)
+✔ explore header remains readable in dark mode (0.342459ms)
+✔ browse risk examples renders one risk per row (0.257792ms)
+✔ explorer AI risk details omit risk-level audit procedure, ToD, and ToE sections (0.08575ms)
+✔ applicable control details keep audit procedure, ToD, and ToE sections (0.083334ms)
+✔ main explorer avoids duplicate Scoping Sector and Scoping AU controls (0.238542ms)
+✔ reduced working paper includes applicable control summary and audit procedure previews (0.125416ms)
+✔ explore page links applicable control details and omits the retired sample-size reference page (0.23125ms)
+✔ browse risk examples keeps source basis but omits source links (0.103417ms)
+✔ public demo has npm test entry point (0.055ms)
+✔ direct detail pages repeat the reduced public boundary (0.051916ms)
+✔ public disclaimer surfaces block overclaim interpretations at point of use (2.053834ms)
+✔ publication boundary defines private versus public provenance decisions (0.522ms)
+✔ interpret output menu and standalone guide are removed (0.188083ms)
+✔ retired sample-size reference page and links stay removed (0.581333ms)
+✔ back-to-explore hash links are consumed by the explorer (0.123041ms)
+✔ AIRUM design context files exist for future design passes (0.034583ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 142.61925

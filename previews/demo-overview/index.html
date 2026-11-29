@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the AIRUM demo for AI audit planning: selected risks, expected controls, audit procedure guidance and an example preparation pack.">
+  <title>AIRUM | Explore AI audit planning</title>
+  <link rel="stylesheet" href="../../assets/demo-theme.css">
+  <link rel="stylesheet" href="visuals.css">
+  <link rel="stylesheet" href="overview.css">
+</head>
+<body class="airum-demo airum-page overview-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="demo-masthead">
+    <a class="demo-brand" href="#main"><span aria-hidden="true">ai/</span><strong>AIRUM</strong><small>Interactive demo</small></a>
+    <nav class="overview-nav" aria-label="AIRUM overview navigation"><a href="#principles">Principles</a><a href="#method">Method</a><a href="../../explore/">Try the demo</a><a href="https://busera.github.io/airum/">Product overview</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">☾</button>
+  </div>
+  <header class="overview-hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">AIRUM / AI Risk Universe Matrix</p>
+        <h1>Prepare your next<br><span>AI audit planning.</span></h1>
+        <p class="lead">Explore AI risks. Inspect expected controls. Bring candidate topics and better questions into your next audit conversation.</p>
+        <div class="actions"><a class="button primary" href="../../explore/">Explore the demo <span aria-hidden="true">↗</span></a><a class="button" href="../../examples/reduced-discovery-working-paper.html">See an example pack <span aria-hidden="true">↗</span></a></div>
+        <p class="hero-note">A reduced public demonstration. Your evidence and judgment shape the audit.</p>
+      </div>
+      <aside class="overview-launch" aria-labelledby="launch-title">
+        <p class="eyebrow">Start here</p><h2 id="launch-title" class="launch-title">Follow the planning trail.</h2>
+        <ol class="launch-list">
+          <li><a href="../../explore/"><span class="number">01</span><span><strong>Explore the risk examples</strong><small>Browse the universe, filter by family and inspect candidate risks.</small></span><span aria-hidden="true">↗</span></a></li>
+          <li><a href="../../explore/control-info.html?controlId=ctl-ai-strategy-feasibility-readiness-review&amp;riskId=demo-risk-01"><span class="number">02</span><span><strong>Inspect an applicable control</strong><small>Read its purpose, Audit Procedure, Test of Design and Test of Effectiveness.</small></span><span aria-hidden="true">↗</span></a></li>
+          <li><a href="../../examples/reduced-discovery-working-paper.html"><span class="number">03</span><span><strong>See the preparation pack</strong><small>Review a fictional selection, evidence requests and scope decisions.</small></span><span aria-hidden="true">↗</span></a></li>
+        </ol>
+      </aside>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <aside class="overview-boundary" aria-labelledby="assurance-boundary-title">
+      <p class="eyebrow">Reduced AIRUM Public Demo: v3.2.1</p>
+      <p>Selected risks and representative controls. Final scope, evidence judgments and conclusions remain with the auditor.</p>
+      <details><summary id="assurance-boundary-title">Assurance boundary</summary><p>Reduced AIRUM Public Demo: v3.2.1 is a public introduction to AIRUM. No private audit material. It shows selected risks, representative controls, and summarized source references only. It does not include the full AIRUM data core, methodology, evidence base, scoring logic, or private audit material. AIRUM is a pre-discovery preparation aid. It does not provide legal advice, does not provide audit assurance, source-perfect validation, or final workpapers.</p></details>
+    </aside>
+    <section id="principles" class="overview-section">
+      <div class="section-intro"><p class="eyebrow">01 / Principles</p><h2>A broad starting point.<br>A plan you can question.</h2><p>Connect risk knowledge to the actual audit context, with a rationale you can inspect and assumptions you can challenge.</p></div>
+      <ul class="principle-list">
+        <li><span class="eyebrow">Coverage</span><h3>Start with the risk universe</h3><p>Look across AI risk families before deciding what belongs in the engagement.</p></li>
+        <li><span class="eyebrow">Traceability</span><h3>Use deterministic preparation</h3><p>Review why a candidate topic appears and which context makes it relevant.</p></li>
+        <li><span class="eyebrow">Evidence</span><h3>Make assumptions visible</h3><p>Take expected controls and discovery questions into the auditee conversation.</p></li>
+        <li><span class="eyebrow">Judgment</span><h3>Keep the auditor in control</h3><p>Retain, amend, escalate, defer or remove a topic as the facts become clearer.</p></li>
+      </ul>
+    </section>
+    <section id="method" class="overview-section" aria-labelledby="method-map-title"><figure class="airum-visual" data-airum-visual="method">
+        <figcaption><p class="eyebrow">How the risk universe takes shape</p><h2 id="method-map-title">Two ways in.<br>One structured risk universe.</h2><p>Start with what can go wrong, and work backwards from what good control should prevent.</p></figcaption>
+        <div class="method-map" aria-label="Two complementary source paths inform the same AI risk universe">
+          <ul class="method-inputs">
+            <li class="visual-node" data-visual-node="failure-modes"><span class="visual-label">Risk-first path</span><h3>Known failure modes</h3><p>Threats, incidents and documented AI risks.</p></li>
+            <li class="visual-node" data-visual-node="control-expectations"><span class="visual-label">Control-first path</span><h3>Governance and control expectations</h3><p>What negative outcome is each requirement meant to prevent?</p></li>
+          </ul>
+          <div class="visual-node visual-merge" data-visual-node="risk-universe"><span class="visual-label">Bring the two paths together</span><h3>Source-backed AI risk universe</h3><p>Connect risks, expected controls and audit-relevant process areas.</p></div>
+        </div>
+        <p class="visual-note">Complementary inputs, not successive stages. This map explains the method; it does not expose the private mappings or scoring rules.</p>
+      </figure></section>
+    <section id="workflow" class="overview-section">
+      <div class="section-intro"><p class="eyebrow">02 / From context to challenge</p><h2>Turn the universe into<br>a useful first conversation.</h2><p>Use the audit context to prepare candidate topics, then test the assumptions behind them.</p></div>
+      <ol class="overview-steps"><li><h3>1. Start with context</h3><p>Define the process, AI use, lifecycle stage, data dependency, vendor role, governance maturity, and specialist overlays.</p></li>
+<li><h3>2. Map likely risks</h3><p>Connect context to the AI Risk Universe, expected controls, discovery questions, and dependencies.</p></li>
+<li><h3>3. Group by audit use</h3><p>Separate baseline governance topics, direct candidates, specialist dependencies, lifecycle items, and watch items.</p></li>
+<li><h3>4. Challenge the output</h3><p>Keep, amend, escalate, defer, or remove risks based on discovery evidence, legal/compliance review where relevant, and auditor judgment.</p></li></ol>
+    </section>
+    <section class="overview-section" aria-labelledby="audit-use-map-title"><figure class="airum-visual use-visual" data-airum-visual="audit-use">
+          <figcaption><p class="eyebrow">Different uses, different conversations</p><h2 id="audit-use-map-title">A candidate topic is not<br>automatically an audit test.</h2><p>Separate the role a topic plays before deciding how the team should address it.</p></figcaption>
+          <div class="use-origin visual-node" data-visual-node="candidate-topics"><span class="visual-label">A shared starting pool</span><h3>Candidate topics</h3></div>
+          <ul class="use-branches" aria-label="Five parallel audit uses, not five sequential steps">
+            <li class="visual-node" data-visual-node="baseline"><h3>Baseline governance</h3><p>Consider across the engagement's AI governance context.</p></li>
+            <li class="visual-node" data-visual-node="direct"><h3>Direct process risks</h3><p>Examine in the process under discussion.</p></li>
+            <li class="visual-node" data-visual-node="specialist"><h3>Specialist dependencies</h3><p>Bring in expertise outside the core team's remit.</p></li>
+            <li class="visual-node" data-visual-node="lifecycle"><h3>Lifecycle considerations</h3><p>Check relevance to the current or planned stage.</p></li>
+            <li class="visual-node" data-visual-node="watch"><h3>Contextual watch items</h3><p>Revisit when the conversation establishes more facts.</p></li>
+          </ul>
+          <p class="visual-note">Parallel audit-use distinctions. They do not represent a ranking, five mandatory steps or a final scope decision.</p>
+        </figure></section>
+    <section class="overview-section" aria-labelledby="review-map-title"><figure class="airum-visual" data-airum-visual="review">
+        <figcaption><p class="eyebrow">Evidence changes the preparation</p><h2 id="review-map-title">Make the first plan<br>easy to challenge.</h2><p>Bring assumptions into the discussion, then revise them as the actual process becomes clearer.</p></figcaption>
+        <div class="review-loop">
+          <ol class="review-cycle" aria-label="Preparation, discussion and evidence feed an iterative review">
+            <li class="visual-node" data-visual-node="preparation"><span class="visual-label">Prepare</span><h3>Candidate risks and assumptions</h3><p>Bring expected controls, questions and evidence requests.</p></li>
+            <li class="visual-node" data-visual-node="conversation"><span class="visual-label">Discuss</span><h3>The auditee's actual context</h3><p>Confirm AI use, ownership, dependencies and lifecycle.</p></li>
+            <li class="visual-node" data-visual-node="evidence"><span class="visual-label">Challenge</span><h3>Evidence and revised assumptions</h3><p>Identify what supports, changes or removes a candidate topic.</p></li>
+          </ol>
+          <p class="feedback-return"><span aria-hidden="true">↶</span> Revise the preparation when evidence changes the assumptions.</p>
+        </div>
+        <div class="auditor-gate" data-visual-node="auditor-decisions"><span class="visual-label">Decision owner, outside the preparation loop</span><h3>The auditor decides</h3><ul aria-label="Possible auditor dispositions"><li>Retain</li><li>Amend</li><li>Escalate</li><li>Defer</li><li>Remove</li></ul><p>Final scope, evidence judgments and conclusions remain with the auditor.</p></div>
+        <p class="visual-note">An explanatory review loop, not an autonomous audit workflow or a released decision engine.</p>
+      </figure></section>
+    <section id="details" class="overview-section">
+      <div class="section-intro"><p class="eyebrow">03 / Explore further</p><h2>Go deeper when<br>the question needs it.</h2><p>The detailed introduction remains here, alongside the interactive explorer and example export.</p></div>
+      <div class="reference-depth"><details data-original-section="1"><summary>What AIRUM contains</summary><div><h2>What AIRUM is</h2>
+      <p>AIRUM stands for AI Risk Universe Matrix. It has two connected purposes. First, it is a curated AI Risk Universe for exploration, education, methodology development, and risk-based AI audit planning. The internal working universe is source-backed, meaning internal AIRUM retains provenance support without making this public demo source-perfect, and is organized across seven families: strategy and value management, organization and culture, governance and risk, data management, engineering and lifecycle, security and malicious use, and societal and ethical impact.</p>
+      <p>Second, AIRUM is a deterministic Risk Scoping layer. It turns structured audit context into a reviewable pre-discovery preparation pack: candidate AI risks, baseline governance checks, process-specific considerations, expected controls, discovery questions, lifecycle assumptions, and specialist dependencies.</p>
+      <p>The goal is not to automate audit judgment. The goal is to make the first version of the audit conversation stronger, more traceable, and easier to challenge.</p></div></details>
+<details data-original-section="2"><summary>Methodology and source families</summary><div><h2>Methodology at a glance</h2>
+      <p>AIRUM combines two ways of building an AI risk universe.</p>
+      <p>One path starts from known AI failure modes: documented threats, vulnerabilities, and incidents are grouped into audit-relevant AI Risk families.</p>
+      <p>The second path works backwards from controls and governance expectations: if a standard, maturity model, or guidance document requires a control, AIRUM asks what risk would materialize if that control were missing or weak.</p>
+      <p>This dual-path approach helps AIRUM connect technical AI risks, governance expectations, organizational maturity, and audit discovery needs. The public demo shows the shape of the method without publishing the full 67-risk AIRUM v3.2 data core, 75 consolidated controls, 212 risk-control mappings, internal source labels/rationale, scoring logic, or internal rules.</p></div></details>
+<details data-original-section="3"><summary>The scoping problem</summary><div><div class="card">
+        <h2>The problem</h2>
+        <p>AI can sit inside models, vendor platforms, business processes, spreadsheet workflows, research activities, customer-facing tools, or informal productivity shortcuts. Audit teams can scope too narrowly and miss how AI is used, or scope too broadly and create noise.</p>
+      </div>
+      <div class="card">
+        <h2>The method</h2>
+        <p>AIRUM keeps the risk universe broad enough to avoid blind spots, then applies structured scoping so auditors can focus on the risks, controls, questions, and dependencies that matter for the audit context.</p>
+      </div></div></details>
+<details data-original-section="4"><summary>The four-stage method</summary><div><div class="method-step"><h3>1. Start with context</h3><p>Define the process, AI use, lifecycle stage, data dependency, vendor role, governance maturity, and specialist overlays.</p></div>
+      <div class="method-step"><h3>2. Map likely risks</h3><p>Connect context to the AI Risk Universe, expected controls, discovery questions, and dependencies.</p></div>
+      <div class="method-step"><h3>3. Group by audit use</h3><p>Separate baseline governance topics, direct candidates, specialist dependencies, lifecycle items, and watch items.</p></div>
+      <div class="method-step"><h3>4. Challenge the output</h3><p>Keep, amend, escalate, defer, or remove risks based on discovery evidence, legal/compliance review where relevant, and auditor judgment.</p></div></div></details>
+<details data-original-section="5"><summary>Why deterministic scoping matters</summary><div><h2>Why deterministic scoping matters</h2>
+      <p>AIRUM's current Risk Scoping approach is deterministic by design. For early audit planning, a black-box answer is not enough: the auditor needs to inspect why a risk appeared and decide whether it is a baseline governance topic, process-specific candidate risk, specialist dependency, lifecycle consideration, or conditional item.</p>
+      <p>AI or probabilistic methods may later support summarization, enrichment, or adjacent-risk suggestions. They should not replace the audit judgment layer. Determinism protects traceability and keeps the auditor in control.</p></div></details>
+<details data-original-section="6"><summary>Preparing the auditee conversation</summary><div><h2>How an auditor would use it</h2>
+      <p>AIRUM is used before discovery, not after the conclusion has already formed. The preparation pack helps the team walk into the first discussion with better assumptions to test.</p>
+      <ul>
+        <li>Where is AI used or planned?</li>
+        <li>Is it internally developed, vendor-provided, embedded in a platform, or informally adopted by users?</li>
+        <li>What data is used, who owns it, and which controls are expected?</li>
+        <li>Which risks are directly in scope, and which are dependencies or specialist topics?</li>
+        <li>What should be retained, escalated, deferred, or removed after the auditee explains the actual process?</li>
+      </ul></div></details>
+<details data-original-section="7"><summary>Challenge this output</summary><div><h2>Challenge this output</h2>
+      <p>Use AIRUM output as a challengeable starting point. For each candidate risk, ask why it appears, which assumption caused it, what evidence would remove it, what evidence would escalate it, whether a specialist or legal/compliance review is needed, and which disclosure-safe source family supports the expected control.</p></div></details>
+<details data-original-section="8"><summary>Teaching, audit and research</summary><div><h2>Teaching, Internal Audit, and research use</h2>
+      <p>AIRUM can support teaching in IT audit, AI governance, digital trust, risk management, responsible AI, and applied information systems. Students can work from a short AI use case, review a candidate risk shortlist, challenge unsupported assumptions, and draft discovery questions.</p>
+      <p>For Internal Audit organizations, AIRUM is a commercial collaboration concept for preparing AI audit discovery, challenging scope assumptions, and structuring early auditee conversations before formal fieldwork starts.</p>
+      <p>Research use could compare expert manual scoping with structured AIRUM-supported scoping, test risk coverage and rationale quality, study AI risk-to-audit-universe mapping, evaluate deterministic methods against LLM-assisted enrichment, or assess whether students and auditors better detect weak evidence after using the case.</p></div></details>
+<details data-original-section="9"><summary>Collaboration</summary><div><h2>Collaboration interest</h2>
+      <p>AIRUM is aimed at Internal Audit teams looking for a more disciplined way to prepare AI risk discovery, universities and researchers interested in empirical validation of AI risk-to-audit-universe mapping, and event or conference organizers looking for practitioner-led material on AI risk, audit methodology, and digital trust.</p></div></details>
+<details data-original-section="10"><summary>What the example export contains</summary><div><h2>Example export</h2>
+      <p>A fictional, ten-risk selection sample uses the same 10 risks as the Explore page and shows how AIRUM can move from broad AI risk coverage to a concrete pre-discovery working paper. It includes selected candidate AI Risks, why each risk appears, expected controls, discovery questions, and evidence to request.</p>
+      <p>The sample is deliberately reduced. It demonstrates the output shape without publishing the full working method, internal scoring, source mappings, or private audit material.</p>
+      <p><a href="../../examples/reduced-discovery-working-paper.html">Open example export</a></p></div></details>
+<details data-original-section="11"><summary>Responsibilities and limits</summary><div><h2>Boundary</h2>
+      <p>AIRUM is a working preparation concept and methodology prototype. This reduced public demo shows selected AIRUM risks, representative controls, and summarized source references only. It is not the full AIRUM method or evidence base. AIRUM does not decide final audit scope, assess control effectiveness, calculate residual risk, provide legal or compliance conclusions without legal/compliance review, validate that an AI system is safe, fair, secure, compliant, or well governed, verify every source and control rationale end-to-end for public release, or provide final audit workpapers without engagement-specific tailoring.</p>
+      <p>This public version is intentionally reduced. It does not publish the full working implementation, internal rules, scoring logic, data mappings, private audit material, or complete methodology package.</p></div></details></div>
+    </section>
+    <section class="overview-closing">
+      <p class="eyebrow">Try AIRUM</p><h2>Put the method<br>into an audit context.</h2><p>Explore the reduced risk universe, inspect the control guidance and decide which assumptions you would test first.</p>
+      <div class="closing-links"><a class="button primary" href="../../explore/">Explore and select <span aria-hidden="true">↗</span></a><a href="../../examples/reduced-discovery-working-paper.html">Example export</a><a href="https://busera.github.io/airum/">AIRUM product overview</a></div>
+    </section>
+  </main>
+  <footer><div class="wrap"><p>Andre Buser. Views are my own. This repository describes conceptual design patterns and lessons from personal project work.</p><a href="https://github.com/busera/AIRUM-public-demo/tree/main">GitHub source</a></div></footer>
+  <script type="module" src="../../explore/js/theme.js?v=20260527-svg-theme-toggle"></script>
+</body>
+</html>

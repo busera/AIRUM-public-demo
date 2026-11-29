@@ -1,0 +1,246 @@
+{
+  "publication": "not attempted",
+  "branch": "draft/demo-overview-visual",
+  "baseline": "edd312341d6833fc2b816c657bf98ea88be312c2",
+  "scope": "New overview prototype; canonical demo pages/logic/data and shared adapter unchanged. README is the only amended baseline file.",
+  "artifact_sha256": {
+    "previews/demo-overview/overview.css": "6c5fdb8999e80b087f8b60380a7805814ac885f6df8c9823d7a6c2b669a181d5",
+    "previews/demo-overview/index.html": "b71c473807d584732bc596b00e4fbe8aea53883b68f86c92d2ffe94d57364da3",
+    "previews/demo-overview/visuals.css": "5d5ad0ba1fcd5526fdb6b38f0185634bd632ccd3a7c082f02089b00bf1043755",
+    "previews/demo-overview/README.md": "dd9eb23b5866ffa5a85be069c2baa8731960ff2051c8af5b8b7b85ca8f21480e"
+  },
+  "tests": {
+    "tests": 28,
+    "pass": 28,
+    "fail": 0
+  },
+  "browser_states": [
+    {
+      "theme": "light",
+      "width": 1440,
+      "canvas": "rgb(255, 255, 255)",
+      "overflow": false,
+      "h1": 1,
+      "visuals": 3,
+      "badText": [],
+      "brokenFragments": [],
+      "smallControls": [],
+      "outside": true,
+      "railError": [
+        0,
+        0
+      ],
+      "stepArrow": "\"\u2192\"",
+      "foreign": []
+    },
+    {
+      "theme": "light",
+      "width": 1024,
+      "canvas": "rgb(255, 255, 255)",
+      "overflow": false,
+      "h1": 1,
+      "visuals": 3,
+      "badText": [],
+      "brokenFragments": [],
+      "smallControls": [],
+      "outside": true,
+      "railError": [
+        0,
+        0
+      ],
+      "stepArrow": "\"\u2192\"",
+      "foreign": []
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "canvas": "rgb(255, 255, 255)",
+      "overflow": false,
+      "h1": 1,
+      "visuals": 3,
+      "badText": [],
+      "brokenFragments": [],
+      "smallControls": [],
+      "outside": true,
+      "railError": [
+        0,
+        0
+      ],
+      "stepArrow": "\"\u2193\"",
+      "foreign": []
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "canvas": "rgb(255, 255, 255)",
+      "overflow": false,
+      "h1": 1,
+      "visuals": 3,
+      "badText": [],
+      "brokenFragments": [],
+      "smallControls": [],
+      "outside": true,
+      "railError": [
+        0,
+        0
+      ],
+      "stepArrow": "\"\u2193\"",
+      "foreign": []
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "canvas": "rgb(255, 255, 255)",
+      "overflow": false,
+      "h1": 1,
+      "visuals": 3,
+      "badText": [],
+      "brokenFragments": [],
+      "smallControls": [],
+      "outside": true,
+      "railError": [
+        0,
+        0
+      ],
+      "stepArrow": "\"\u2193\"",
+      "foreign": []
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "canvas": "rgb(17, 26, 35)",
+      "overflow": false,
+      "h1": 1,
+      "visuals": 3,
+      "badText": [],
+      "brokenFragments": [],
+      "smallControls": [],
+      "outside": true,
+      "railError": [
+        0,
+        0
+      ],
+      "stepArrow": "\"\u2192\"",
+      "foreign": []
+    },
+    {
+      "theme": "dark",
+      "width": 1024,
+      "canvas": "rgb(17, 26, 35)",
+      "overflow": false,
+      "h1": 1,
+      "visuals": 3,
+      "badText": [],
+      "brokenFragments": [],
+      "smallControls": [],
+      "outside": true,
+      "railError": [
+        0,
+        0
+      ],
+      "stepArrow": "\"\u2192\"",
+      "foreign": []
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "canvas": "rgb(17, 26, 35)",
+      "overflow": false,
+      "h1": 1,
+      "visuals": 3,
+      "badText": [],
+      "brokenFragments": [],
+      "smallControls": [],
+      "outside": true,
+      "railError": [
+        0,
+        0
+      ],
+      "stepArrow": "\"\u2193\"",
+      "foreign": []
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "canvas": "rgb(17, 26, 35)",
+      "overflow": false,
+      "h1": 1,
+      "visuals": 3,
+      "badText": [],
+      "brokenFragments": [],
+      "smallControls": [],
+      "outside": true,
+      "railError": [
+        0,
+        0
+      ],
+      "stepArrow": "\"\u2193\"",
+      "foreign": []
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "canvas": "rgb(17, 26, 35)",
+      "overflow": false,
+      "h1": 1,
+      "visuals": 3,
+      "badText": [],
+      "brokenFragments": [],
+      "smallControls": [],
+      "outside": true,
+      "railError": [
+        0,
+        0
+      ],
+      "stepArrow": "\"\u2193\"",
+      "foreign": []
+    }
+  ],
+  "visual_review": {
+    "captures": [
+      "hero-light-1440.png",
+      "hero-dark-320.png",
+      "principles-dark-390.png",
+      "method-light-1440.png",
+      "workflow-light-1440.png",
+      "audit-use-dark-320.png",
+      "review-dark-320.png"
+    ],
+    "result": "All seven inspected: readable, clear sequence/branches/convergence, auditor decision outside loop; no clipping or overlap. Ordinary viewport cropping excluded."
+  },
+  "journey": "journey.json",
+  "preserved_baseline_files": 57,
+  "source_figures": "All three figures byte-identical to accepted public source; diagram CSS identical. New overview cascade and geometry verified separately.",
+  "voice_review": {
+    "personal_voice": "Direct, practitioner-led, evidence/judgment distinctions retained; approved source copy reused.",
+    "senior_director_overlay": "Not applied to product demonstration.",
+    "supplementary_profile": "Exact CLI read unavailable; embedded baseline used. No notes changed."
+  },
+  "limits": [
+    "Authored method diagrams are not a released inference or decision engine.",
+    "No-JS supports static reading; theme switching and explorer require scripts.",
+    "No physical-device or complete accessibility acceptance.",
+    "The browser's undeclared /favicon.ico request returns 404 on the existing demo server; no favicon added in this overview-only wave."
+  ],
+  "process": "Loopback preview proc_b7a27e7a3a31, PID 78313, retained pending owner publication/review choice.",
+  "browser_cleanup": "Exact task tab closed; subsequent Target.getTargets readback confirms absence. Loopback server remains running for owner review.",
+  "next_action": "Owner publication decision.",
+  "evidence_sha256": {
+    "before.json": "c4a80dd5ea2873ca88603c603d8cdfc3b140e2723dd41a8ed48cde4ce4313f6a",
+    "sources.json": "c6b66ffe27f08ede32fb42172375093b8e94d63ced5888088f329a6df3fbfe0f",
+    "widths.json": "8d4f580bb53bdf0c332a7b684acd7ee738aee854d96034559ddc4fd74e998119",
+    "captures.json": "409344615d261cd296db5f14df1c0c2c48dcf8266660427ff8a49fc4ef95a1cb",
+    "journey-progress.json": "6266f6fbeecc8391e81254bbb9c1a4c734fa542ca17cda1ddf0394711175e63a",
+    "audit-use-dark-320.png": "78e987f864f5bd7a84bd64d059170a2e24e835d77aef01cb06615d708d9279c5",
+    "method-light-1440.png": "f06d9814f76cc51709bae7a913985ac80e9d1f218261805ecfadf0bd2444c019",
+    "workflow-light-1440.png": "a8186fbf24f4c78d4746266a7b4e7765d873ab268a7385a57507c54e8fbdac10",
+    "preview-process.json": "da860d35b6f527a5fc7457e290a4bd7bd37ea6a157e70d316bc2be93a3ca5bef",
+    "review-dark-320.png": "3c736948a48089583020ee970cd628a157a0f1f340babb79c0e17be8c1f1730d",
+    "hero-light-1440.png": "bb4354858e1dd177463534a46be5ffe3687314d312a6372a571ff6dfc934dd5f",
+    "journey.json": "49dd9d7aef9d83b2519e3f788532a0982ac3247aeecc23a11f3d685e5b14e1f3",
+    "source-overview.html": "fed2c917fbc4a357e1f139889704e824ce8255935d87561a9d5f2e42fc2c94d5",
+    "hero-dark-320.png": "3af50b629557561751372ddc6024949dc799e9baa56c6cde8da4ee4fdac05e5b",
+    "checks.txt": "d56545522e11d7e31f00ac935d3b435781159f180bff39e46a313282fcd29ddc",
+    "principles-dark-390.png": "81079b55bddc78c63b965a4a72dadea849de1a2d9a02b113283f0d3fbecfa980"
+  }
+}

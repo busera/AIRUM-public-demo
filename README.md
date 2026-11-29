@@ -1,6 +1,14 @@
 # AIRUM: AI Risk Universe Matrix
 
-## Design refresh publication
+## Current visual overview draft
+
+The new [overview preview](previews/demo-overview/index.html) brings the demo into the product page's planning-led, visual approach: a clear entry into the explorer, direct control and example-pack links, four source-grounded guiding themes, three native method diagrams and eleven detailed sections behind native disclosures. The existing assurance paragraph remains intact near the top. These diagrams explain the method; they are not views of a running inference engine.
+
+Branch `draft/demo-overview-visual`, clean baseline `edd312341d6833fc2b816c657bf98ea88be312c2`. Direct PA handles this bounded HTML/CSS composition and focused contracts without a new dependency. The published overview, three application views, risk data, shared theme/storage behavior, original assets and hosting settings remain unchanged. There is no replacement to restore; the immutable baseline and unchanged canonical files preserve the current site. [Source map](docs/evidence/demo-overview-2026-11-29/sources.json), [verification](docs/evidence/demo-overview-2026-11-29/verification.json) and [preview guide](previews/demo-overview/README.md) own the evidence and limits.
+
+Local preview: **http://127.0.0.1:8873/previews/demo-overview/**. Recommended review: hero and actual demo entry links, then principles/method maps, then expand the detailed introduction. No additional owner code review recommended for this presentation-only slice; visual review is useful. This wave is uncommitted and unpublished. Next decision: publish the tested overview or retain it for review. The preview-process record owns the task's temporary listener and cleanup state.
+
+## Historical design refresh publication
 
 Published at **https://demo.airum.ai/**. Owner approved **commit and publish** for the tested design; source commit `5a7309161beff774240a482010a16adedcc50339` deployed successfully through the existing legacy Pages `main:/` binding and unchanged CNAME. [Publication verification](docs/evidence/demo-design-publication-2026-11-29/verification.json) binds that commit to the exact run, live resources and browser readback. The four views now share the AIRUM introduction's typography, white/blue layout and dark palette. Risk data, application/theme logic, existing content/links, licence and hosting settings are unchanged.
 

@@ -1,0 +1,9 @@
+{
+  "session_id": "proc_b7a27e7a3a31",
+  "pid": 78313,
+  "bind": "127.0.0.1",
+  "port": 8873,
+  "url": "http://127.0.0.1:8873/previews/demo-overview/",
+  "purpose": "Task-owned static preview; no app or inference service.",
+  "status": "running; stop/retain decision at owner handoff"
+}
