@@ -1,0 +1,95 @@
+{
+  "source_commit": "5a7309161beff774240a482010a16adedcc50339",
+  "resources": [
+    {
+      "path": "assets/airum_risk_universe_to_discovery_preparation.png",
+      "url": "https://demo.airum.ai/assets/airum_risk_universe_to_discovery_preparation.png",
+      "sha256": "9d3af2d38ee119c20744a866b5d1e6b3882d8b5f3d781b9b5766708946d7e05b"
+    },
+    {
+      "path": "assets/airum_selected_risk_audit_use_postures.png",
+      "url": "https://demo.airum.ai/assets/airum_selected_risk_audit_use_postures.png",
+      "sha256": "4535289efbc2638b2d4f6111ccf0506e5707521a448fcfd6a65eedef3df1b56d"
+    },
+    {
+      "path": "assets/demo-theme.css",
+      "url": "https://demo.airum.ai/assets/demo-theme.css",
+      "sha256": "3d686989cf0841da1d5c5844cc4b0614bbba1a332cd072d4a1fcf7dc58b1806d"
+    },
+    {
+      "path": "examples/reduced-discovery-working-paper.html",
+      "url": "https://demo.airum.ai/examples/reduced-discovery-working-paper.html",
+      "sha256": "f2e0d0d6d613295bc9161a223720d6e46ab6fa72ee641f34541a5c7fb38b37da"
+    },
+    {
+      "path": "explore/assets/full-implementation-reference.svg",
+      "url": "https://demo.airum.ai/explore/assets/full-implementation-reference.svg",
+      "sha256": "7c89fa1ad97fac38a80bec9f7cf0b6e931f7a140d46c3191deb012b000ea6ac3"
+    },
+    {
+      "path": "explore/assets/original-airum-honeycomb-reference.png",
+      "url": "https://demo.airum.ai/explore/assets/original-airum-honeycomb-reference.png",
+      "sha256": "5a9e292212069f1d29e05550d5b95ee20b856eee9a909818deb5c0dc98af5c2a"
+    },
+    {
+      "path": "explore/assets/original-honeycomb-reference.svg",
+      "url": "https://demo.airum.ai/explore/assets/original-honeycomb-reference.svg",
+      "sha256": "d2ce4487a37e3822c1f3ca79422542e9f2d0c3cff928a5de11393b6edd1b10de"
+    },
+    {
+      "path": "explore/control-info.html",
+      "url": "https://demo.airum.ai/explore/control-info.html",
+      "sha256": "1f0ffdd37baec5d6221f3626c4727719f1f97d6418f9edc04a870d401a0d132d"
+    },
+    {
+      "path": "explore/css/styles.css",
+      "url": "https://demo.airum.ai/explore/css/styles.css",
+      "sha256": "be8283c465d372061609dc83e285bb805cb6191e6aadc0ae833c65570701c0b3"
+    },
+    {
+      "path": "explore/data/demo-risk-universe.json",
+      "url": "https://demo.airum.ai/explore/data/demo-risk-universe.json",
+      "sha256": "fe5182228134a45be23bedaed0345e2e128fb914a7df5d493e49a579cc097437"
+    },
+    {
+      "path": "explore/index.html",
+      "url": "https://demo.airum.ai/explore/index.html",
+      "sha256": "63cfc13353b93f54783fb26de2c55121fcfa37310997573bea6fb32bf74b9ab3"
+    },
+    {
+      "path": "explore/js/app.js",
+      "url": "https://demo.airum.ai/explore/js/app.js",
+      "sha256": "1b68f7d5b9a2fe516d3782a5156eaf0d8f76181aed037684c916230156acbe73"
+    },
+    {
+      "path": "explore/js/controlInfo.js",
+      "url": "https://demo.airum.ai/explore/js/controlInfo.js",
+      "sha256": "468a35e26131c66444d20eda74383c80f4c1f9c930f97aba7eb427d04553560c"
+    },
+    {
+      "path": "explore/js/theme.js",
+      "url": "https://demo.airum.ai/explore/js/theme.js",
+      "sha256": "3d9e848543043b49fd975382ae68daf4765f2d4cd19d4de44d07b43b13e53126"
+    },
+    {
+      "path": "index.html",
+      "url": "https://demo.airum.ai/index.html",
+      "sha256": "fed2c917fbc4a357e1f139889704e824ce8255935d87561a9d5f2e42fc2c94d5"
+    }
+  ],
+  "unaffected_routes": [
+    {
+      "url": "https://busera.github.io/",
+      "sha256": "320e6e265cf1b08ad5ee9e669a0cf889b325a4601879e404381bb2697445404b"
+    },
+    {
+      "url": "https://busera.github.io/airum/",
+      "sha256": "832b83a88816d7a5aab691e7a58d8943aef707ab38624f65c2da264f7bef9382"
+    },
+    {
+      "url": "https://busera.github.io/aeos/",
+      "sha256": "839537110e0f10faf136f670a110c6019e86ac14fafa9fc2aadc253c2d44406d"
+    }
+  ],
+  "canonical_explorer_redirect": "https://demo.airum.ai/explore/"
+}

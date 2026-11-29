@@ -1,0 +1,40 @@
+{
+  "inbound_explorer": {
+    "path": "/explore/",
+    "theme": "dark",
+    "risks": "10"
+  },
+  "native_disclosure": "opened and closed own summary",
+  "control_details": {
+    "path": "/explore/control-info.html",
+    "theme": "dark",
+    "title": "AI strategy feasibility and readiness review",
+    "sections": [
+      "Audit Procedure",
+      "Test of Design (ToD)",
+      "Test of Effectiveness (ToE)"
+    ]
+  },
+  "actual_backlink": {
+    "hash": "#demo-risk-01",
+    "theme": "dark"
+  },
+  "reload_and_overview_return": "pass",
+  "reduced_motion": {
+    "transition": "0s",
+    "scroll": "auto"
+  },
+  "no_js_static_overview": {
+    "h1": "AIRUM prepares AI risk discovery before the audit starts.",
+    "canvas": "rgb(255, 255, 255)",
+    "overflow": false
+  },
+  "restored": {
+    "theme": "dark",
+    "reduced": false
+  },
+  "cleanup": {
+    "task_tabs_closed": 1,
+    "absence_verified": true
+  }
+}

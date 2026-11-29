@@ -1,0 +1,105 @@
+{
+  "states": [
+    {
+      "theme": "light",
+      "canvas": "rgb(255, 255, 255)",
+      "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+      "h1": 1,
+      "masthead": 1,
+      "overflow": false,
+      "small": [],
+      "foreign": [],
+      "view": "overview",
+      "width": 1440
+    },
+    {
+      "theme": "dark",
+      "canvas": "rgb(17, 26, 35)",
+      "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+      "h1": 1,
+      "masthead": 1,
+      "overflow": false,
+      "small": [],
+      "foreign": [],
+      "view": "overview",
+      "width": 320
+    },
+    {
+      "theme": "light",
+      "canvas": "rgb(255, 255, 255)",
+      "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+      "h1": 1,
+      "masthead": 1,
+      "overflow": false,
+      "small": [],
+      "foreign": [],
+      "view": "explore",
+      "width": 1440
+    },
+    {
+      "theme": "dark",
+      "canvas": "rgb(17, 26, 35)",
+      "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+      "h1": 1,
+      "masthead": 1,
+      "overflow": false,
+      "small": [],
+      "foreign": [],
+      "view": "explore",
+      "width": 320
+    },
+    {
+      "theme": "light",
+      "canvas": "rgb(255, 255, 255)",
+      "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+      "h1": 1,
+      "masthead": 1,
+      "overflow": false,
+      "small": [],
+      "foreign": [],
+      "view": "control",
+      "width": 1440
+    },
+    {
+      "theme": "dark",
+      "canvas": "rgb(17, 26, 35)",
+      "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+      "h1": 1,
+      "masthead": 1,
+      "overflow": false,
+      "small": [],
+      "foreign": [],
+      "view": "control",
+      "width": 320
+    },
+    {
+      "theme": "light",
+      "canvas": "rgb(255, 255, 255)",
+      "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+      "h1": 1,
+      "masthead": 1,
+      "overflow": false,
+      "small": [],
+      "foreign": [],
+      "view": "example",
+      "width": 1440
+    },
+    {
+      "theme": "dark",
+      "canvas": "rgb(17, 26, 35)",
+      "font": "\"Avenir Next\", Avenir, \"Segoe UI\", sans-serif",
+      "h1": 1,
+      "masthead": 1,
+      "overflow": false,
+      "small": [],
+      "foreign": [],
+      "view": "example",
+      "width": 320
+    }
+  ],
+  "screenshots": [
+    "live-overview-light-1440.png",
+    "live-explore-dark-320.png"
+  ],
+  "reuse": "Full prior 40-state matrix and eleven visual checks retained by exact HTML/CSS identity."
+}

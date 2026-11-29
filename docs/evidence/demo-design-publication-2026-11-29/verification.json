@@ -1,0 +1,79 @@
+{
+  "source_commit": "5a7309161beff774240a482010a16adedcc50339",
+  "canonical_url": "https://demo.airum.ai/",
+  "publication": "published",
+  "deployment": {
+    "conclusion": "success",
+    "databaseId": 46299117506,
+    "headSha": "5a7309161beff774240a482010a16adedcc50339",
+    "status": "completed",
+    "url": "https://github.com/busera/AIRUM-public-demo/actions/runs/46299117506"
+  },
+  "binding": {
+    "build_type": "legacy",
+    "source": {
+      "branch": "main",
+      "path": "/"
+    },
+    "cname": "demo.airum.ai"
+  },
+  "focused_tests": {
+    "boundary": 21,
+    "preservation": 3,
+    "result": "passed"
+  },
+  "live_resources_verified": 15,
+  "unaffected_other_site_routes": 3,
+  "live_identity": "All fifteen served HTML/CSS/JS/JSON/image resources equal local bytes and exact product-commit blobs; three other-site routes unchanged. Explorer redirect canonicalizes to trailing slash.",
+  "browser": {
+    "live_states": 8,
+    "scope": "All four views, light desktop 1440 and dark phone 320; correct palette/font, one H1/masthead, no page overflow, undersized checked controls or foreign display resource.",
+    "journey": "Actual overview -> explorer -> control details -> exact risk backlink -> overview; dark state preserved, cache-bypassing reload, native disclosure open/close and keyboard theme toggle pass.",
+    "fallbacks": "Static no-JS overview readable; reduced motion yields no transitions and auto scrolling; overrides restored. Existing JS-only explorer is not a no-JS feature.",
+    "cleanup": {
+      "task_tabs_closed": 1,
+      "absence_verified": true
+    }
+  },
+  "reuse": {
+    "draft_record": "docs/evidence/demo-design-2026-11-29/verification.json",
+    "identity": {
+      "index.html": "fed2c917fbc4a357e1f139889704e824ce8255935d87561a9d5f2e42fc2c94d5",
+      "explore/index.html": "63cfc13353b93f54783fb26de2c55121fcfa37310997573bea6fb32bf74b9ab3",
+      "explore/control-info.html": "1f0ffdd37baec5d6221f3626c4727719f1f97d6418f9edc04a870d401a0d132d",
+      "examples/reduced-discovery-working-paper.html": "f2e0d0d6d613295bc9161a223720d6e46ab6fa72ee641f34541a5c7fb38b37da",
+      "assets/demo-theme.css": "3d686989cf0841da1d5c5844cc4b0614bbba1a332cd072d4a1fcf7dc58b1806d"
+    },
+    "scope": "Forty prior page/theme/width states, eleven inspected screenshots, search/filter/scoping, expanded-state, print and full local journey remain valid because all product bytes are identical. No repeated full matrix."
+  },
+  "live_visual_review": {
+    "images": [
+      "live-overview-light-1440.png",
+      "live-explore-dark-320.png"
+    ],
+    "verdict": "Both inspected: no concrete clipping, overlap or unreadability. Normal narrow menu wrapping and viewport cropping are not defects."
+  },
+  "cleanup": {
+    "temporary_preview_session": "proc_c1077dc9ff91",
+    "process": "terminated through tracked process tool",
+    "port": 8873,
+    "listener_absent": true,
+    "unrelated_resources": "untouched"
+  },
+  "limits": [
+    "No physical-device or complete accessibility qualification",
+    "Existing implicit favicon request can return 404; missing favicon unchanged and outside authored display resources",
+    "GitHub-managed Pages workflow emits Node 20 action deprecation warning but succeeds under forced Node 24; no workflow changes made",
+    "Publication verifies the existing reduced demo presentation, not private methodology, risk/control validation or product release acceptance"
+  ],
+  "closure": "README/evidence only. Final closure deployment, source hashes and clean synchronized main must be read back after push; no self-referential closing HEAD stored.",
+  "evidence_sha256": {
+    "browser-journey.json": "27836636fad85abd3c3af241a4e099f0fd56f72e56d61d30b4a7e2f12ed0da9b",
+    "browser-views.json": "ae5ccc0e91945bd7d85b4e6cde52b32f38f4414aa1cb41abeecc3127d663c27f",
+    "candidate.json": "8b5827859c4bc5399177065ff50049ceccda82134b86a052fb899757b71cef31",
+    "live-explore-dark-320.png": "05970641f6c31772f39dbca0f9079480e768ba2a1a84cb532a3d91a8f8de1168",
+    "live-overview-light-1440.png": "5dcbd3bc1eb4b88d2dbebb562fc7f1589ef0548e5aa36728922c4ba16d38884d",
+    "live.json": "27f1f928de589bf0a8238615a62fd5bb4efe5c12801a7ff198c19e4ba37f129b",
+    "prepublication-checks.txt": "b3c7323805dd1b6653bc51ff2e46a502316868fc7e926173db7a089b03f1f56c"
+  }
+}

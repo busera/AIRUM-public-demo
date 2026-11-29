@@ -2,7 +2,9 @@
 
 ## Design refresh publication
 
-Owner approved **commit and publish** for the tested design below. The publication target is **https://demo.airum.ai/** using the existing legacy Pages `main:/` binding and unchanged CNAME. [Candidate identity](docs/evidence/demo-design-publication-2026-11-29/candidate.json) pins the exact reviewed HTML/CSS. Deployment and live readback are pending. This wave does not change risk data, application/theme logic, existing content/links, licence or hosting settings.
+Published at **https://demo.airum.ai/**. Owner approved **commit and publish** for the tested design; source commit `5a7309161beff774240a482010a16adedcc50339` deployed successfully through the existing legacy Pages `main:/` binding and unchanged CNAME. [Publication verification](docs/evidence/demo-design-publication-2026-11-29/verification.json) binds that commit to the exact run, live resources and browser readback. The four views now share the AIRUM introduction's typography, white/blue layout and dark palette. Risk data, application/theme logic, existing content/links, licence and hosting settings are unchanged.
+
+The full draft matrix and visual review are reused by exact HTML/CSS identity. Focused live checks cover the actual explorer/control backlink, keyboard theme continuity, native disclosure and fallback reading. The temporary local preview is stopped; use the live site. This closing record changes only documentation/evidence, not product bytes. No additional owner code review recommended; optional visual review follows the historical shortlist below. Further changes are a separate request.
 
 ## Historical design refresh draft
 
