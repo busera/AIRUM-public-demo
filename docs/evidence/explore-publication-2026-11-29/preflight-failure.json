@@ -1,0 +1,14 @@
+{
+  "source": "Observed promotion test run, exit 1.",
+  "counts": {
+    "tests": 34,
+    "pass": 33,
+    "fail": 1
+  },
+  "failed_test": "explore page links applicable control details and omits the retired sample-size reference page",
+  "expected_old_copy": "applicable-control audit procedure planning",
+  "finding": "Old fixture pins the replaced hero sentence. The accepted preview retains all main paragraphs and now explains control purpose, Audit Procedure, Test of Design and Test of Effectiveness in its at-a-glance panel. Actual module/detail links and controls unchanged.",
+  "repair_scope": "Direct PA updates that one copy assertion to the reviewed wording and declares the test-file amendment in the preservation contract. No product change or browser rerun required.",
+  "runner_output_sha256": "79e05df00c2b8a20b436c6db365cb7aa86081073da0b26d48dee6ad1afae0b70",
+  "exact_input": "Canonical HTML is byte-identical to reviewed checkpoint after recorded resource relocation; prior hero in preserved source-explorer.html."
+}

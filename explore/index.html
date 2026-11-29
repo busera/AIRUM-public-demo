@@ -3,38 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AIRUM - exploration and selection demo</title>
+  <title>AIRUM | Explore AI risks for your next audit</title>
   <link rel="stylesheet" href="css/styles.css?v=20260527-dark-hero-readability">
   <link rel="preload" href="data/demo-risk-universe.json?v=20260528-remove-risk-workbook-source" as="fetch" type="application/json" crossorigin>
   <link rel="stylesheet" href="../assets/demo-theme.css">
+  <link rel="stylesheet" href="../assets/explorer.css">
+  <noscript><style>.explore-page .theme-toggle, .explore-page .explore-at-a-glance, .explore-page .explorer-controls, .explore-page .honeycomb-layout, .explore-page #demo-form { display: none !important; }</style></noscript>
 </head>
-<body class="airum-demo">
+<body class="airum-demo explore-page">
+  <a class="skip" href="#honeycomb-title">Skip to the risk explorer</a>
   <div class="demo-masthead">
     <a class="demo-brand" href="../"><span aria-hidden="true">ai/</span><strong>AIRUM</strong><small>Interactive demo</small></a>
+<nav class="demo-nav" aria-label="AIRUM demo pages"><a href="../">AIRUM overview</a><a aria-current="page" href="./">Explore and select</a><a href="../examples/reduced-discovery-working-paper.html">Example export</a></nav>
     <button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">☾</button>
   </div>
   <header class="hero">
     <div class="hero-inner">
-      <nav class="demo-nav" aria-label="AIRUM demo pages"><a href="../">AIRUM overview</a><a aria-current="page" href="./">Explore and select</a><a href="../examples/reduced-discovery-working-paper.html">Example export</a></nav>
-      <p class="eyebrow">AIRUM demo</p>
-      <h1>Explore AI risks, applicable controls, and audit procedure guidance</h1>
-      <p class="lede">This reduced interactive page shows how AIRUM can be used first as a risk-universe explorer, then as a deterministic pre-discovery selection aid, and finally as a starting point for applicable-control audit procedure planning.</p>
-    </div>
-  </header>
-
-  <main>
-    <section class="panel public-boundary-panel assurance-boundary" aria-labelledby="assurance-boundary-title">
-      <p class="status-badge">Reduced AIRUM Public Demo: v3.2.1</p>
-      <h2 id="assurance-boundary-title">Assurance Boundary</h2>
-      <p>This reduced public demo shows selected AIRUM risks, representative controls, and summarized source references only. It is not the full AIRUM method or evidence base. AIRUM is a pre-discovery preparation aid and does not provide legal advice, does not provide audit assurance, source-perfect validation, or final workpapers.</p>
-    </section>
-
-    <section class="panel two-column" aria-labelledby="universe-title">
-      <div>
-        <p class="section-kicker">Part 1 - AI Risk Universe</p>
-        <h2 id="universe-title">Explore the reduced AI risk universe</h2>
-        <p>AIRUM starts as a curated universe of AI risks. This public version intentionally shows a reduced subset: selected risks, representative controls, and summarized source references only.</p>
-      </div>
+      <div class="explore-hero-grid">
+        <div>
+          <p class="eyebrow">AIRUM / Explore and select</p>
+          <h1>Explore risks for<br><span>your next AI audit.</span></h1>
+          <p class="lede">Browse AI risks, inspect applicable controls and use audit context to prepare candidate topics you can challenge.</p>
+          <div class="explore-actions"><a class="explore-button primary" href="#honeycomb-title">Explore the risk map <span aria-hidden="true">↗</span></a><a class="explore-button" href="#context-title">Frame an audit context <span aria-hidden="true">↗</span></a></div>
+          <p class="hero-note">A reduced planning demo. Your evidence and judgment shape the audit.</p>
+        </div>
+        <aside class="explore-at-a-glance" aria-label="Demo at a glance">
+          <p class="eyebrow">Inside the demo</p>
       <div class="stat-grid" aria-label="Demo risk counts">
         <div class="stat-card">
           <strong id="risk-count">0</strong>
@@ -43,18 +37,59 @@
         <div class="mini-stat"><strong id="subset-status">reduced</strong><span>source-backed subset</span></div>
         <div class="mini-stat"><strong id="applicable-control-count">0</strong><span>applicable controls included</span></div>
       </div>
+          <p class="glance-note">Inspect a control's purpose, Audit Procedure, Test of Design and Test of Effectiveness through its detail page.</p>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <noscript><p class="script-note">The interactive map and selectors need JavaScript. You can still read the method and assurance boundary, or <a href="../examples/reduced-discovery-working-paper.html">open the static example pack</a>.</p></noscript>
+    <section class="panel public-boundary-panel assurance-boundary" aria-labelledby="assurance-boundary-title">
+      <p class="status-badge">Reduced AIRUM Public Demo: v3.2.1</p>
+      <p class="boundary-lead">Selected risks and representative controls. Final scope, evidence judgments and conclusions remain with the auditor.</p>
+      <details class="boundary-depth"><summary id="assurance-boundary-title">Assurance Boundary</summary>
+      <p>This reduced public demo shows selected AIRUM risks, representative controls, and summarized source references only. It is not the full AIRUM method or evidence base. AIRUM is a pre-discovery preparation aid and does not provide legal advice, does not provide audit assurance, source-perfect validation, or final workpapers.</p>
+      </details>
+    </section>
+    <nav class="planning-path" aria-label="Your planning path">
+      <p class="eyebrow">Your planning path</p>
+      <ol>
+        <li><a href="#honeycomb-title"><span class="path-number">01</span><span><strong>Explore the risks</strong><small>Start with the map or search the examples.</small></span></a></li>
+        <li><a href="#explorer-title"><span class="path-number">02</span><span><strong>Inspect the controls</strong><small>Open the source basis and audit procedure.</small></span></a></li>
+        <li><a href="#context-title"><span class="path-number">03</span><span><strong>Frame the audit</strong><small>Choose the concern and lifecycle stage.</small></span></a></li>
+        <li><a href="#results-title"><span class="path-number">04</span><span><strong>Challenge the topics</strong><small>Use evidence before deciding the scope.</small></span></a></li>
+      </ol>
+    </nav>
+
+    <section class="panel universe-intro" aria-labelledby="universe-title">
+      <details><summary>About the reduced risk universe</summary><div>
+        <p class="section-kicker">Part 1 - AI Risk Universe</p>
+        <h2 id="universe-title">Explore the reduced AI risk universe</h2>
+        <p>AIRUM starts as a curated universe of AI risks. This public version intentionally shows a reduced subset: selected risks, representative controls, and summarized source references only.</p>
+      </div></details>
     </section>
 
     <section class="panel" aria-labelledby="honeycomb-title">
       <div class="section-header">
         <div>
-          <h2 id="honeycomb-title">Honeycomb view</h2>
+          <p class="section-kicker">01 / Explore</p>
+          <h2 id="honeycomb-title">See the risk universe</h2>
           <p class="muted">The original AIRUM idea is a risk universe: many AI risks arranged as a reviewable landscape, not a linear checklist. This reduced demo uses a sanitized honeycomb to show that concept without publishing the full risk universe.</p>
         </div>
         <div class="legend" aria-label="Honeycomb legend">
           <span><i class="legend-dot documented"></i> source-backed AIRUM risk</span>
           <span><i class="legend-line"></i> color = risk family</span>
         </div>
+      </div>
+      <p id="map-help" class="map-help">Select a hexagon to inspect a risk. On smaller screens, scroll the map sideways or use the searchable list below.</p>
+      <div class="honeycomb-layout">
+        <div id="honeycomb" class="honeycomb" tabindex="0" aria-describedby="map-help" aria-label="Reduced AIRUM honeycomb visualization"></div>
+        <aside id="honeycomb-detail" class="honeycomb-detail" aria-live="polite">
+          <p class="detail-pill full">Select a hexagon</p>
+          <h3>Reduced AIRUM universe</h3>
+          <p>Each hexagon represents one public-demo AI risk. Select a hexagon to see the risk description and one representative applicable control linked to a dedicated Applicable Control Details page.</p>
+        </aside>
       </div>
       <div class="reference-link">
         <details>
@@ -64,17 +99,10 @@
           <img src="assets/original-airum-honeycomb-reference.png" alt="Original AIRUM honeycomb reference with color-coded AI risk titles inside hexagons">
         </details>
       </div>
-      <div class="honeycomb-layout">
-        <div id="honeycomb" class="honeycomb" aria-label="Reduced AIRUM honeycomb visualization"></div>
-        <aside id="honeycomb-detail" class="honeycomb-detail" aria-live="polite">
-          <p class="detail-pill full">Select a hexagon</p>
-          <h3>Reduced AIRUM universe</h3>
-          <p>Each hexagon represents one public-demo AI risk. Select a hexagon to see the risk description and one representative applicable control linked to a dedicated Applicable Control Details page.</p>
-        </aside>
-      </div>
     </section>
 
     <section class="panel" aria-labelledby="explorer-title">
+      <p class="section-kicker">02 / Inspect</p>
       <h2 id="explorer-title">Browse risk examples</h2>
       <p class="muted">The 10 visible risks use reduced AIRUM risk text plus the mapped applicable controls, control objectives, control source labels, and dedicated audit procedure detail links.</p>
       <div class="controls explorer-controls">
@@ -92,7 +120,7 @@
     </section>
 
     <section class="panel" aria-labelledby="context-title">
-      <p class="section-kicker">Part 2 - Risk Scoping</p>
+      <p class="section-kicker">03 / Frame</p>
       <h2 id="context-title">Frame a demo audit context</h2>
       <p class="muted">Risk Scoping uses the 10 source-backed demo risks below. It creates candidate discussion topics, not final audit-scope decisions. In the full AIRUM solution, this step would combine a richer audit context with the complete AI Risk Universe, group selected risks by audit use, and prepare a reviewable discovery pack for the audit team.</p>
       <div class="reference-link implementation-reference">
@@ -135,11 +163,11 @@
         <a class="demo-pack-link" href="../examples/reduced-discovery-working-paper.html">Open example export</a>
       </form>
       <div class="reference-link demo-pack-note">
-        <h3>What the full solution would usually do here</h3>
+        <details><summary>How this relates to the full solution</summary><div><h3>What the full solution would usually do here</h3>
         <p>The public controls above only re-rank the reduced demo risks into candidate discovery-preparation topics. In the full AIRUM solution, this step would normally collect more audit context, apply the complete risk universe and internal selection logic, separate baseline governance checks from direct process risks and specialist dependencies, and produce an exportable discovery working paper.</p>
         <p>The reduced public example shows the intended output shape: selected AI Risks, why each appears, applicable controls, control-level audit procedure guidance, discovery questions, and evidence to request.</p>
         <p><a href="../examples/reduced-discovery-working-paper.html">Open the reduced discovery working paper</a></p>
-      </div>
+      </div></details></div>
     </section>
 
     <section class="panel" aria-labelledby="challenge-title">
@@ -148,6 +176,7 @@
     </section>
 
     <section class="panel" aria-labelledby="results-title">
+      <p class="section-kicker">04 / Challenge</p>
       <h2 id="results-title">Candidate discovery-preparation topics</h2>
       <p class="muted">The demo pack now mirrors the newer AIRUM planning shape more closely: prioritized candidate topics, why they were selected, discovery focus, applicable controls, control-level audit procedure links, lifecycle context, and disclosure-safe source labels. It remains a reduced demo, not the full AIRUM method.</p>
       <div id="results-summary" class="results-summary" aria-live="polite"></div>

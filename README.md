@@ -1,6 +1,10 @@
 # AIRUM: AI Risk Universe Matrix
 
-## Explorer planning refresh, unpublished
+## Explorer publication candidate
+
+Owner explicitly approved **Publish** for the tested explorer at `https://demo.airum.ai/explore/`. Reviewed checkpoint `552f442043903850704e3860356322681468ddc2` is promoted by deterministic resource relocation and identical local CSS only. Direct PA updates the affected parity/preservation contracts. [Prior canonical source](_backups/explore-before-refresh-2026-11-29/README.md) remains recoverable; application modules, data, shared theme, overview/control/example pages and hosting remain unchanged. Exact-source deployment and live verification are pending.
+
+## Historical explorer planning draft
 
 The [tested explorer preview](previews/explore-refresh/README.md) brings the interactive section into the accepted overview's visual language: planning-led entry links, a linked four-entry path, compact real counters, larger map labels, clearer records and context/output hierarchy. The original assurance text and detailed narrative remain available through native disclosures. Application modules, reduced risk/control data, shared theme/storage, all canonical pages and hosting settings remain unchanged.
 

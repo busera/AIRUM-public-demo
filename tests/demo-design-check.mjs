@@ -12,9 +12,13 @@ const stylesheet = read('assets/demo-theme.css');
 const digest = path => createHash('sha256').update(readFileSync(new URL(path, root))).digest('hex');
 
 // Source-preservation contracts, not browser-rendering or accessibility qualification.
-test('Retained app pages and the frozen prior overview preserve the original design-adapter delta', () => {
+test('Retained app pages and frozen prior overview/explorer preserve the original design-adapter delta', () => {
+  const frozen = {
+    'index.html': 'docs/evidence/demo-overview-2026-11-29/source-overview.html',
+    'explore/index.html': 'docs/evidence/explore-refresh-2026-11-29/source-explorer.html',
+  };
   for (const path of pages) {
-    const text = read(path === 'index.html' ? 'docs/evidence/demo-overview-2026-11-29/source-overview.html' : path);
+    const text = read(frozen[path] || path);
     assert.equal((text.match(/class="demo-masthead"/g) || []).length, 1, path);
     const original = text
       .replace(/  <link rel="stylesheet" href="(?:\.\.\/)?assets\/demo-theme\.css">\n/, '')

@@ -232,7 +232,7 @@ test('explore page links applicable control details and omits the retired sample
   const controlHtml = read('explore/control-info.html');
   const controlJs = read('explore/js/controlInfo.js');
 
-  assert.match(exploreHtml, /applicable-control audit procedure planning/i);
+  assert.match(exploreHtml, /Inspect a control's purpose, Audit Procedure, Test of Design and Test of Effectiveness through its detail page/i);
   assert.match(exploreHtml, /id="applicable-control-count"/);
   const retiredPath = ['sampling', 'methodology'].join('-') + '.html';
   const retiredLabel = ['Sampling', 'Methodology'].join(' ');

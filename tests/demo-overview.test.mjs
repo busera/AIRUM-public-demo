@@ -57,9 +57,9 @@ test('The overview adds no runtime, remote styling, private mechanism or broken 
   assert.match(page, /controlId=ctl-ai-strategy-feasibility-readiness-review&amp;riskId=demo-risk-01/);
 });
 
-test('Application pages, app/theme scripts, data, images and hosting settings stay byte-identical outside the declared overview/docs contract', () => {
+test('App/theme scripts, data, images and hosting stay byte-identical outside the declared overview/explorer/docs contract', () => {
   for (const [path, sha] of Object.entries(baseline.tracked_sha256)) {
-    if (['README.md', 'index.html', 'tests/demo-design-check.mjs', 'tests/public-demo-boundary-check.mjs'].includes(path)) continue;
+    if (['README.md', 'index.html', 'explore/index.html', 'tests/demo-design-check.mjs', 'tests/public-demo-boundary-check.mjs'].includes(path)) continue;
     assert.equal(digest(path), sha, path);
   }
 });

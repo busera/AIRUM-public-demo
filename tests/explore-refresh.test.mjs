@@ -66,10 +66,23 @@ test('Four linked planning entries and every local resource resolve without a ne
   assert.match(css, /@media print/);
 });
 
-test('The accepted site, application, shared theme, data and hosting remain untouched', () => {
+test('Application, shared theme, data and hosting remain untouched outside the declared explorer/docs contracts', () => {
   assert.equal(digest('docs/evidence/explore-refresh-2026-11-29/source-explorer.html'), before.tracked_sha256['explore/index.html']);
   for (const [path, expected] of Object.entries(before.tracked_sha256)) {
-    if (path === 'README.md') continue;
+    if (['README.md', 'explore/index.html', 'tests/demo-design-check.mjs', 'tests/demo-overview.test.mjs', 'tests/public-demo-boundary-check.mjs'].includes(path)) continue;
     assert.equal(digest(path), expected, path);
   }
+});
+
+test('The canonical explorer exactly promotes the reviewed preview, with identical CSS and preserved prior HTML', () => {
+  let expected = page;
+  for (const [from, to] of [
+    ['href="../../explore/css/', 'href="css/'], ['src="../../explore/js/', 'src="js/'],
+    ['href="../../assets/', 'href="../assets/'], ['href="../../examples/', 'href="../examples/'],
+    ['href="../../explore/assets/', 'href="assets/'], ['src="../../explore/assets/', 'src="assets/'],
+    ['href="../../"', 'href="../"'], ['href="explorer.css"', 'href="../assets/explorer.css"'],
+  ]) expected = expected.replaceAll(from, to);
+  assert.equal(read('explore/index.html'), expected);
+  assert.equal(read('assets/explorer.css'), read(`${folder}explorer.css`));
+  assert.equal(digest('_backups/explore-before-refresh-2026-11-29/index.html'), before.tracked_sha256['explore/index.html']);
 });

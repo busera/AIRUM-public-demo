@@ -1,0 +1,8 @@
+{
+  "source_commit": "2f1c550c71ab73f8100252e2363542aac47aa18d",
+  "source_class": "Local canonical source before publication, not a live capture.",
+  "sha256": {
+    "explore/index.html": "63cfc13353b93f54783fb26de2c55121fcfa37310997573bea6fb32bf74b9ab3"
+  },
+  "unchanged_dependencies": "Application modules, reduced data, legacy/shared theme CSS and hosting retain baseline bytes."
+}
