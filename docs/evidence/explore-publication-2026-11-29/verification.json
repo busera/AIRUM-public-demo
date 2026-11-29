@@ -1,0 +1,110 @@
+{
+  "publication": "Published https://demo.airum.ai/explore/",
+  "baseline": "2f1c550c71ab73f8100252e2363542aac47aa18d",
+  "reviewed_checkpoint": "552f442043903850704e3860356322681468ddc2",
+  "product_commit": "9c21510ec264739c87acf2682d6758ca328d5c0f",
+  "deployment": {
+    "conclusion": "success",
+    "headSha": "9c21510ec264739c87acf2682d6758ca328d5c0f",
+    "status": "completed",
+    "url": "https://github.com/busera/AIRUM-public-demo/actions/runs/46312005161"
+  },
+  "pages_build": {
+    "commit": "9c21510ec264739c87acf2682d6758ca328d5c0f",
+    "status": "built"
+  },
+  "tests": {
+    "tests": 34,
+    "pass": 34,
+    "fail": 0
+  },
+  "promotion": "Exact reviewed HTML with deterministic resource relocation, identical explorer CSS. Preview control shell/data are support copies only and not promoted.",
+  "preserved": "Application/theme modules, reduced dataset, legacy/shared CSS, overview/control/example pages, original images and CNAME/Pages binding unchanged.",
+  "live": {
+    "record": "live.json",
+    "exact_resources": 13,
+    "unchanged_routes": 5,
+    "browser_record": "browser.json",
+    "observed_states": [
+      {
+        "theme": "light",
+        "width": 1440,
+        "canvas": "rgb(255, 255, 255)",
+        "overflow": false,
+        "h1": 1,
+        "headline": "your next AI audit.",
+        "risks": 10,
+        "steps": 4,
+        "small": [],
+        "foreign": [],
+        "failed": []
+      },
+      {
+        "theme": "dark",
+        "width": 320,
+        "canvas": "rgb(17, 26, 35)",
+        "overflow": false,
+        "h1": 1,
+        "headline": "your next AI audit.",
+        "risks": 10,
+        "steps": 4,
+        "small": [],
+        "foreign": [],
+        "failed": []
+      }
+    ],
+    "inbound": {
+      "url": "https://demo.airum.ai/explore/",
+      "newLayout": true,
+      "risks": 10
+    },
+    "journeys": [
+      "Search and family filtering, including reset to ten records",
+      "Keyboard map selection and theme toggle with storage/pressed-state verification",
+      "Context change equals saved output from unchanged reduced-demo selector",
+      "Actual control-detail link and exact-risk expanded backlink to refreshed explorer",
+      "Actual example export, Back and cache-bypassing reload with carried theme",
+      "Native assurance disclosure, explicit script-disabled reading path and reduced-motion override restoration"
+    ]
+  },
+  "reuse": {
+    "record": "../explore-refresh-2026-11-29/verification.json",
+    "artifact_sha256": {
+      "previews/explore-refresh/README.md": "95a2d80f9b0140b903fa3ddd7e5495da8926c11727c874c5f11a087cb433f28d",
+      "previews/explore-refresh/control-info.html": "e2a7eb007b1637b921b20c42ba2537cccb9312f9e1d9f4fe8710d7d63e032e8a",
+      "previews/explore-refresh/data/demo-risk-universe.json": "fe5182228134a45be23bedaed0345e2e128fb914a7df5d493e49a579cc097437",
+      "previews/explore-refresh/explorer.css": "6de32d4a9c9b9867b31150fd6c5041c04b4a24d36fcec8b75d81bf0a66d9fecd",
+      "previews/explore-refresh/index.html": "68d05272d824b365a951e302a640d2bd0eda6acc9db8f8b26729702a79ce289d"
+    },
+    "scope": "Full ten-state matrix, targeted form recheck, expanded-record checks and changed-section visual review retained by identity; not rerun."
+  },
+  "visual_review": {
+    "live-hero-light-1440.png": {
+      "sha256": "e5930b3953e1313486f301e0a96888a20ee6ead1776a58588edbaa89246a168e",
+      "observation": "Published desktop opening readable, clear controls, no visible clipping or overlap."
+    },
+    "live-hero-dark-320.png": {
+      "sha256": "b8f8c77b2aa380f5ac2b2b74cf880e398bab54179186f769c1d57ca3cb9c43b3",
+      "observation": "Published narrow dark navigation, headline, controls and counters readable, no clipping/overlap; normal viewport crop below."
+    }
+  },
+  "fixture_correction": {
+    "record": "preflight-failure.json",
+    "scope": "Superseded old hero sentence assertion updated to the accepted control-detail wording. No product change."
+  },
+  "cleanup": {
+    "preview_process": "proc_7562e5cb5ef4",
+    "status": "Killed by process manager; no listener on port 8874 verified separately.",
+    "browser": "Exact task target closed; absence confirmed in separate target-list readback; unrelated pages untouched."
+  },
+  "limits": [
+    "No reading-load percentage claimed; first baseline metric was invalid.",
+    "Long native option labels can truncate on narrow phones; full original options/values retained.",
+    "Intentional internal horizontal scrolling remains for the honeycomb, with searchable-list alternative.",
+    "Desktop emulation is not physical-device or comprehensive accessibility acceptance.",
+    "A pre-existing undeclared favicon request is outside authored display resources.",
+    "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/",
+    "Website publication is not integrated AIRUM product-release acceptance."
+  ],
+  "closure": "Documentation/evidence only. Final closure run, candidate hashes and clean synchronized main are checked after this record commit, not self-pinned here."
+}

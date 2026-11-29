@@ -1,0 +1,76 @@
+{
+  "actual_inbound": {
+    "url": "https://demo.airum.ai/explore/",
+    "newLayout": true,
+    "risks": 10
+  },
+  "states": [
+    {
+      "theme": "light",
+      "width": 1440,
+      "canvas": "rgb(255, 255, 255)",
+      "overflow": false,
+      "h1": 1,
+      "headline": "your next AI audit.",
+      "risks": 10,
+      "steps": 4,
+      "small": [],
+      "foreign": [],
+      "failed": []
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "canvas": "rgb(17, 26, 35)",
+      "overflow": false,
+      "h1": 1,
+      "headline": "your next AI audit.",
+      "risks": 10,
+      "steps": 4,
+      "small": [],
+      "foreign": [],
+      "failed": []
+    }
+  ],
+  "keyboard_theme": {
+    "theme": "light",
+    "stored": "light",
+    "pressed": "false"
+  },
+  "search": {
+    "names": [
+      "AI Ambition-Feasibility Mismatch"
+    ],
+    "visible": 1
+  },
+  "family_filter": "One matching record; reset restores ten",
+  "keyboard_map": "Exact selected risk panel updated",
+  "context": {
+    "answers": {
+      "auditContext": "dedicated-ai",
+      "mainConcern": "security",
+      "lifecycleStage": "use"
+    },
+    "names": [
+      "Sensitive Data Disclosure & Inference",
+      "Prompt Injection & Input Manipulation",
+      "Metadata & Lineage Management Failure",
+      "Missing AI Inventory",
+      "Inadequate or Missing AI Governance Framework",
+      "AI Supply Chain & Third-Party Risk",
+      "AI Ambition-Feasibility Mismatch",
+      "Lack of Clear Accountability",
+      "Inadequate Verification & Validation"
+    ]
+  },
+  "native_boundary": "Open and close verified",
+  "control_return": {
+    "path": "/explore/",
+    "hash": "#demo-risk-01",
+    "theme": "light",
+    "newLayout": true,
+    "open": true
+  },
+  "example": "Actual link reached existing static example",
+  "reload": "Linked navigation and cache-bypassing reload retain theme"
+}

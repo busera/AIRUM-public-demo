@@ -1,8 +1,10 @@
 # AIRUM: AI Risk Universe Matrix
 
-## Explorer publication candidate
+## Published explorer
 
-Owner explicitly approved **Publish** for the tested explorer at `https://demo.airum.ai/explore/`. Reviewed checkpoint `552f442043903850704e3860356322681468ddc2` is promoted by deterministic resource relocation and identical local CSS only. Direct PA updates the affected parity/preservation contracts. [Prior canonical source](_backups/explore-before-refresh-2026-11-29/README.md) remains recoverable; application modules, data, shared theme, overview/control/example pages and hosting remain unchanged. Exact-source deployment and live verification are pending.
+Published at **https://demo.airum.ai/explore/** after the owner's explicit **Publish** approval. Product commit `9c21510ec264739c87acf2682d6758ca328d5c0f` promotes reviewed checkpoint `552f442043903850704e3860356322681468ddc2` by resource relocation and identical local CSS. The explorer now has planning-led entry links, a linked planning path, clearer map/record/context/output presentation and explicit script-disabled guidance. Application modules, data, shared theme, overview/control/example pages and hosting remain unchanged. [Prior canonical source](_backups/explore-before-refresh-2026-11-29/README.md) remains recoverable.
+
+[Publication verification](docs/evidence/explore-publication-2026-11-29/verification.json) binds the exact-source deploy, live resources and actual inbound/filter/map/context/control-return/example/theme/fallback checks. The full preview review is reused by artifact identity; only the affected hero-copy fixture required correction. The task-owned preview server is stopped and port 8874 is clear; use the live URL. Historical preview records below describe their earlier state, not a current listener or publication gate. This closing change is documentation/evidence only. No additional owner code review recommended; optional visual review can start with the opening/path, then risk/control navigation and context/candidates. Website publication does not establish integrated AIRUM product-release acceptance.
 
 ## Historical explorer planning draft
 
