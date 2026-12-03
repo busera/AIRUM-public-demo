@@ -1,0 +1,178 @@
+[
+  {
+    "page": "overview",
+    "width": 1440,
+    "theme": "light",
+    "dx": 0,
+    "dy": 0,
+    "overflow": false,
+    "h1": "AI risks and controls.\nBuilt for audit planning.",
+    "targets": 0,
+    "support": true
+  },
+  {
+    "page": "overview",
+    "width": 1440,
+    "theme": "dark",
+    "dx": 0,
+    "dy": 0,
+    "overflow": false,
+    "h1": "AI risks and controls.\nBuilt for audit planning.",
+    "targets": 0,
+    "support": true
+  },
+  {
+    "page": "overview",
+    "width": 1024,
+    "theme": "light",
+    "dx": 0,
+    "dy": 0,
+    "overflow": false,
+    "h1": "AI risks and controls.\nBuilt for audit planning.",
+    "targets": 0,
+    "support": true
+  },
+  {
+    "page": "overview",
+    "width": 1024,
+    "theme": "dark",
+    "dx": 0,
+    "dy": 0,
+    "overflow": false,
+    "h1": "AI risks and controls.\nBuilt for audit planning.",
+    "targets": 0,
+    "support": true
+  },
+  {
+    "page": "overview",
+    "width": 768,
+    "theme": "light",
+    "dx": 0,
+    "dy": 0,
+    "overflow": false,
+    "h1": "AI risks and controls.\nBuilt for audit planning.",
+    "targets": 0,
+    "support": true
+  },
+  {
+    "page": "overview",
+    "width": 768,
+    "theme": "dark",
+    "dx": 0,
+    "dy": 0,
+    "overflow": false,
+    "h1": "AI risks and controls.\nBuilt for audit planning.",
+    "targets": 0,
+    "support": true
+  },
+  {
+    "page": "overview",
+    "width": 390,
+    "theme": "light",
+    "dx": 0,
+    "dy": 0,
+    "overflow": false,
+    "h1": "AI risks and controls.\nBuilt for audit planning.",
+    "targets": 0,
+    "support": true
+  },
+  {
+    "page": "overview",
+    "width": 390,
+    "theme": "dark",
+    "dx": 0,
+    "dy": 0,
+    "overflow": false,
+    "h1": "AI risks and controls.\nBuilt for audit planning.",
+    "targets": 0,
+    "support": true
+  },
+  {
+    "page": "overview",
+    "width": 320,
+    "theme": "light",
+    "dx": 0,
+    "dy": 0,
+    "overflow": false,
+    "h1": "AI risks and controls.\nBuilt for audit planning.",
+    "targets": 0,
+    "support": true
+  },
+  {
+    "page": "overview",
+    "width": 320,
+    "theme": "dark",
+    "dx": 0,
+    "dy": 0,
+    "overflow": false,
+    "h1": "AI risks and controls.\nBuilt for audit planning.",
+    "targets": 0,
+    "support": true
+  },
+  {
+    "page": "explorer",
+    "width": 1440,
+    "theme": "light",
+    "dx": 0,
+    "dy": 0,
+    "overflow": false,
+    "h1": "Explore risks for\nyour next AI audit.",
+    "targets": 10,
+    "support": null
+  },
+  {
+    "page": "explorer",
+    "width": 390,
+    "theme": "dark",
+    "dx": 0,
+    "dy": 0,
+    "overflow": false,
+    "h1": "Explore risks for\nyour next AI audit.",
+    "targets": 10,
+    "support": null
+  },
+  {
+    "page": "control",
+    "width": 1440,
+    "theme": "light",
+    "dx": 0,
+    "dy": 0,
+    "overflow": false,
+    "h1": "AI strategy feasibility and readiness review",
+    "targets": 0,
+    "support": null
+  },
+  {
+    "page": "control",
+    "width": 390,
+    "theme": "dark",
+    "dx": 0,
+    "dy": 0,
+    "overflow": false,
+    "h1": "AI strategy feasibility and readiness review",
+    "targets": 0,
+    "support": null
+  },
+  {
+    "page": "example",
+    "width": 1440,
+    "theme": "light",
+    "dx": 0,
+    "dy": 0,
+    "overflow": false,
+    "h1": "Example selection export: AI Risk Discovery Session Working Paper",
+    "targets": 0,
+    "support": null
+  },
+  {
+    "page": "example",
+    "width": 390,
+    "theme": "dark",
+    "dx": 0,
+    "dy": 0,
+    "overflow": false,
+    "h1": "Example selection export: AI Risk Discovery Session Working Paper",
+    "targets": 0,
+    "support": null
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "keyboardTheme": true,
+  "navigationAndUncachedReloadPersistence": true,
+  "exactTenRiskTargets": true,
+  "mapKeyboardSelection": true,
+  "searchRestore": true,
+  "phaseChangesCandidates": true,
+  "controlDesignEffectiveness": true,
+  "exactRiskReturn": true,
+  "nativeDisclosure": true,
+  "noScriptReading": true,
+  "reducedMotion": true,
+  "layout_states": 16
+}

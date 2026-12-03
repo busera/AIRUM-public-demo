@@ -1,0 +1,95 @@
+{
+  "assets/airum-honeycomb-unlabelled.svg": {
+    "sha256": "4db75f74a58be941b7c0e01835dce31958a701bfde5cca7dab3332acb6c53a8a",
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/assets/airum-honeycomb-unlabelled.svg?verify=2523b76d873e2d50a68051d35e1eebda57cecb22"
+  },
+  "assets/demo-theme.css": {
+    "sha256": "3c8a31a92cd9fdf242b797d01df8fd4aa55489b617ec8149fc4de3d5009306ae",
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/assets/demo-theme.css?verify=2523b76d873e2d50a68051d35e1eebda57cecb22"
+  },
+  "assets/explorer.css": {
+    "sha256": "d012987dead49e89a711b379463ad9f4b6a3415edaa90b3d351509e82727ec9d",
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/assets/explorer.css?verify=2523b76d873e2d50a68051d35e1eebda57cecb22"
+  },
+  "assets/overview-visuals.css": {
+    "sha256": "5d5ad0ba1fcd5526fdb6b38f0185634bd632ccd3a7c082f02089b00bf1043755",
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/assets/overview-visuals.css?verify=2523b76d873e2d50a68051d35e1eebda57cecb22"
+  },
+  "assets/overview.css": {
+    "sha256": "237df933004aacf38ac60a0b018715a193fa9ffdacb14e07182f642b1d711de3",
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/assets/overview.css?verify=2523b76d873e2d50a68051d35e1eebda57cecb22"
+  },
+  "assets/site-density.css": {
+    "sha256": "855ce704e4460e9ad24c9359debd3576939823eabbeb11803cd9a2360839aa25",
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/assets/site-density.css?verify=2523b76d873e2d50a68051d35e1eebda57cecb22"
+  },
+  "examples/reduced-discovery-working-paper.html": {
+    "sha256": "4ae1827a6edab4cee648dc44c1f5c6c2869b7355614a1ce62c54c7b3941624d1",
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/examples/reduced-discovery-working-paper.html?verify=2523b76d873e2d50a68051d35e1eebda57cecb22"
+  },
+  "explore/assets/full-implementation-reference.svg": {
+    "sha256": "7c89fa1ad97fac38a80bec9f7cf0b6e931f7a140d46c3191deb012b000ea6ac3",
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/explore/assets/full-implementation-reference.svg?verify=2523b76d873e2d50a68051d35e1eebda57cecb22"
+  },
+  "explore/control-info.html": {
+    "sha256": "1116157dccb58428403e063a38261a5a68705f48a79d6d88a90e792f8fd3f72e",
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/explore/control-info.html?verify=2523b76d873e2d50a68051d35e1eebda57cecb22"
+  },
+  "explore/css/styles.css": {
+    "sha256": "be8283c465d372061609dc83e285bb805cb6191e6aadc0ae833c65570701c0b3",
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/explore/css/styles.css?verify=2523b76d873e2d50a68051d35e1eebda57cecb22"
+  },
+  "explore/data/demo-risk-universe.json": {
+    "sha256": "fe5182228134a45be23bedaed0345e2e128fb914a7df5d493e49a579cc097437",
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/explore/data/demo-risk-universe.json?verify=2523b76d873e2d50a68051d35e1eebda57cecb22"
+  },
+  "explore/index.html": {
+    "sha256": "3af7926c6ff2ccc2141b813a0a5890919e35c8faf4240c40522a084454f82d28",
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/explore/index.html?verify=2523b76d873e2d50a68051d35e1eebda57cecb22"
+  },
+  "explore/js/app.js": {
+    "sha256": "34660d1fbbb81d9fabc6c18aad83c2228b975adc0f5f087667e350146dfde37a",
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/explore/js/app.js?verify=2523b76d873e2d50a68051d35e1eebda57cecb22"
+  },
+  "explore/js/controlInfo.js": {
+    "sha256": "468a35e26131c66444d20eda74383c80f4c1f9c930f97aba7eb427d04553560c",
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/explore/js/controlInfo.js?verify=2523b76d873e2d50a68051d35e1eebda57cecb22"
+  },
+  "explore/js/honeycomb-layout.js": {
+    "sha256": "e132b5f5856446b69a925c98234f31b5b67c042424217fa0bab7d0d73f7ec273",
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/explore/js/honeycomb-layout.js?verify=2523b76d873e2d50a68051d35e1eebda57cecb22"
+  },
+  "explore/js/theme.js": {
+    "sha256": "3d9e848543043b49fd975382ae68daf4765f2d4cd19d4de44d07b43b13e53126",
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/explore/js/theme.js?verify=2523b76d873e2d50a68051d35e1eebda57cecb22"
+  },
+  "index.html": {
+    "sha256": "d54c3991345d42377d1a8bcd023ee382636358bf7411d07439cad74b890d7eca",
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/index.html?verify=2523b76d873e2d50a68051d35e1eebda57cecb22"
+  },
+  "https://demo.airum.ai/": {
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/"
+  },
+  "https://demo.airum.ai/explore": {
+    "status": 200,
+    "resolved_url": "https://demo.airum.ai/explore/"
+  }
+}

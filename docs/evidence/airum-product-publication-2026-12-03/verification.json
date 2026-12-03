@@ -1,0 +1,59 @@
+{
+  "product_commit": "2523b76d873e2d50a68051d35e1eebda57cecb22",
+  "source_commit": "9b45c5a3766d4fb97fdc4c37260ab68343615799",
+  "deployment": {
+    "conclusion": "success",
+    "databaseId": 47119239718,
+    "headSha": "2523b76d873e2d50a68051d35e1eebda57cecb22",
+    "status": "completed",
+    "url": "https://github.com/busera/AIRUM-public-demo/actions/runs/47119239718"
+  },
+  "pages_build": {
+    "commit": "2523b76d873e2d50a68051d35e1eebda57cecb22",
+    "status": "built",
+    "error": {
+      "message": null
+    }
+  },
+  "runtime_resource_count": 17,
+  "promoted_runtime_count": 11,
+  "excluded_local_source_commits": 8,
+  "source_focused_tests": {
+    "tests": 26,
+    "pass": 26,
+    "fail": 0
+  },
+  "source_header_states": 40,
+  "live_layout_states": 16,
+  "live_interactions": {
+    "keyboardTheme": true,
+    "navigationAndUncachedReloadPersistence": true,
+    "exactTenRiskTargets": true,
+    "mapKeyboardSelection": true,
+    "searchRestore": true,
+    "phaseChangesCandidates": true,
+    "controlDesignEffectiveness": true,
+    "exactRiskReturn": true,
+    "nativeDisclosure": true,
+    "noScriptReading": true,
+    "reducedMotion": true,
+    "layout_states": 16
+  },
+  "reuse": "Source product-first/process/original-honeycomb and four-screen evidence reused by exact runtime identity; only the five-line shared icon styling differs from WEB-004. All 60 scoring/ranking combinations previously passed unchanged.",
+  "limits": [
+    {
+      "origin": "GitHub Pages build annotation",
+      "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+    },
+    "Chromium emulation is not physical-device/Safari qualification. Earlier broad exact-history test failures were not repaired; only the focused source suite is claimed.",
+    "The original historical full-label image was preserved; removing its active link does not retract its old URL."
+  ],
+  "probe_corrections": [
+    "A draft resource inventory assumed a separate control-details JSON. Source lookup confirmed both modules consume the existing reduced risk-universe JSON. The inventory was corrected before the guarded push; no product change."
+  ],
+  "cleanup": {
+    "preview": "Owned PID 27849 stopped; lsof confirmed no listener on 8874.",
+    "browser": "Task verification tab restored to about:blank and emulation reset; managed browser retained."
+  },
+  "closure": "Verify after this documentation commit deploys; do not self-pin its SHA. The run/Pages API owns that binding. Product resources must still equal the candidate manifest."
+}

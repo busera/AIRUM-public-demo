@@ -1,6 +1,14 @@
 # AIRUM: AI Risk Universe Matrix
 
-## Published explorer
+## Current published design
+
+Published at **https://demo.airum.ai/** from product commit `2523b76d873e2d50a68051d35e1eebda57cecb22`, with successful Pages run `47119239718`. This wave publishes the reviewed four-screen design, product-first landing, risk-to-EWP process, original label-free landing honeycomb, ten-risk-only original-layout explorer and centered moon/sun button across the four pages. Seventeen live resources matched the approved source exactly. Data, scoring, theme/storage logic, licence, CNAME and hosting settings are unchanged.
+
+[Publication evidence](docs/evidence/airum-product-publication-2026-12-03/verification.json) records the source identity, runtime allowlist, live checks and preserved history. The delivery authority for this wave is branch `publish/airum-design-20261203`, based on the previous remote tip. Only eleven runtime files were promoted; eight earlier local source commits and their governance/evidence stayed unpublished. Do not push the separate local source main wholesale. This documentation closure is checked after its own deployment and does not change the product bytes.
+
+Next action: use the updated live page. Recommended review is the opening, process and ten-risk explorer, then the centered theme button on phone and desktop. No additional owner code review is recommended for the bounded CSS alignment delta. The owned preview is stopped; website publication does not establish integrated AIRUM product-release acceptance. The successful legacy Pages build emitted a Node-runtime deprecation warning, retained in the evidence without changing the existing workflow.
+
+## Historical published explorer
 
 Published at **https://demo.airum.ai/explore/** after the owner's explicit **Publish** approval. Product commit `9c21510ec264739c87acf2682d6758ca328d5c0f` promotes reviewed checkpoint `552f442043903850704e3860356322681468ddc2` by resource relocation and identical local CSS. The explorer now has planning-led entry links, a linked planning path, clearer map/record/context/output presentation and explicit script-disabled guidance. Application modules, data, shared theme, overview/control/example pages and hosting remain unchanged. [Prior canonical source](_backups/explore-before-refresh-2026-11-29/README.md) remains recoverable.
 
@@ -12,7 +20,7 @@ The [tested explorer preview](previews/explore-refresh/README.md) brings the int
 
 Local preview: **http://127.0.0.1:8874/previews/explore-refresh/**. Branch `draft/explorer-planning`, baseline `2f1c550c71ab73f8100252e2363542aac47aa18d`. Direct PA handled the bounded HTML/CSS composition and focused checks without a new dependency or external builder. [Source map](docs/evidence/explore-refresh-2026-11-29/sources.json), [verification](docs/evidence/explore-refresh-2026-11-29/verification.json) and [temporary preview process](docs/evidence/explore-refresh-2026-11-29/preview-process.json) own evidence and limits. Review the opening/path, then risk/control navigation, then context and candidates. No additional owner code review recommended; optional visual review is useful. This wave is uncommitted and unpublished. Next decision: publish the tested explorer or keep the preview for review.
 
-## Published overview baseline
+## Historical published overview baseline
 
 Published at **https://demo.airum.ai/** after the owner's explicit publication choice. Product commit `acfefd73e0b5c12bb00ea07a3b7b752d414a0197` promotes reviewed checkpoint `433aeacadebb4a5017e1cae15dc4c998e701838b` by resource relocation only, with identical local CSS. The overview now has planning-led entry links, source-grounded principles, native method/flow diagrams and expandable detail. Explorer/control/export behavior, risk data, shared theme storage and the existing Pages/CNAME binding remain unchanged. Direct PA updated only the affected contracts; no new runtime or dependency. [Prior source](_backups/demo-before-overview-2026-11-29/README.md) remains recoverable.
 
