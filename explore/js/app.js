@@ -1,11 +1,8 @@
+import { ORIGINAL_HONEYCOMB } from './honeycomb-layout.js';
 const DATA_URL = 'data/demo-risk-universe.json?v=20260528-remove-risk-workbook-source';
 const CONTROL_DETAILS_VERSION = '20260528-remove-risk-workbook-source';
 const MAX_RESULTS = 9;
-const HEX_WIDTH = 146;
-const HEX_HEIGHT = 126;
-const HEX_X_STEP = 112;
-const HEX_Y_STEP = 96;
-const HONEYCOMB_COLUMNS = 5;
+
 const MAX_LABEL_LINES = 4;
 const MAX_LABEL_CHARS = 16;
 const FAMILY_COLORS = Object.freeze([
@@ -76,18 +73,15 @@ function controlHref(controlId, risk) {
   return `control-info.html?${params.toString()}&v=${CONTROL_DETAILS_VERSION}`;
 }
 
-export function createHoneycombNodes(risks, columns = HONEYCOMB_COLUMNS) {
-  const families = [...new Set(risks.map((risk) => risk.family))].sort((left, right) => left.localeCompare(right));
+export function createHoneycombNodes(risks) {
   return risks.map((risk, index) => {
-    const column = index % columns;
-    const row = Math.floor(index / columns);
-    const familyIndex = families.indexOf(risk.family);
+    const cell = ORIGINAL_HONEYCOMB.cells.find((item) => item.riskId === risk.id);
+    if (!cell) throw new Error('The honeycomb supports only the ten approved public demo risks.');
     return {
+      ...cell,
       risk,
       index,
-      familyIndex,
-      x: 16 + (column * HEX_X_STEP),
-      y: 16 + (row * HEX_Y_STEP) + ((column % 2) * (HEX_Y_STEP / 2))
+      familyIndex: FAMILY_COLORS.findIndex((color) => color.toLowerCase() === cell.color)
     };
   });
 }
@@ -97,7 +91,7 @@ function familyColorClass(familyIndex) {
 }
 
 function wrapRiskLabel(name) {
-  const words = String(name).replace(/\s+/g, ' ').trim().split(' ');
+  const words = String(name).replace(/-/g, '- ').replace(/\s+/g, ' ').trim().split(' ');
   const lines = [];
   let current = '';
   for (const word of words) {
@@ -386,12 +380,13 @@ function renderHoneycomb(risks, visibleRisks = risks) {
   const detailEl = document.querySelector('#honeycomb-detail');
   const visibleIds = new Set(visibleRisks.map((risk) => risk.id));
   const nodes = createHoneycombNodes(risks);
-  const rows = Math.ceil(risks.length / HONEYCOMB_COLUMNS);
-  const width = 16 + (HONEYCOMB_COLUMNS * HEX_X_STEP) + 40;
-  const height = 32 + (rows * HEX_Y_STEP) + HEX_HEIGHT;
+  const left = Math.min(...nodes.map((node) => node.x)) - 12;
+  const top = Math.min(...nodes.map((node) => node.y)) - 12;
+  const width = Math.max(...nodes.map((node) => node.x + node.width)) - left + 12;
+  const height = Math.max(...nodes.map((node) => node.y + node.height)) - top + 12;
 
   honeycombEl.innerHTML = `
-    <svg viewBox="0 0 ${width} ${height}" role="img" aria-label="Reduced AIRUM honeycomb with ${risks.length} demo AI risks">
+    <svg viewBox="${left} ${top} ${width} ${height}" role="group" aria-label="Original AIRUM honeycomb positions with ${risks.length} public demo risks">
       ${nodes.map((node) => hexagonHtml(node, visibleIds.has(node.risk.id))).join('')}
     </svg>`;
 
@@ -419,10 +414,10 @@ function hexagonHtml(node, isVisible) {
     familyColorClass(node.familyIndex),
     isVisible ? 'visible' : 'muted'
   ].join(' ');
-  const points = hexagonPoints(node.x, node.y);
+  const points = node.points.map((point) => point.join(',')).join(' ');
   const lines = wrapRiskLabel(node.risk.name);
-  const centerX = node.x + (HEX_WIDTH / 2);
-  const centerY = node.y + (HEX_HEIGHT / 2);
+  const centerX = node.x + (node.width / 2);
+  const centerY = node.y + (node.height / 2);
   const lineHeight = 13;
   const firstY = centerY - (((lines.length - 1) * lineHeight) / 2);
   return `
@@ -435,20 +430,6 @@ function hexagonHtml(node, isVisible) {
     </g>`;
 }
 
-function hexagonPoints(x, y) {
-  const halfHeight = HEX_HEIGHT / 2;
-  const quarterWidth = HEX_WIDTH / 4;
-  const fullWidth = HEX_WIDTH;
-  const threeQuarterWidth = quarterWidth * 3;
-  return [
-    [x + quarterWidth, y],
-    [x + threeQuarterWidth, y],
-    [x + fullWidth, y + halfHeight],
-    [x + threeQuarterWidth, y + HEX_HEIGHT],
-    [x + quarterWidth, y + HEX_HEIGHT],
-    [x, y + halfHeight]
-  ].map((point) => point.join(',')).join(' ');
-}
 
 function honeycombDetailHtml(risk) {
   return `

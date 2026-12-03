@@ -1,4 +1,62 @@
 /* Overview-only composition. Shared demo tokens, theme storage and app stay unchanged. */
+/* AIRUM/AEOS reading pattern, adapted without a new runtime. */
+/* Product promise, capabilities and value precede the example and method. */
+:root body.overview-page .product-hero .hero-grid { grid-template-columns: 1.15fr 1fr; gap: 56px; }
+:root body.overview-page .product-hero .hero-grid > div { text-align: left; }
+:root body.overview-page .product-hero h1 { font-size: clamp(42px, 3.8vw, 60px); }
+:root body.overview-page .product-hero .lead { font-size: 19px; }
+:root body.overview-page .product-hero .actions, :root body.overview-page .product-hero .section-jumps { justify-content: flex-start; }
+.overview-page .product-highlights { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 22px; list-style: none; margin: 24px 0; padding: 0; }
+.overview-page .product-highlights li { border-left: 2px solid var(--blue); padding-left: 12px; font-size: 14px; color: var(--ink); }
+.overview-page .product-honeycomb { margin: 0; padding: 24px; background: var(--soft); border: 1px solid var(--line); border-radius: 8px; min-width: 0; }
+.overview-page .product-honeycomb h2 { font-size: 27px; }
+.overview-page .product-honeycomb img { display: block; width: 100%; height: auto; margin: 24px 0; }
+.overview-page .product-honeycomb figcaption { font-size: 12px; color: var(--muted); }
+.overview-page .product-features { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.overview-page .product-features article { min-width: 0; padding: 28px; border: 1px solid var(--line); border-top: 2px solid var(--blue); border-radius: 6px; background: var(--soft); }
+.overview-page .product-features h3 { font-size: 24px; line-height: 1.3; }
+.overview-page .product-features a { display: inline-flex; align-items: center; min-height: 44px; margin-top: 12px; font-size: 14px; color: var(--blue); }
+.overview-page .product-process { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; list-style: none; padding: 0; margin: 0; }
+.overview-page .product-process li { position: relative; min-width: 0; padding: 24px; border-top: 2px solid var(--blue); background: var(--soft); }
+.overview-page .product-process li:not(:last-child)::after { content: '→'; position: absolute; right: -25px; top: 28px; color: var(--blue); }
+.overview-page .product-process h3, .overview-page .product-process-branches h3 { font-size: 21px; line-height: 1.4; }
+.overview-page .product-process span { font: 11px/1.6 var(--mono); color: var(--blue); }
+.overview-page .product-branch-label { margin-top: 36px; border-top: 1px solid var(--line); padding-top: 24px; }
+.overview-page .product-branch-label::before { content: '↓'; display: block; margin-bottom: 18px; text-align: center; font: 28px/1 var(--sans); color: var(--blue); }
+.overview-page .product-process-branches { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.overview-page .product-process-branches article { min-width: 0; padding: 26px; border: 1px solid var(--line); border-left: 3px solid var(--blue); border-radius: 6px; }
+.overview-page .product-process-note { margin-top: 24px; font-size: 14px; max-width: 900px; }
+@media (max-width: 1000px) {
+  :root body.overview-page .product-hero .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .overview-page .product-honeycomb { max-width: 660px; margin-inline: auto; }
+}
+@media (max-width: 600px) {
+  .overview-page .product-features, .overview-page .product-process, .overview-page .product-process-branches { grid-template-columns: minmax(0, 1fr); }
+  .overview-page .product-process li:not(:last-child)::after { content: '↓'; right: 24px; top: auto; bottom: -28px; }
+  .overview-page .product-features article { padding: 22px; }
+}
+.overview-page .airum-example-grid, .overview-page .airum-core-principles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; list-style: none; margin: 0; padding: 0; }
+.overview-page .airum-example-grid > li, .overview-page .airum-core-principles > article { min-width: 0; border: 1px solid var(--line); border-top: 2px solid var(--blue); border-radius: 6px; padding: 26px; background: var(--soft); }
+.overview-page .airum-core-principles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.overview-page .airum-example-grid h3, .overview-page .airum-core-principles h3 { font-size: 19px; line-height: 1.4; margin: 0 0 16px; }
+.overview-page .airum-example-result { margin-top: 28px; max-width: 800px; }
+.overview-page .airum-practice { border-left: 2px solid var(--line); padding-left: 14px; font-size: 14px; }
+.overview-page .airum-value-rows > article { display: grid; grid-template-columns: .8fr 1fr 1fr; gap: 32px; padding: 24px 0; border-top: 1px solid var(--line); }
+.overview-page .airum-value-rows h3, .overview-page .airum-value-rows h4 { margin: 0 0 12px; }
+.overview-page .airum-supporting { margin-top: 28px; padding: 18px 22px; background: var(--soft); border: 1px solid var(--line); border-radius: 6px; }
+.overview-page .airum-supporting > summary { cursor: pointer; min-height: 44px; padding: 10px 0; font-size: 18px; }
+.overview-page .airum-supporting-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 32px; padding-top: 20px; }
+.overview-page .airum-supporting-grid > div { min-width: 0; }
+.overview-page .airum-supporting-grid h4 { margin: 0 0 10px; font-size: 16px; }
+@media (max-width: 1000px) {
+  .overview-page .airum-example-grid { grid-template-columns: 1fr 1fr; }
+  .overview-page .airum-core-principles { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .overview-page .airum-example-grid, .overview-page .airum-supporting-grid, .overview-page .airum-value-rows > article { grid-template-columns: 1fr; }
+  .overview-page .airum-value-rows > article { gap: 16px; }
+  .overview-page .overview-nav { flex-wrap: wrap; }
+}
 .overview-page, .overview-page * { box-sizing: border-box; }
 .overview-page { margin: 0; }
 .overview-page p { margin: 0 0 16px; }
@@ -7,20 +65,20 @@
 .overview-page .skip { position: absolute; left: 20px; top: -70px; z-index: 40; padding: 12px; background: var(--canvas); }
 .overview-page .skip:focus { top: 8px; }
 :root body.overview-page .demo-masthead { flex-wrap: wrap; gap: 8px 28px; }
-.overview-page .overview-nav { display: flex; align-items: center; gap: 24px; margin-left: auto; }
-.overview-page .overview-nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); font-size: 13px; text-decoration: none; }
-.overview-page .overview-nav a:hover { color: var(--blue); }
-:root body.overview-page .overview-hero { padding-top: 65px; padding-bottom: 65px; }
-.overview-page .hero-grid { display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; gap: 60px; }
-:root body.overview-page h1 { margin: 20px 0 28px; font-size: clamp(40px, 4.8vw, 72px); line-height: 1.08; }
+:root body.overview-page .overview-hero { padding-top: 88px; padding-bottom: 64px; }
+.overview-page .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; gap: 56px; }
+.overview-page .hero-grid > div { max-width: 1050px; margin-inline: auto; text-align: center; }
+:root body.overview-page h1 { max-width: 1050px; margin: 20px auto 28px; font-size: clamp(44px, 5.6vw, 88px); line-height: 1.05; }
+.overview-page .hero-grid .lead { max-width: 820px; margin-inline: auto; font-size: 21px; }
 .overview-page h1 span { color: var(--blue); }
-.overview-page .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.overview-page .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+.overview-page .hero-grid .actions { justify-content: center; }
 .overview-page .button { display: inline-flex; align-items: center; justify-content: center; gap: 16px; min-height: 48px; padding: 11px 18px; border: 1px solid var(--line); font-size: 14px; font-weight: 500; text-decoration: none; }
 .overview-page .hero-note { margin-top: 20px; font-size: 13px; color: var(--muted); }
-.overview-page .overview-launch { padding: 28px; background: var(--soft); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 16px 45px -18px rgb(32 42 50 / .2); }
+.overview-page .overview-launch { padding: 28px 32px; background: var(--soft); border: 1px solid var(--line); border-radius: 8px; box-shadow: none; }
 .overview-page .launch-title { margin-bottom: 16px; font-size: 22px; color: var(--ink); }
-.overview-page .launch-list { list-style: none; margin: 0; padding: 0; }
-.overview-page .launch-list li + li { border-top: 1px solid var(--line); }
+.overview-page .launch-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; list-style: none; margin: 0; padding: 0; }
+.overview-page .launch-list li + li { border-top: 0; border-left: 1px solid var(--line); padding-left: 28px; }
 .overview-page .launch-list a { display: grid; grid-template-columns: 30px 1fr 16px; gap: 12px; align-items: start; min-height: 44px; padding: 18px 0; text-decoration: none; }
 .overview-page .launch-list .number { font: 12px/1.8 var(--mono); color: var(--blue); }
 .overview-page .launch-list strong { display: block; color: var(--ink); font-size: 16px; font-weight: 500; }
@@ -34,7 +92,7 @@
 .overview-page details[open] > summary::after { content: '−'; }
 .overview-page summary::-webkit-details-marker { display: none; }
 .overview-page .overview-boundary details > p { margin-top: 12px; font-size: 13px; }
-.overview-page .overview-section { padding: 75px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 160px; }
+.overview-page .overview-section { padding: 96px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 160px; }
 .overview-page .section-intro { max-width: 720px; margin-bottom: 36px; }
 :root body.overview-page .section-intro h2 { margin: 16px 0; font-size: clamp(30px, 3.3vw, 44px); line-height: 1.2; }
 .overview-page .principle-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; list-style: none; margin: 0; padding: 0; }
@@ -62,10 +120,17 @@
 .overview-page .overview-closing p { max-width: 720px; }
 .overview-page .closing-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
 .overview-page .closing-links > a:not(.button) { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; }
+.overview-page .section-jumps { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 24px; margin-top: 24px; }
+.overview-page .section-jumps a { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); font: 12px/1.6 var(--mono); text-decoration: none; }
+.overview-page .section-jumps a:hover { color: var(--blue); }
+.overview-page .airum-supporting { margin-top: 32px; padding: 24px 28px; }
+.overview-page .airum-supporting-grid > div { border-top: 1px solid var(--line); padding-top: 18px; }
+.overview-page .reference-depth > details { padding-block: 18px; }
 .overview-page footer a { display: inline-flex; align-items: center; min-height: 44px; }
 @media (max-width: 1000px) {
   .overview-page .hero-grid { grid-template-columns: 1fr; gap: 36px; }
-  .overview-page .overview-nav { order: 3; width: 100%; margin: 0; justify-content: space-between; gap: 8px; }
+  .overview-page .launch-list { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .overview-page .launch-list li + li { border: 0; border-top: 1px solid var(--line); padding-left: 0; }
   .overview-page .demo-brand { margin-right: auto; }
   .overview-page .principle-list { grid-template-columns: 1fr 1fr; }
   .overview-page .overview-steps { grid-template-columns: 1fr; gap: 28px; }
@@ -73,8 +138,14 @@
 }
 @media (max-width: 600px) {
   :root body.overview-page .overview-hero { padding-top: 36px; padding-bottom: 40px; }
-  .overview-page .overview-nav a { font-size: 11px; }
+
   .overview-page .overview-launch { padding: 20px; }
+  .overview-page .hero-grid > div { text-align: left; }
+  :root body.overview-page h1 { font-size: 44px; }
+  .overview-page .hero-grid .lead { font-size: 19px; }
+  .overview-page .hero-grid .actions, .overview-page .section-jumps { justify-content: flex-start; }
+  .overview-page .airum-example-grid > li, .overview-page .airum-core-principles > article { padding: 22px; }
+  .overview-page .airum-supporting { padding: 18px; }
   .overview-page .overview-boundary { padding: 18px; }
   .overview-page .overview-section { padding: 48px 0; }
   .overview-page .principle-list, .overview-page .reference-depth { grid-template-columns: 1fr; }

@@ -1,0 +1,4 @@
+/* Shared site density. Base design-space roles are unchanged; render once at 80%.
+   Owner selected uniform scaling on desktop and phones, including small labels.
+   This is not a browser-profile zoom setting or exact viewport/DPR emulation. */
+html { zoom: 0.8; }

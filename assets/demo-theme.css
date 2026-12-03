@@ -42,7 +42,7 @@
   margin: 0;
   background: var(--canvas);
   color: var(--body);
-  font: 16px/1.65 var(--sans);
+  font: 18px/1.65 var(--sans);
   -webkit-font-smoothing: antialiased;
 }
 :root body.airum-demo h1,
@@ -57,10 +57,10 @@
 :root body.airum-demo h1 {
   max-width: 1000px;
   margin: 24px 0;
-  font: 500 clamp(36px, 4.2vw, 64px)/1.1 var(--sans);
+  font: 500 clamp(42px, 5vw, 80px)/1.08 var(--sans);
   letter-spacing: -.055em;
 }
-:root body.airum-demo h2 { font-size: clamp(23px, 2.2vw, 30px); line-height: 1.25; }
+:root body.airum-demo h2 { font-size: clamp(28px, 2.8vw, 42px); line-height: 1.2; }
 :root body.airum-demo h3 { font-size: 20px; line-height: 1.35; }
 :root body.airum-demo p { color: var(--body); }
 :root body.airum-demo a { color: var(--blue); text-underline-offset: 5px; }
@@ -74,7 +74,7 @@
 :root body.airum-demo main,
 :root body.airum-demo .detail-shell,
 :root body.airum-demo footer > * {
-  width: min(1240px, calc(100% - 96px));
+  width: min(1320px, calc(100% - 112px));
   max-width: none;
   margin-left: auto;
   margin-right: auto;
@@ -93,9 +93,9 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
-  min-height: 78px;
-  padding: 12px max(32px, calc((100% - 1360px) / 2));
+  gap: 24px;
+  min-height: 86px;
+  padding: 14px max(36px, calc((100% - 1440px) / 2));
   background: var(--canvas);
   border-bottom: 1px solid var(--line);
 }
@@ -108,7 +108,7 @@
   text-decoration: none;
 }
 :root body.airum-demo .demo-brand > span { color: var(--blue); font-size: 31px; letter-spacing: -3px; }
-:root body.airum-demo .demo-brand strong { font-size: 15px; letter-spacing: .04em; }
+:root body.airum-demo .demo-brand strong { font-size: 18px; letter-spacing: .04em; }
 :root body.airum-demo .demo-brand small { padding-left: 12px; border-left: 1px solid var(--line); color: var(--muted); font-size: 12px; }
 :root body.airum-demo .theme-toggle {
   position: static;
@@ -151,7 +151,7 @@
   background: var(--canvas);
   color: var(--body);
   border-color: var(--line);
-  border-radius: 6px;
+  border-radius: 8px;
   box-shadow: none;
 }
 :root body.airum-demo :is(.panel, section.card, .risk-card) { padding: clamp(20px, 2.6vw, 34px); margin-top: 24px; margin-bottom: 24px; }
@@ -183,7 +183,7 @@
 :root body.airum-demo .metric strong { font-size: clamp(23px, 2.5vw, 34px); overflow-wrap: anywhere; }
 :root body.airum-demo :is(.caption, .muted, .family-label, .footer-note) { color: var(--muted); }
 :root body.airum-demo .detail-shell { padding-top: 24px; }
-:root body.airum-demo .detail-hero h1 { font-size: clamp(32px, 3.5vw, 48px); }
+:root body.airum-demo .detail-hero h1 { font-size: clamp(36px, 4vw, 64px); }
 :root body.airum-demo .detail-nav { margin-bottom: 24px; }
 :root body.airum-demo .detail-grid > .panel { margin-top: 0; margin-bottom: 0; }
 :root body.airum-demo .detail-stack { gap: 0; }
@@ -201,6 +201,67 @@
 :root body.airum-demo footer { padding: 28px 0 36px; border-color: var(--line); font-size: 13px; }
 :root body.airum-demo .figure { padding: 16px; }
 :root body.airum-demo .figure img { border-radius: 2px; }
+/* Shared theme icon alignment on all four entries. */
+:root body.airum-demo .theme-toggle { display: inline-flex; align-items: center; justify-content: center; font-size: 20px; line-height: 1; }
+:root body.airum-demo .theme-toggle-symbol { display: inline-flex; align-items: center; justify-content: center; width: 1.18em; height: 1.18em; line-height: 1; }
+:root body.airum-demo .theme-toggle-symbol svg { display: block; width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+:root body.airum-demo .theme-toggle-symbol circle { fill: currentColor; stroke: none; }
+/* One four-page masthead; page navigation is separate from document links. */
+:root body.airum-demo .demo-masthead { flex-wrap: wrap; }
+:root body.airum-demo .site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 26px; margin: 0 0 0 auto; }
+:root body.airum-demo .site-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 0; color: var(--muted); font-size: 14px; text-decoration: none; border: 0; border-bottom: 2px solid transparent; background: transparent; }
+:root body.airum-demo .site-nav a:hover, :root body.airum-demo .site-nav a[aria-current='page'] { color: var(--blue); border-bottom-color: var(--blue); }
+:root body.airum-demo :is(button, summary, input, select, a) { -webkit-tap-highlight-color: transparent; }
+:root body.airum-demo :is(input, select) { min-height: 48px; font: inherit; }
+/* Control detail is a paper: context first, then criteria and procedure guidance. */
+:root body.control-page .detail-shell { padding-top: 40px; }
+:root body.control-page .detail-hero { padding: clamp(24px, 4vw, 56px); border: 1px solid var(--line); background: var(--soft); border-radius: 10px; }
+:root body.control-page .detail-nav { margin: 0 0 28px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+:root body.control-page .detail-hero > p { max-width: 860px; }
+:root body.control-page .detail-meta-grid { gap: 16px; margin-top: 32px; }
+:root body.control-page .detail-meta-grid > div { padding: 18px; border: 1px solid var(--line); border-radius: 6px; background: var(--canvas); }
+:root body.control-page .detail-grid { gap: 32px; margin-block: 36px; }
+:root body.control-page .detail-grid > .panel { padding: 28px; border: 1px solid var(--line); }
+:root body.control-page .detail-stack { display: grid; gap: 28px; }
+:root body.control-page .detail-stack > .panel { margin: 0; padding: clamp(22px, 3vw, 38px); border: 1px solid var(--line); }
+:root body.control-page .detail-stack > .tod-card { border-top: 3px solid var(--blue); }
+:root body.control-page .detail-stack > .toe-card { border-top: 3px solid var(--blue); }
+:root body.control-page .procedure-box { margin-top: 20px; padding: 24px; background: var(--soft); border: 0; border-radius: 6px; }
+:root body.control-page .procedure-list { padding-left: 26px; }
+:root body.control-page .procedure-list li { padding-left: 8px; margin-block: 14px; }
+:root body.control-page .procedure-list li::marker { color: var(--blue); font-family: var(--mono); }
+:root body.control-page .sampling-guidance { padding: 24px; background: var(--pale); border: 1px solid var(--line); }
+:root body.control-page .sampling-guidance h3 { margin-top: 0; }
+:root body.control-page .public-boundary-panel { margin-block: 32px; font-size: 14px; }
+:root body.control-page .public-boundary-panel h2 { font-size: 22px; }
+/* Example export retains every row and domain number, with a working-paper layout. */
+:root body.example-page > header { padding-block: 72px 56px; }
+:root body.example-page > header h1 { max-width: 1040px; font-size: clamp(38px, 4.2vw, 68px); }
+:root body.example-page > header .lead { max-width: 900px; }
+:root body.example-page main > .grid3 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 12px 0 40px; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+:root body.example-page .metric { padding: 24px; border: 0; border-right: 1px solid var(--line); border-radius: 0; background: var(--soft); }
+:root body.example-page .metric:last-child { border-right: 0; }
+:root body.example-page .metric strong { display: block; min-height: 48px; margin-bottom: 10px; font-size: 28px; line-height: 1.35; }
+:root body.example-page .metric:nth-child(3) strong { font-size: 17px; }
+:root body.example-page .banner { margin-block: 32px; padding: 24px; border-radius: 6px; font-size: 14px; }
+:root body.example-page main > .panel { padding: 32px 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; }
+:root body.example-page .scope-item { padding: 22px; background: var(--soft); border: 1px solid var(--line); }
+:root body.example-page .scope-item span { display: block; margin-bottom: 10px; color: var(--blue); font: 11px/1.6 var(--mono); }
+:root body.example-page .risk-card { margin-block: 36px; padding: clamp(22px, 3.5vw, 44px); border: 1px solid var(--line); border-top: 3px solid var(--blue); }
+:root body.example-page .risk-card.recommended { border-top-color: var(--gold); }
+:root body.example-page .risk-card > h2 { max-width: 1000px; font-size: clamp(26px, 2.8vw, 38px); }
+:root body.example-page .row { grid-template-columns: 220px minmax(0, 1fr); gap: 24px; padding-block: 22px; }
+:root body.example-page .row > .label { font-size: 11px; line-height: 1.8; }
+:root body.example-page :is(.control-summary-box, .audit-procedure-preview) { margin: 0; padding: 24px; border: 0; background: var(--soft); }
+:root body.example-page :is(.control-summary-box, .audit-procedure-preview) h3 { font-size: 22px; line-height: 1.4; }
+@media (max-width: 1100px) {
+  :root body.airum-demo .site-nav { order: 3; width: 100%; margin: 0; justify-content: space-between; gap: 6px 20px; }
+  :root body.airum-demo .demo-brand { margin-right: auto; }
+  :root body.example-page main > .grid3 { grid-template-columns: 1fr 1fr; }
+  :root body.example-page .metric { border-bottom: 1px solid var(--line); }
+  :root body.example-page .metric:nth-child(even) { border-right: 0; }
+  :root body.example-page .metric:nth-last-child(-n+2) { border-bottom: 0; }
+}
 @media (max-width: 900px) {
   :root body.airum-demo :is(.grid, .grid3, .grid4, .method-strip, .two-column, .controls, .section-header, .honeycomb-layout, .results-summary, .candidate-cards, .detail-grid) { grid-template-columns: minmax(0, 1fr); }
 }
@@ -220,12 +281,26 @@
   :root body.airum-demo .row { grid-template-columns: minmax(0, 1fr); }
   :root body.airum-demo .source-backed-fields dd { margin-bottom: 12px; }
   :root body.airum-demo .legend { min-width: 0; }
+  :root body.airum-demo .site-nav { gap: 4px 14px; }
+  :root body.airum-demo .site-nav a { font-size: 12px; }
+  :root body.control-page .detail-shell { padding-top: 24px; }
+  :root body.control-page .detail-hero { padding: 22px; }
+  :root body.control-page .detail-hero h1 { font-size: 36px; }
+  :root body.control-page .procedure-box, :root body.control-page .sampling-guidance { padding: 18px; }
+  :root body.example-page > header { padding-block: 40px; }
+  :root body.example-page main > .grid3 { grid-template-columns: 1fr; }
+  :root body.example-page .metric { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 16px; padding: 18px; border: 0; border-bottom: 1px solid var(--line); }
+  :root body.example-page .metric:nth-last-child(-n+2) { border-bottom: 1px solid var(--line); }
+  :root body.example-page .metric:last-child { border-bottom: 0; }
+  :root body.example-page .metric strong { min-height: 0; margin: 0; }
+  :root body.example-page .row { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  :root body.example-page :is(.control-summary-box, .audit-procedure-preview) { padding: 18px; }
 }
 @media (prefers-reduced-motion: reduce) {
   :root body.airum-demo *, :root body.airum-demo *::before, :root body.airum-demo *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
 @media print {
-  :root body.airum-demo { --canvas: #ffffff; --ink: #202a32; --body: #42515e; --muted: #566775; --line: #d3dce3; --blue: #21658c; --pale: #edf4f8; color-scheme: light; }
+  :root body.airum-demo { --canvas: #ffffff; --ink: #202a32; --body: #42515e; --muted: #566775; --line: #d3dce3; --blue: #21658c; --pale: #edf4f8; --soft: #f4f7f9; --accent-fill: #21658c; color-scheme: light; }
   :root body.airum-demo .demo-masthead { display: none; }
   :root body.airum-demo :is(.wrap, .hero-inner, main, .detail-shell) { width: 100%; }
 }

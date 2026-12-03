@@ -1,19 +1,17 @@
-/* Explorer-only composition. Shared tokens, risk data and application code stay unchanged. */
+/* Explorer composition; selection logic/data stay unchanged. Map geometry is original AIRUM. */
 :root body.explore-page .skip { position: absolute; left: 20px; top: -80px; z-index: 40; padding: 12px; background: var(--canvas); }
 :root body.explore-page .skip:focus { top: 8px; }
 :root body.explore-page .demo-masthead { flex-wrap: wrap; gap: 8px 28px; }
-:root body.explore-page .demo-nav { align-items: center; margin: 0 0 0 auto; gap: 24px; }
-:root body.explore-page .demo-nav a { font-size: 13px; }
-:root body.explore-page .hero { padding: 52px 0 48px; }
-:root body.explore-page .explore-hero-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 64px; align-items: center; }
-:root body.explore-page h1 { margin: 18px 0 24px; font-size: clamp(38px, 4.5vw, 66px); line-height: 1.08; }
+:root body.explore-page .hero { padding: 72px 0 56px; }
+:root body.explore-page .explore-hero-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 72px; align-items: center; }
+:root body.explore-page h1 { margin: 18px 0 24px; font-size: clamp(42px, 5vw, 78px); line-height: 1.05; }
 :root body.explore-page h1 span { color: var(--blue); }
 :root body.explore-page .lede { max-width: 650px; font-size: 18px; }
 :root body.explore-page .explore-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 16px; }
 :root body.explore-page .explore-button { display: inline-flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 48px; padding: 11px 18px; border: 1px solid var(--line); border-radius: 4px; font-size: 14px; text-decoration: none; }
 :root body.explore-page .explore-button.primary { color: var(--on-accent); background: var(--accent-fill); border-color: var(--accent-fill); }
 :root body.explore-page .hero-note { color: var(--muted); font-size: 13px; }
-:root body.explore-page .explore-at-a-glance { padding: 28px; background: var(--soft); border: 1px solid var(--line); border-radius: 8px; }
+:root body.explore-page .explore-at-a-glance { padding: 32px; background: var(--soft); border: 1px solid var(--line); border-top: 3px solid var(--blue); border-radius: 8px; }
 :root body.explore-page .stat-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
 :root body.explore-page .stat-grid > div { min-height: 0; padding: 16px 0; background: transparent; border: 0; border-radius: 0; text-align: left; justify-items: start; align-content: start; }
 :root body.explore-page .stat-grid > div:nth-child(2) { grid-column: 1 / -1; grid-row: 2; padding: 12px 0 0; border-top: 1px solid var(--line); }
@@ -38,7 +36,7 @@
 :root body.explore-page summary::-webkit-details-marker { display: none; }
 :root body.explore-page .planning-path { padding: 32px 0 24px; }
 :root body.explore-page .planning-path ol { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); list-style: none; margin: 18px 0 0; padding: 0; gap: 30px; }
-:root body.explore-page .planning-path li { position: relative; border-top: 2px solid var(--blue); }
+:root body.explore-page .planning-path li { position: relative; border-top: 2px solid var(--blue); background: var(--soft); padding-inline: 16px; border-radius: 4px; }
 :root body.explore-page .planning-path li:not(:last-child)::after { content: '→'; position: absolute; right: -24px; top: 22px; color: var(--blue); }
 :root body.explore-page .planning-path a { display: grid; grid-template-columns: 25px 1fr; gap: 12px; min-height: 44px; padding: 20px 0; text-decoration: none; }
 :root body.explore-page .path-number { font: 12px/1.8 var(--mono); }
@@ -51,10 +49,11 @@
 :root body.explore-page .section-header p.muted { max-width: 760px; }
 :root body.explore-page .legend { padding: 14px 18px; font-size: 12px; font-weight: 500; background: var(--soft); }
 :root body.explore-page .map-help { margin: 18px 0 0; color: var(--muted); font-size: 13px; }
-:root body.explore-page .honeycomb-layout { grid-template-columns: minmax(0, 1.8fr) minmax(260px, 1fr); gap: 24px; }
-:root body.explore-page .honeycomb { padding: 12px; background: var(--soft); scrollbar-color: var(--blue) var(--soft); }
+:root body.explore-page .honeycomb-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+:root body.explore-page .honeycomb svg { width: 100%; min-width: 850px; max-width: 1100px; margin-inline: auto; }
+:root body.explore-page .honeycomb { padding: 24px; background: var(--soft); scrollbar-color: var(--blue) var(--soft); border: 1px solid var(--line); }
 :root body.explore-page .hex-label { font-size: 11px; font-weight: 600; stroke-width: 1px; }
-:root body.explore-page .honeycomb-detail { padding: 24px; background: var(--canvas); }
+:root body.explore-page .honeycomb-detail { padding: 28px; background: var(--canvas); border: 1px solid var(--line); border-top: 3px solid var(--blue); }
 :root body.explore-page .honeycomb-detail p { font-size: 14px; }
 :root body.explore-page .reference-link { margin-top: 20px; padding: 8px 18px; background: var(--soft); }
 :root body.explore-page .reference-link p { max-width: 860px; font-size: 14px; }
@@ -64,8 +63,8 @@
 :root body.explore-page .visible-count { min-height: 48px; padding: 4px 12px; }
 :root body.explore-page .visible-count strong { font-size: 20px; }
 :root body.explore-page .visible-count span { font-size: 12px; font-weight: 500; }
-:root body.explore-page .universe-grid { gap: 0; }
-:root body.explore-page .universe-card.full-detail { padding: 24px 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: var(--canvas); }
+:root body.explore-page .universe-grid { gap: 20px; }
+:root body.explore-page .universe-card.full-detail { padding: 30px; border: 1px solid var(--line); border-top: 2px solid var(--blue); border-radius: 8px; background: var(--canvas); }
 :root body.explore-page .universe-card h3 { margin: 0 0 10px; font-size: 23px; }
 :root body.explore-page .universe-card > p { max-width: 940px; margin: 8px 0; font-size: 15px; }
 :root body.explore-page .family-label { font-size: 12px; font-weight: 500; }
@@ -81,12 +80,12 @@
 :root body.explore-page .summary-card + .summary-card { border-left: 1px solid var(--line); }
 :root body.explore-page .summary-card strong { font-size: 20px; }
 :root body.explore-page .summary-card span { font-size: 13px; font-weight: 500; }
-:root body.explore-page .candidate-cards { align-items: start; gap: 24px; }
+:root body.explore-page .candidate-cards { grid-template-columns: minmax(0, 1fr); align-items: start; gap: 24px; }
 :root body.explore-page .candidate-card { padding: 24px; gap: 12px; background: var(--canvas); box-shadow: none; }
 :root body.explore-page .candidate-card h3 { margin: 4px 0; font-size: 23px; }
 :root body.explore-page .candidate-card :is(p, dd, dt, li) { font-size: 14px; }
 :root body.explore-page .candidate-card :is(.rank-badge, .posture, .match-pill) { font-size: 11px; font-weight: 500; }
-:root body.explore-page .candidate-grid > div { padding: 0; border: 0; border-radius: 0; background: transparent; }
+:root body.explore-page .candidate-grid > div { padding: 18px; border: 1px solid var(--line); border-radius: 6px; background: var(--soft); }
 :root body.explore-page .candidate-card h4 { font-size: 15px; font-weight: 500; }
 :root body.explore-page .candidate-facts { padding: 16px; background: var(--soft); }
 :root body.explore-page .candidate-facts dt { font-weight: 500; }
@@ -104,7 +103,7 @@
   :root body.explore-page .honeycomb-detail { min-height: 0; }
 }
 @media (max-width: 1000px) {
-  :root body.explore-page .demo-nav { order: 3; width: 100%; margin: 0; justify-content: space-between; gap: 12px; }
+
   :root body.explore-page .demo-brand { margin-right: auto; }
   :root body.explore-page .explore-hero-grid { grid-template-columns: minmax(0, 1fr); }
   :root body.explore-page .explore-at-a-glance { max-width: 640px; }
@@ -121,11 +120,11 @@
 @media (max-width: 600px) {
   :root body.explore-page .hero { padding: 32px 0; }
   :root body.explore-page h1 { font-size: 38px; }
-  :root body.explore-page .demo-nav a { font-size: 11px; }
+
   :root body.explore-page .panel { padding: 36px 0; }
   :root body.explore-page .public-boundary-panel { padding: 18px; }
   :root body.explore-page .universe-intro { padding: 0 0 16px; }
-  :root body.explore-page :is(.explore-at-a-glance, .explorer-controls, .risk-scope-controls, .candidate-card, .applicable-control-card, .honeycomb-detail) { padding: 18px; }
+  :root body.explore-page :is(.explore-at-a-glance, .explorer-controls, .risk-scope-controls, .candidate-card, .applicable-control-card, .honeycomb-detail, .universe-card.full-detail) { padding: 20px; }
   :root body.explore-page .reference-link { padding: 6px 14px; }
   :root body.explore-page .explore-actions { display: grid; grid-template-columns: minmax(0, 1fr); }
   :root body.explore-page .candidate-facts { padding: 12px; }
